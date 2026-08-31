@@ -1,0 +1,24 @@
+name: Keep Streamlit App Awake & Active
+
+on:
+  schedule:
+    # Runs every 15 minutes (24/7)
+    - cron: "*/15 * * * *"
+  workflow_dispatch: # Allows manual trigger from GitHub Actions tab
+
+jobs:
+  ping-app:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Streamlit Cloud App URL
+        run: |
+          # Replace with your actual Streamlit Cloud URL or set APP_URL secret
+          TARGET_URL="${{ secrets.STREAMLIT_APP_URL || 'https://video-lecture-semantic-search-using-rag.streamlit.app' }}"
+          echo "Pinging: $TARGET_URL"
+          RESPONSE=$(curl -s -o /dev/null -w "%{http_code}" -L "$TARGET_URL")
+          echo "HTTP Response Status Code: $RESPONSE"
+          if [ "$RESPONSE" -eq 200 ] || [ "$RESPONSE" -eq 302 ]; then
+            echo "App is active and awake!"
+          else
+            echo "App responded with status $RESPONSE (Ping sent successfully)."
+          fi
