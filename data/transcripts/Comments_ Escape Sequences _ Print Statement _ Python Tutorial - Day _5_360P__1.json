@@ -1,0 +1,3294 @@
+{
+  "video_stem": "Comments_ Escape Sequences _ Print Statement _ Python Tutorial - Day _5(360P)_1",
+  "video_title": "Comments  Escape Sequences   Print Statement   Python Tutorial - Day  5",
+  "audio_path": "D:\\RAG Base Ai\\audios\\Comments_ Escape Sequences _ Print Statement _ Python Tutorial - Day _5_360P__1.mp3",
+  "engine": "local_whisper",
+  "model": "base",
+  "language": "hi",
+  "duration": 1108.44,
+  "total_segments": 547,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 4.04,
+      "text": "100 days of code میں آپ کا 12 سوگتے آج کسیڑیوں میں دیکھیں گے"
+    },
+    {
+      "id": 1,
+      "start": 4.04,
+      "end": 6.3,
+      "text": "کمٹس کو escape sequence characters کو"
+    },
+    {
+      "id": 2,
+      "start": 6.3,
+      "end": 7.58,
+      "text": "and print statement کو"
+    },
+    {
+      "id": 3,
+      "start": 7.58,
+      "end": 8.62,
+      "text": "a little bit of a curve"
+    },
+    {
+      "id": 4,
+      "start": 8.62,
+      "end": 11.02,
+      "text": "whenever we coding python programming language"
+    },
+    {
+      "id": 5,
+      "start": 11.02,
+      "end": 13.28,
+      "text": "we sometimes want to write in any language"
+    },
+    {
+      "id": 6,
+      "start": 13.28,
+      "end": 14.24,
+      "text": "in that program"
+    },
+    {
+      "id": 7,
+      "start": 14.24,
+      "end": 15.34,
+      "text": "we don't want to leave text"
+    },
+    {
+      "id": 8,
+      "start": 15.34,
+      "end": 17.94,
+      "text": "we write in our program"
+    },
+    {
+      "id": 9,
+      "start": 17.94,
+      "end": 18.94,
+      "text": "python interpreter"
+    },
+    {
+      "id": 10,
+      "start": 18.94,
+      "end": 20.86,
+      "text": "but we sometimes want to write"
+    },
+    {
+      "id": 11,
+      "start": 20.86,
+      "end": 22.82,
+      "text": "in some lines of program"
+    },
+    {
+      "id": 12,
+      "start": 22.82,
+      "end": 23.94,
+      "text": "we don't want to write in any language"
+    },
+    {
+      "id": 13,
+      "start": 23.94,
+      "end": 24.66,
+      "text": "for example"
+    },
+    {
+      "id": 14,
+      "start": 24.66,
+      "end": 26.06,
+      "text": "if I write a program"
+    },
+    {
+      "id": 15,
+      "start": 26.06,
+      "end": 26.86,
+      "text": "it can be said that"
+    },
+    {
+      "id": 16,
+      "start": 26.86,
+      "end": 27.82,
+      "text": "after 6 months"
+    },
+    {
+      "id": 17,
+      "start": 27.82,
+      "end": 29.82,
+      "text": "if I forget what is happening in this program"
+    },
+    {
+      "id": 18,
+      "start": 29.82,
+      "end": 30.82,
+      "text": "then for me"
+    },
+    {
+      "id": 19,
+      "start": 30.82,
+      "end": 32.86,
+      "text": "write in some lines of program"
+    },
+    {
+      "id": 20,
+      "start": 32.86,
+      "end": 33.78,
+      "text": "now I will see"
+    },
+    {
+      "id": 21,
+      "start": 33.78,
+      "end": 36.46,
+      "text": "I want to add some lines"
+    },
+    {
+      "id": 22,
+      "start": 36.46,
+      "end": 37.46,
+      "text": "future Harry"
+    },
+    {
+      "id": 23,
+      "start": 37.46,
+      "end": 39.82,
+      "text": "tell us what is happening in this program"
+    },
+    {
+      "id": 24,
+      "start": 39.82,
+      "end": 42.26,
+      "text": "or if I am working with a friend"
+    },
+    {
+      "id": 25,
+      "start": 42.26,
+      "end": 44.26,
+      "text": "or if I am working with a friend"
+    },
+    {
+      "id": 26,
+      "start": 44.26,
+      "end": 45.7,
+      "text": "or if I am working with a friend"
+    },
+    {
+      "id": 27,
+      "start": 45.7,
+      "end": 47.5,
+      "text": "then both of them will have to tell me"
+    },
+    {
+      "id": 28,
+      "start": 47.5,
+      "end": 49.54,
+      "text": "what is happening in this program"
+    },
+    {
+      "id": 29,
+      "start": 49.54,
+      "end": 52.02,
+      "text": "how I am working in this program"
+    },
+    {
+      "id": 30,
+      "start": 52.02,
+      "end": 53.54,
+      "text": "I will use it"
+    },
+    {
+      "id": 31,
+      "start": 53.54,
+      "end": 54.38,
+      "text": "comments"
+    },
+    {
+      "id": 32,
+      "start": 54.38,
+      "end": 55.74,
+      "text": "escape sequence characters"
+    },
+    {
+      "id": 33,
+      "start": 55.74,
+      "end": 56.74,
+      "text": "and print statement"
+    },
+    {
+      "id": 34,
+      "start": 56.74,
+      "end": 57.74,
+      "text": "we will see in this video"
+    },
+    {
+      "id": 35,
+      "start": 57.74,
+      "end": 59.3,
+      "text": "let's go to the computer screen"
+    },
+    {
+      "id": 36,
+      "start": 59.3,
+      "end": 60.7,
+      "text": "and let's get started"
+    },
+    {
+      "id": 37,
+      "start": 63.78,
+      "end": 65.78,
+      "text": "so what I will do is"
+    },
+    {
+      "id": 38,
+      "start": 65.78,
+      "end": 67.78,
+      "text": "open the file main.py"
+    },
+    {
+      "id": 39,
+      "start": 67.78,
+      "end": 69.78,
+      "text": "and I will open the main.py"
+    },
+    {
+      "id": 40,
+      "start": 69.78,
+      "end": 71.78,
+      "text": "and here"
+    },
+    {
+      "id": 41,
+      "start": 71.78,
+      "end": 73.78,
+      "text": "the main.py"
+    },
+    {
+      "id": 42,
+      "start": 73.78,
+      "end": 75.78,
+      "text": "will open the main.py"
+    },
+    {
+      "id": 43,
+      "start": 75.78,
+      "end": 77.78,
+      "text": "and here"
+    },
+    {
+      "id": 44,
+      "start": 77.78,
+      "end": 79.78,
+      "text": "the main.py"
+    },
+    {
+      "id": 45,
+      "start": 79.78,
+      "end": 81.78,
+      "text": "will open the main.py"
+    },
+    {
+      "id": 46,
+      "start": 81.78,
+      "end": 83.78,
+      "text": "and here"
+    },
+    {
+      "id": 47,
+      "start": 83.78,
+      "end": 85.78,
+      "text": "the output of my main.py"
+    },
+    {
+      "id": 48,
+      "start": 85.78,
+      "end": 87.78,
+      "text": "will show you"
+    },
+    {
+      "id": 49,
+      "start": 87.78,
+      "end": 89.78,
+      "text": "if I write in print"
+    },
+    {
+      "id": 50,
+      "start": 89.78,
+      "end": 91.78,
+      "text": "I am a good boy"
+    },
+    {
+      "id": 51,
+      "start": 91.78,
+      "end": 93.78,
+      "text": "so I am a good boy"
+    },
+    {
+      "id": 52,
+      "start": 93.78,
+      "end": 95.78,
+      "text": "so I am a good boy"
+    },
+    {
+      "id": 53,
+      "start": 95.78,
+      "end": 97.78,
+      "text": "in fact in print statement"
+    },
+    {
+      "id": 54,
+      "start": 97.78,
+      "end": 99.78,
+      "text": "in double quotes"
+    },
+    {
+      "id": 55,
+      "start": 99.78,
+      "end": 101.78,
+      "text": "you will see"
+    },
+    {
+      "id": 56,
+      "start": 101.78,
+      "end": 103.78,
+      "text": "I am a good boy"
+    },
+    {
+      "id": 57,
+      "start": 103.78,
+      "end": 105.78,
+      "text": "and here"
+    },
+    {
+      "id": 58,
+      "start": 105.78,
+      "end": 107.78,
+      "text": "you will see"
+    },
+    {
+      "id": 59,
+      "start": 107.78,
+      "end": 109.78,
+      "text": "I am a good boy"
+    },
+    {
+      "id": 60,
+      "start": 109.78,
+      "end": 111.78,
+      "text": "and here"
+    },
+    {
+      "id": 61,
+      "start": 111.78,
+      "end": 113.78,
+      "text": "this viewer"
+    },
+    {
+      "id": 62,
+      "start": 113.78,
+      "end": 115.78,
+      "text": "is also a good boy"
+    },
+    {
+      "id": 63,
+      "start": 115.78,
+      "end": 117.78,
+      "text": "slash girl"
+    },
+    {
+      "id": 64,
+      "start": 117.78,
+      "end": 119.78,
+      "text": "so if I do this"
+    },
+    {
+      "id": 65,
+      "start": 119.78,
+      "end": 121.78,
+      "text": "then what is this red line"
+    },
+    {
+      "id": 66,
+      "start": 121.78,
+      "end": 123.78,
+      "text": "I am getting it"
+    },
+    {
+      "id": 67,
+      "start": 123.78,
+      "end": 125.78,
+      "text": "how is it"
+    },
+    {
+      "id": 68,
+      "start": 125.78,
+      "end": 127.78,
+      "text": "I will show you"
+    },
+    {
+      "id": 69,
+      "start": 127.78,
+      "end": 129.78,
+      "text": "what is it"
+    },
+    {
+      "id": 70,
+      "start": 129.78,
+      "end": 131.78,
+      "text": "you know what"
+    },
+    {
+      "id": 71,
+      "start": 131.78,
+      "end": 133.78,
+      "text": "you wrote your print"
+    },
+    {
+      "id": 72,
+      "start": 133.78,
+      "end": 135.78,
+      "text": "you did a double quote"
+    },
+    {
+      "id": 73,
+      "start": 135.78,
+      "end": 137.78,
+      "text": "but you did not"
+    },
+    {
+      "id": 74,
+      "start": 137.78,
+      "end": 139.78,
+      "text": "like it"
+    },
+    {
+      "id": 75,
+      "start": 139.78,
+      "end": 141.78,
+      "text": "so what I will do"
+    },
+    {
+      "id": 76,
+      "start": 141.78,
+      "end": 143.78,
+      "text": "I need a new line"
+    },
+    {
+      "id": 77,
+      "start": 143.78,
+      "end": 145.78,
+      "text": "you need a new line"
+    },
+    {
+      "id": 78,
+      "start": 145.78,
+      "end": 147.78,
+      "text": "so you will do"
+    },
+    {
+      "id": 79,
+      "start": 147.78,
+      "end": 149.78,
+      "text": "you need a new line"
+    },
+    {
+      "id": 80,
+      "start": 149.78,
+      "end": 151.78,
+      "text": "you need a new line"
+    },
+    {
+      "id": 81,
+      "start": 151.78,
+      "end": 153.78,
+      "text": "you need a new line"
+    },
+    {
+      "id": 82,
+      "start": 153.78,
+      "end": 155.78,
+      "text": "you need a new line"
+    },
+    {
+      "id": 83,
+      "start": 155.78,
+      "end": 157.78,
+      "text": "you need a new line"
+    },
+    {
+      "id": 84,
+      "start": 157.78,
+      "end": 159.78,
+      "text": "just write the backslash"
+    },
+    {
+      "id": 85,
+      "start": 159.78,
+      "end": 161.78,
+      "text": "and you will take care of it"
+    },
+    {
+      "id": 86,
+      "start": 161.78,
+      "end": 163.78,
+      "text": "you have got it"
+    },
+    {
+      "id": 87,
+      "start": 163.78,
+      "end": 165.78,
+      "text": "I am a good boy"
+    },
+    {
+      "id": 88,
+      "start": 165.78,
+      "end": 167.78,
+      "text": "you will see"
+    },
+    {
+      "id": 89,
+      "start": 167.78,
+      "end": 169.78,
+      "text": "I am a good boy"
+    },
+    {
+      "id": 90,
+      "start": 169.78,
+      "end": 171.78,
+      "text": "and here"
+    },
+    {
+      "id": 91,
+      "start": 171.78,
+      "end": 173.78,
+      "text": "you will see"
+    },
+    {
+      "id": 92,
+      "start": 173.78,
+      "end": 175.78,
+      "text": "what was this"
+    },
+    {
+      "id": 93,
+      "start": 175.78,
+      "end": 177.78,
+      "text": "this was a escape sequence character"
+    },
+    {
+      "id": 94,
+      "start": 177.78,
+      "end": 179.78,
+      "text": "let me tell you"
+    },
+    {
+      "id": 95,
+      "start": 179.78,
+      "end": 181.78,
+      "text": "what are the other"
+    },
+    {
+      "id": 96,
+      "start": 181.78,
+      "end": 183.78,
+      "text": "other"
+    },
+    {
+      "id": 97,
+      "start": 183.78,
+      "end": 185.78,
+      "text": "other"
+    },
+    {
+      "id": 98,
+      "start": 185.78,
+      "end": 186.78,
+      "text": "other"
+    },
+    {
+      "id": 99,
+      "start": 186.78,
+      "end": 188.78,
+      "text": "but first"
+    },
+    {
+      "id": 100,
+      "start": 188.78,
+      "end": 190.78,
+      "text": "I want to tell you what are the comments"
+    },
+    {
+      "id": 101,
+      "start": 190.78,
+      "end": 192.78,
+      "text": "I am doing a code base"
+    },
+    {
+      "id": 102,
+      "start": 192.78,
+      "end": 195.78,
+      "text": "I am making a code with your code with your own"
+    },
+    {
+      "id": 103,
+      "start": 195.78,
+      "end": 197.78,
+      "text": "we are making a code with your own"
+    },
+    {
+      "id": 104,
+      "start": 197.78,
+      "end": 199.78,
+      "text": "we are making a code with your own"
+    },
+    {
+      "id": 105,
+      "start": 199.78,
+      "end": 201.78,
+      "text": "I want to tell you"
+    },
+    {
+      "id": 106,
+      "start": 201.78,
+      "end": 203.78,
+      "text": "that the code with your own"
+    },
+    {
+      "id": 107,
+      "start": 203.78,
+      "end": 205.78,
+      "text": "I am going to make a new design"
+    },
+    {
+      "id": 108,
+      "start": 205.78,
+      "end": 207.78,
+      "text": "and I will take it for 2 days"
+    },
+    {
+      "id": 109,
+      "start": 207.78,
+      "end": 209.78,
+      "text": "and I will comment"
+    },
+    {
+      "id": 110,
+      "start": 209.78,
+      "end": 211.78,
+      "text": "that why you need to change the design"
+    },
+    {
+      "id": 111,
+      "start": 211.78,
+      "end": 213.78,
+      "text": "I want to write a line"
+    },
+    {
+      "id": 112,
+      "start": 213.78,
+      "end": 215.78,
+      "text": "I want to write a line"
+    },
+    {
+      "id": 113,
+      "start": 215.78,
+      "end": 217.78,
+      "text": "please"
+    },
+    {
+      "id": 114,
+      "start": 217.78,
+      "end": 219.78,
+      "text": "don't remove this line"
+    },
+    {
+      "id": 115,
+      "start": 219.78,
+      "end": 221.78,
+      "text": "I want to say"
+    },
+    {
+      "id": 116,
+      "start": 221.78,
+      "end": 223.78,
+      "text": "that I am doing a new design"
+    },
+    {
+      "id": 117,
+      "start": 223.78,
+      "end": 225.78,
+      "text": "I am doing a new design"
+    },
+    {
+      "id": 118,
+      "start": 225.78,
+      "end": 227.78,
+      "text": "I want to keep this code base"
+    },
+    {
+      "id": 119,
+      "start": 227.78,
+      "end": 229.78,
+      "text": "but you are watching"
+    },
+    {
+      "id": 120,
+      "start": 229.78,
+      "end": 231.78,
+      "text": "you are already getting a new pattern"
+    },
+    {
+      "id": 121,
+      "start": 231.78,
+      "end": 233.78,
+      "text": "what is going on"
+    },
+    {
+      "id": 122,
+      "start": 233.78,
+      "end": 235.78,
+      "text": "where is the new design"
+    },
+    {
+      "id": 123,
+      "start": 235.78,
+      "end": 237.78,
+      "text": "I understand"
+    },
+    {
+      "id": 124,
+      "start": 237.78,
+      "end": 239.78,
+      "text": "I understand"
+    },
+    {
+      "id": 125,
+      "start": 239.78,
+      "end": 241.78,
+      "text": "but this is"
+    },
+    {
+      "id": 126,
+      "start": 241.78,
+      "end": 243.78,
+      "text": "Harry"
+    },
+    {
+      "id": 127,
+      "start": 243.78,
+      "end": 245.78,
+      "text": "I will run it"
+    },
+    {
+      "id": 128,
+      "start": 245.78,
+      "end": 247.78,
+      "text": "I will get it"
+    },
+    {
+      "id": 129,
+      "start": 247.78,
+      "end": 249.78,
+      "text": "you will know"
+    },
+    {
+      "id": 130,
+      "start": 249.78,
+      "end": 251.78,
+      "text": "I want to keep this line"
+    },
+    {
+      "id": 131,
+      "start": 251.78,
+      "end": 253.78,
+      "text": "please"
+    },
+    {
+      "id": 132,
+      "start": 253.78,
+      "end": 255.78,
+      "text": "don't do it"
+    },
+    {
+      "id": 133,
+      "start": 255.78,
+      "end": 257.78,
+      "text": "don't do it"
+    },
+    {
+      "id": 134,
+      "start": 257.78,
+      "end": 259.78,
+      "text": "I want to tell you"
+    },
+    {
+      "id": 135,
+      "start": 259.78,
+      "end": 261.78,
+      "text": "there are comments in me"
+    },
+    {
+      "id": 136,
+      "start": 261.78,
+      "end": 263.78,
+      "text": "you can also keep text"
+    },
+    {
+      "id": 137,
+      "start": 263.78,
+      "end": 265.78,
+      "text": "I don't have any"
+    },
+    {
+      "id": 138,
+      "start": 265.78,
+      "end": 267.78,
+      "text": "wow"
+    },
+    {
+      "id": 139,
+      "start": 267.78,
+      "end": 269.78,
+      "text": "Python is so good"
+    },
+    {
+      "id": 140,
+      "start": 269.78,
+      "end": 271.78,
+      "text": "I want to do it"
+    },
+    {
+      "id": 141,
+      "start": 271.78,
+      "end": 273.78,
+      "text": "I want to do it"
+    },
+    {
+      "id": 142,
+      "start": 273.78,
+      "end": 275.78,
+      "text": "you can write a character"
+    },
+    {
+      "id": 143,
+      "start": 275.78,
+      "end": 277.78,
+      "text": "and this will become a comment"
+    },
+    {
+      "id": 144,
+      "start": 277.78,
+      "end": 279.78,
+      "text": "ok what will happen"
+    },
+    {
+      "id": 145,
+      "start": 279.78,
+      "end": 281.78,
+      "text": "and after that"
+    },
+    {
+      "id": 146,
+      "start": 281.78,
+      "end": 283.78,
+      "text": "you can mark the line"
+    },
+    {
+      "id": 147,
+      "start": 283.78,
+      "end": 285.78,
+      "text": "you can write a simple"
+    },
+    {
+      "id": 148,
+      "start": 285.78,
+      "end": 287.78,
+      "text": "id in the same"
+    },
+    {
+      "id": 149,
+      "start": 287.78,
+      "end": 289.78,
+      "text": "I have a comment"
+    },
+    {
+      "id": 150,
+      "start": 289.78,
+      "end": 291.78,
+      "text": "it will show"
+    },
+    {
+      "id": 151,
+      "start": 291.78,
+      "end": 293.78,
+      "text": "and here"
+    },
+    {
+      "id": 152,
+      "start": 293.78,
+      "end": 295.78,
+      "text": "I am writing a simple"
+    },
+    {
+      "id": 153,
+      "start": 295.78,
+      "end": 297.78,
+      "text": "text"
+    },
+    {
+      "id": 154,
+      "start": 297.78,
+      "end": 299.78,
+      "text": "I have a different color"
+    },
+    {
+      "id": 155,
+      "start": 299.78,
+      "end": 301.78,
+      "text": "and this is a bracket"
+    },
+    {
+      "id": 156,
+      "start": 301.78,
+      "end": 303.78,
+      "text": "and this is a different color"
+    },
+    {
+      "id": 157,
+      "start": 303.78,
+      "end": 305.78,
+      "text": "this is a simple"
+    },
+    {
+      "id": 158,
+      "start": 305.78,
+      "end": 307.78,
+      "text": "id"
+    },
+    {
+      "id": 159,
+      "start": 307.78,
+      "end": 309.78,
+      "text": "you can do it"
+    },
+    {
+      "id": 160,
+      "start": 309.78,
+      "end": 311.78,
+      "text": "Harry please don't remove this line"
+    },
+    {
+      "id": 161,
+      "start": 311.78,
+      "end": 313.78,
+      "text": "let's do it"
+    },
+    {
+      "id": 162,
+      "start": 313.78,
+      "end": 315.78,
+      "text": "now we are going to do our program"
+    },
+    {
+      "id": 163,
+      "start": 315.78,
+      "end": 319.78,
+      "text": "I can write a text in my program"
+    },
+    {
+      "id": 164,
+      "start": 319.78,
+      "end": 321.78,
+      "text": "I can add information"
+    },
+    {
+      "id": 165,
+      "start": 321.78,
+      "end": 323.78,
+      "text": "I want to mark this program"
+    },
+    {
+      "id": 166,
+      "start": 323.78,
+      "end": 325.78,
+      "text": "Harry"
+    },
+    {
+      "id": 167,
+      "start": 325.78,
+      "end": 327.78,
+      "text": "I want to mark this"
+    },
+    {
+      "id": 168,
+      "start": 327.78,
+      "end": 329.78,
+      "text": "this code"
+    },
+    {
+      "id": 169,
+      "start": 329.78,
+      "end": 331.78,
+      "text": "it is 100 days"
+    },
+    {
+      "id": 170,
+      "start": 331.78,
+      "end": 333.78,
+      "text": "ok"
+    },
+    {
+      "id": 171,
+      "start": 333.78,
+      "end": 335.78,
+      "text": "I want to write this in my mind"
+    },
+    {
+      "id": 172,
+      "start": 335.78,
+      "end": 337.78,
+      "text": "I can write it"
+    },
+    {
+      "id": 173,
+      "start": 337.78,
+      "end": 339.78,
+      "text": "I will tell you a secret"
+    },
+    {
+      "id": 174,
+      "start": 339.78,
+      "end": 341.78,
+      "text": "I have not told you"
+    },
+    {
+      "id": 175,
+      "start": 341.78,
+      "end": 343.78,
+      "text": "you can select multiple lines"
+    },
+    {
+      "id": 176,
+      "start": 343.78,
+      "end": 345.78,
+      "text": "and control"
+    },
+    {
+      "id": 177,
+      "start": 345.78,
+      "end": 347.78,
+      "text": "or if you are in a Mac"
+    },
+    {
+      "id": 178,
+      "start": 347.78,
+      "end": 349.78,
+      "text": "control plus forward slash"
+    },
+    {
+      "id": 179,
+      "start": 349.78,
+      "end": 351.78,
+      "text": "press this"
+    },
+    {
+      "id": 180,
+      "start": 351.78,
+      "end": 353.78,
+      "text": "you can comment on any code"
+    },
+    {
+      "id": 181,
+      "start": 353.78,
+      "end": 355.78,
+      "text": "I will show you"
+    },
+    {
+      "id": 182,
+      "start": 355.78,
+      "end": 357.78,
+      "text": "how to do it"
+    },
+    {
+      "id": 183,
+      "start": 357.78,
+      "end": 359.78,
+      "text": "I have done it"
+    },
+    {
+      "id": 184,
+      "start": 359.78,
+      "end": 361.78,
+      "text": "control plus forward slash"
+    },
+    {
+      "id": 185,
+      "start": 361.78,
+      "end": 363.78,
+      "text": "ok"
+    },
+    {
+      "id": 186,
+      "start": 363.78,
+      "end": 365.78,
+      "text": "control plus forward slash"
+    },
+    {
+      "id": 187,
+      "start": 365.78,
+      "end": 367.78,
+      "text": "you can use this"
+    },
+    {
+      "id": 188,
+      "start": 367.78,
+      "end": 369.78,
+      "text": "I have done it"
+    },
+    {
+      "id": 189,
+      "start": 369.78,
+      "end": 371.78,
+      "text": "I have done it"
+    },
+    {
+      "id": 190,
+      "start": 371.78,
+      "end": 373.78,
+      "text": "I have done it"
+    },
+    {
+      "id": 191,
+      "start": 373.78,
+      "end": 375.78,
+      "text": "I am not talking about this"
+    },
+    {
+      "id": 192,
+      "start": 375.78,
+      "end": 377.78,
+      "text": "I told you"
+    },
+    {
+      "id": 193,
+      "start": 377.78,
+      "end": 379.78,
+      "text": "multiple lines"
+    },
+    {
+      "id": 194,
+      "start": 379.78,
+      "end": 381.78,
+      "text": "you can mark"
+    },
+    {
+      "id": 195,
+      "start": 381.78,
+      "end": 383.78,
+      "text": "as comments"
+    },
+    {
+      "id": 196,
+      "start": 383.78,
+      "end": 385.78,
+      "text": "you can also comment on this"
+    },
+    {
+      "id": 197,
+      "start": 385.78,
+      "end": 387.78,
+      "text": "it is a big thing"
+    },
+    {
+      "id": 198,
+      "start": 387.78,
+      "end": 389.78,
+      "text": "I have written"
+    },
+    {
+      "id": 199,
+      "start": 389.78,
+      "end": 391.78,
+      "text": "a comment is a part of"
+    },
+    {
+      "id": 200,
+      "start": 391.78,
+      "end": 393.78,
+      "text": "coding file that the programmer"
+    },
+    {
+      "id": 201,
+      "start": 393.78,
+      "end": 395.78,
+      "text": "does not want to execute"
+    },
+    {
+      "id": 202,
+      "start": 395.78,
+      "end": 397.78,
+      "text": "I have explained a block of code"
+    },
+    {
+      "id": 203,
+      "start": 397.78,
+      "end": 399.78,
+      "text": "or to avoid the execution of a specific part of code"
+    },
+    {
+      "id": 204,
+      "start": 399.78,
+      "end": 401.78,
+      "text": "while testing"
+    },
+    {
+      "id": 205,
+      "start": 401.78,
+      "end": 403.78,
+      "text": "I have written a comment"
+    },
+    {
+      "id": 206,
+      "start": 403.78,
+      "end": 405.78,
+      "text": "I have written a comment"
+    },
+    {
+      "id": 207,
+      "start": 405.78,
+      "end": 407.78,
+      "text": "I have written a code"
+    },
+    {
+      "id": 208,
+      "start": 407.78,
+      "end": 409.78,
+      "text": "I want to write this"
+    },
+    {
+      "id": 209,
+      "start": 409.78,
+      "end": 411.78,
+      "text": "print hello"
+    },
+    {
+      "id": 210,
+      "start": 411.78,
+      "end": 413.78,
+      "text": "what"
+    },
+    {
+      "id": 211,
+      "start": 413.78,
+      "end": 415.78,
+      "text": "I will show you"
+    },
+    {
+      "id": 212,
+      "start": 415.78,
+      "end": 417.78,
+      "text": "I have done it"
+    },
+    {
+      "id": 213,
+      "start": 417.78,
+      "end": 419.78,
+      "text": "I have done it"
+    },
+    {
+      "id": 214,
+      "start": 419.78,
+      "end": 421.78,
+      "text": "I have done it"
+    },
+    {
+      "id": 215,
+      "start": 421.78,
+      "end": 423.78,
+      "text": "I am not saying this"
+    },
+    {
+      "id": 216,
+      "start": 423.78,
+      "end": 425.78,
+      "text": "I will do it"
+    },
+    {
+      "id": 217,
+      "start": 425.78,
+      "end": 427.78,
+      "text": "I will do it"
+    },
+    {
+      "id": 218,
+      "start": 427.78,
+      "end": 429.78,
+      "text": "I will do it"
+    },
+    {
+      "id": 219,
+      "start": 429.78,
+      "end": 431.78,
+      "text": "I can remove this code"
+    },
+    {
+      "id": 220,
+      "start": 431.78,
+      "end": 433.78,
+      "text": "I have done it"
+    },
+    {
+      "id": 221,
+      "start": 433.78,
+      "end": 435.78,
+      "text": "I have done it"
+    },
+    {
+      "id": 222,
+      "start": 435.78,
+      "end": 437.78,
+      "text": "I can do it"
+    },
+    {
+      "id": 223,
+      "start": 437.78,
+      "end": 439.78,
+      "text": "I can do it"
+    },
+    {
+      "id": 224,
+      "start": 439.78,
+      "end": 441.78,
+      "text": "I can do it"
+    },
+    {
+      "id": 225,
+      "start": 441.78,
+      "end": 443.78,
+      "text": "I can do it"
+    },
+    {
+      "id": 226,
+      "start": 443.78,
+      "end": 445.78,
+      "text": "I have written"
+    },
+    {
+      "id": 227,
+      "start": 445.78,
+      "end": 447.78,
+      "text": "you can also"
+    },
+    {
+      "id": 228,
+      "start": 447.78,
+      "end": 449.78,
+      "text": "paste the code"
+    },
+    {
+      "id": 229,
+      "start": 449.78,
+      "end": 451.78,
+      "text": "I will do it"
+    },
+    {
+      "id": 230,
+      "start": 451.78,
+      "end": 453.78,
+      "text": "you can also"
+    },
+    {
+      "id": 231,
+      "start": 453.78,
+      "end": 455.78,
+      "text": "you can"
+    },
+    {
+      "id": 232,
+      "start": 455.78,
+      "end": 457.78,
+      "text": "you can also"
+    },
+    {
+      "id": 233,
+      "start": 457.78,
+      "end": 459.78,
+      "text": "you can see"
+    },
+    {
+      "id": 234,
+      "start": 459.78,
+      "end": 461.78,
+      "text": "this is a single line"
+    },
+    {
+      "id": 235,
+      "start": 461.78,
+      "end": 463.78,
+      "text": "you can also"
+    },
+    {
+      "id": 236,
+      "start": 463.78,
+      "end": 465.78,
+      "text": "write the line"
+    },
+    {
+      "id": 237,
+      "start": 465.78,
+      "end": 467.78,
+      "text": "if you want to"
+    },
+    {
+      "id": 238,
+      "start": 467.78,
+      "end": 469.78,
+      "text": "paste the code"
+    },
+    {
+      "id": 239,
+      "start": 469.78,
+      "end": 471.78,
+      "text": "I will do it"
+    },
+    {
+      "id": 240,
+      "start": 471.78,
+      "end": 473.78,
+      "text": "you can see"
+    },
+    {
+      "id": 241,
+      "start": 473.78,
+      "end": 475.78,
+      "text": "what I can do"
+    },
+    {
+      "id": 242,
+      "start": 475.78,
+      "end": 477.78,
+      "text": "I have removed this"
+    },
+    {
+      "id": 243,
+      "start": 477.78,
+      "end": 479.78,
+      "text": "I need to place the cut"
+    },
+    {
+      "id": 244,
+      "start": 479.78,
+      "end": 481.78,
+      "text": "I write a print"
+    },
+    {
+      "id": 245,
+      "start": 481.78,
+      "end": 483.78,
+      "text": "I write a hello"
+    },
+    {
+      "id": 246,
+      "start": 483.78,
+      "end": 485.78,
+      "text": "I write a comment"
+    },
+    {
+      "id": 247,
+      "start": 485.78,
+      "end": 487.78,
+      "text": "I want to write"
+    },
+    {
+      "id": 248,
+      "start": 487.78,
+      "end": 489.78,
+      "text": "my code is"
+    },
+    {
+      "id": 249,
+      "start": 489.78,
+      "end": 491.78,
+      "text": "executed"
+    },
+    {
+      "id": 250,
+      "start": 491.78,
+      "end": 493.78,
+      "text": "I have written a count"
+    },
+    {
+      "id": 251,
+      "start": 493.78,
+      "end": 495.78,
+      "text": "I will ignore it"
+    },
+    {
+      "id": 252,
+      "start": 495.78,
+      "end": 497.78,
+      "text": "I will ignore it"
+    },
+    {
+      "id": 253,
+      "start": 497.78,
+      "end": 499.78,
+      "text": "Printing"
+    },
+    {
+      "id": 254,
+      "start": 499.78,
+      "end": 501.78,
+      "text": "what will be done"
+    },
+    {
+      "id": 255,
+      "start": 501.78,
+      "end": 503.78,
+      "text": "if it is not"
+    },
+    {
+      "id": 256,
+      "start": 503.78,
+      "end": 505.78,
+      "text": "it will be done"
+    },
+    {
+      "id": 257,
+      "start": 505.78,
+      "end": 507.78,
+      "text": "you will know"
+    },
+    {
+      "id": 258,
+      "start": 507.78,
+      "end": 509.78,
+      "text": "what is going on"
+    },
+    {
+      "id": 259,
+      "start": 509.78,
+      "end": 511.78,
+      "text": "Printing is a hello"
+    },
+    {
+      "id": 260,
+      "start": 511.78,
+      "end": 513.78,
+      "text": "print is good"
+    },
+    {
+      "id": 261,
+      "start": 513.78,
+      "end": 515.78,
+      "text": "Printing is a hello"
+    },
+    {
+      "id": 262,
+      "start": 515.78,
+      "end": 517.78,
+      "text": "print is good"
+    },
+    {
+      "id": 263,
+      "start": 517.78,
+      "end": 519.78,
+      "text": "you can see"
+    },
+    {
+      "id": 264,
+      "start": 519.78,
+      "end": 521.78,
+      "text": "I will put the"
+    },
+    {
+      "id": 265,
+      "start": 521.78,
+      "end": 523.78,
+      "text": "pound symbol"
+    },
+    {
+      "id": 266,
+      "start": 523.78,
+      "end": 525.78,
+      "text": "I will do it"
+    },
+    {
+      "id": 267,
+      "start": 525.78,
+      "end": 527.78,
+      "text": "you can see"
+    },
+    {
+      "id": 268,
+      "start": 527.78,
+      "end": 529.78,
+      "text": "I can do it"
+    },
+    {
+      "id": 269,
+      "start": 529.78,
+      "end": 531.78,
+      "text": "I can do it"
+    },
+    {
+      "id": 270,
+      "start": 531.78,
+      "end": 533.78,
+      "text": "I have already told you"
+    },
+    {
+      "id": 271,
+      "start": 533.78,
+      "end": 535.78,
+      "text": "I want to tell you"
+    },
+    {
+      "id": 272,
+      "start": 535.78,
+      "end": 537.78,
+      "text": "how will you write"
+    },
+    {
+      "id": 273,
+      "start": 537.78,
+      "end": 539.78,
+      "text": "how will you write"
+    },
+    {
+      "id": 274,
+      "start": 539.78,
+      "end": 541.78,
+      "text": "I will tell you"
+    },
+    {
+      "id": 275,
+      "start": 541.78,
+      "end": 543.78,
+      "text": "I have told"
+    },
+    {
+      "id": 276,
+      "start": 543.78,
+      "end": 545.78,
+      "text": "I will do it"
+    },
+    {
+      "id": 277,
+      "start": 545.78,
+      "end": 547.78,
+      "text": "I will do it"
+    },
+    {
+      "id": 278,
+      "start": 547.78,
+      "end": 549.78,
+      "text": "I will do it"
+    },
+    {
+      "id": 279,
+      "start": 549.78,
+      "end": 551.78,
+      "text": "I have two"
+    },
+    {
+      "id": 280,
+      "start": 551.78,
+      "end": 553.78,
+      "text": "I am living in modern"
+    },
+    {
+      "id": 281,
+      "start": 553.78,
+      "end": 555.78,
+      "text": "I have"
+    },
+    {
+      "id": 282,
+      "start": 555.78,
+      "end": 557.78,
+      "text": "I have"
+    },
+    {
+      "id": 283,
+      "start": 557.78,
+      "end": 559.78,
+      "text": "modern idees"
+    },
+    {
+      "id": 284,
+      "start": 559.78,
+      "end": 561.78,
+      "text": "I will select"
+    },
+    {
+      "id": 285,
+      "start": 561.78,
+      "end": 563.78,
+      "text": "the way"
+    },
+    {
+      "id": 286,
+      "start": 563.78,
+      "end": 565.78,
+      "text": "the way"
+    },
+    {
+      "id": 287,
+      "start": 565.78,
+      "end": 567.78,
+      "text": "modern idees"
+    },
+    {
+      "id": 288,
+      "start": 567.78,
+      "end": 569.78,
+      "text": "I will write"
+    },
+    {
+      "id": 289,
+      "start": 569.78,
+      "end": 571.78,
+      "text": "what will be done"
+    },
+    {
+      "id": 290,
+      "start": 571.78,
+      "end": 573.78,
+      "text": "if I do not"
+    },
+    {
+      "id": 291,
+      "start": 573.78,
+      "end": 575.78,
+      "text": "I will write"
+    },
+    {
+      "id": 292,
+      "start": 575.78,
+      "end": 577.78,
+      "text": "a triple single"
+    },
+    {
+      "id": 293,
+      "start": 577.78,
+      "end": 579.78,
+      "text": "I will add"
+    },
+    {
+      "id": 294,
+      "start": 579.78,
+      "end": 581.78,
+      "text": "all the details"
+    },
+    {
+      "id": 295,
+      "start": 581.78,
+      "end": 583.78,
+      "text": "you can see"
+    },
+    {
+      "id": 296,
+      "start": 583.78,
+      "end": 585.78,
+      "text": "all the shortcuts"
+    },
+    {
+      "id": 297,
+      "start": 585.78,
+      "end": 587.78,
+      "text": "if you do not have"
+    },
+    {
+      "id": 298,
+      "start": 587.78,
+      "end": 589.78,
+      "text": "if you do not have"
+    },
+    {
+      "id": 299,
+      "start": 589.78,
+      "end": 591.78,
+      "text": "and if phones"
+    },
+    {
+      "id": 300,
+      "start": 591.78,
+      "end": 593.78,
+      "text": "you can"
+    },
+    {
+      "id": 301,
+      "start": 593.78,
+      "end": 595.78,
+      "text": "I will be focus"
+    },
+    {
+      "id": 302,
+      "start": 595.78,
+      "end": 597.78,
+      "text": "on miten"
+    },
+    {
+      "id": 303,
+      "start": 597.78,
+      "end": 598.74,
+      "text": "I will"
+    },
+    {
+      "id": 304,
+      "start": 598.74,
+      "end": 600.74,
+      "text": "if you do this"
+    },
+    {
+      "id": 305,
+      "start": 602.74,
+      "end": 604.74,
+      "text": "What will be the"
+    },
+    {
+      "id": 306,
+      "start": 604.74,
+      "end": 607.22,
+      "text": "already written"
+    },
+    {
+      "id": 307,
+      "start": 607.22,
+      "end": 609.28,
+      "text": "Theased"
+    },
+    {
+      "id": 308,
+      "start": 609.28,
+      "end": 611.78,
+      "text": "I have written"
+    },
+    {
+      "id": 309,
+      "start": 611.78,
+      "end": 613.78,
+      "text": "I will show you"
+    },
+    {
+      "id": 310,
+      "start": 613.78,
+      "end": 615.78,
+      "text": "how to tell"
+    },
+    {
+      "id": 311,
+      "start": 645.78,
+      "end": 647.78,
+      "text": "ان کو میں select کر کے control"
+    },
+    {
+      "id": 312,
+      "start": 647.78,
+      "end": 649.52,
+      "text": "یا فین command plus forward slash"
+    },
+    {
+      "id": 313,
+      "start": 649.52,
+      "end": 650.4,
+      "text": "میں دباں گا"
+    },
+    {
+      "id": 314,
+      "start": 650.4,
+      "end": 651.4,
+      "text": "تو میں جو ہے"
+    },
+    {
+      "id": 315,
+      "start": 651.4,
+      "end": 652.56,
+      "text": "use ھ کر سکتاں"
+    },
+    {
+      "id": 316,
+      "start": 652.56,
+      "end": 653.32,
+      "text": "اس کو comment"
+    },
+    {
+      "id": 317,
+      "start": 653.32,
+      "end": 654.48,
+      "text": "کرنے کے لیس short cut"
+    },
+    {
+      "id": 318,
+      "start": 654.48,
+      "end": 655.16,
+      "text": "Thieke"
+    },
+    {
+      "id": 319,
+      "start": 655.16,
+      "end": 655.74,
+      "text": "kai hoop ki"
+    },
+    {
+      "id": 320,
+      "start": 655.74,
+      "end": 656.92,
+      "text": "آپ لو کوئی چیز جو ہے"
+    },
+    {
+      "id": 321,
+      "start": 656.92,
+      "end": 657.96,
+      "text": "سمج میں آگی"
+    },
+    {
+      "id": 322,
+      "start": 657.96,
+      "end": 658.56,
+      "text": "چا لو"
+    },
+    {
+      "id": 323,
+      "start": 658.56,
+      "end": 659.22,
+      "text": "baad kar le te"
+    },
+    {
+      "id": 324,
+      "start": 659.22,
+      "end": 660.56,
+      "text": "escape sequence characters"
+    },
+    {
+      "id": 325,
+      "start": 660.56,
+      "end": 661.06,
+      "text": "ki"
+    },
+    {
+      "id": 326,
+      "start": 661.06,
+      "end": 662.56,
+      "text": "اگر آپ لوگ کو"
+    },
+    {
+      "id": 327,
+      "start": 662.56,
+      "end": 663.76,
+      "text": "characters insert"
+    },
+    {
+      "id": 328,
+      "start": 663.76,
+      "end": 664.28,
+      "text": "کرنے"
+    },
+    {
+      "id": 329,
+      "start": 664.28,
+      "end": 665.3,
+      "text": "extreme ke"
+    },
+    {
+      "id": 330,
+      "start": 665.3,
+      "end": 665.9,
+      "text": "for example"
+    },
+    {
+      "id": 331,
+      "start": 665.9,
+      "end": 667.12,
+      "text": "آپہ رہا ہی"
+    },
+    {
+      "id": 332,
+      "start": 667.12,
+      "end": 667.5,
+      "text": "h"
+    },
+    {
+      "id": 333,
+      "start": 667.5,
+      "end": 667.9,
+      "text": "i'm"
+    },
+    {
+      "id": 334,
+      "start": 667.9,
+      "end": 668.9,
+      "text": "a good boy"
+    },
+    {
+      "id": 335,
+      "start": 668.9,
+      "end": 669.64,
+      "text": "اور اس کے بعد"
+    },
+    {
+      "id": 336,
+      "start": 669.64,
+      "end": 670.9,
+      "text": "مجھے character"
+    },
+    {
+      "id": 337,
+      "start": 670.9,
+      "end": 671.7,
+      "text": "ما لو new line"
+    },
+    {
+      "id": 338,
+      "start": 671.7,
+      "end": 672.38,
+      "text": "character insert"
+    },
+    {
+      "id": 339,
+      "start": 672.38,
+      "end": 672.88,
+      "text": "کرنے"
+    },
+    {
+      "id": 340,
+      "start": 672.88,
+      "end": 673.38,
+      "text": "تو میں"
+    },
+    {
+      "id": 341,
+      "start": 673.38,
+      "end": 673.8,
+      "text": "How"
+    },
+    {
+      "id": 342,
+      "start": 673.8,
+      "end": 674.56,
+      "text": "کرنے"
+    },
+    {
+      "id": 343,
+      "start": 674.56,
+      "end": 674.78,
+      "text": "میں"
+    },
+    {
+      "id": 344,
+      "start": 674.78,
+      "end": 675.32,
+      "text": "کام کرتا ہوں"
+    },
+    {
+      "id": 345,
+      "start": 675.32,
+      "end": 675.58,
+      "text": "میں"
+    },
+    {
+      "id": 346,
+      "start": 675.58,
+      "end": 676.16,
+      "text": "ki اس کو"
+    },
+    {
+      "id": 347,
+      "start": 676.16,
+      "end": 676.4,
+      "text": "comment"
+    },
+    {
+      "id": 348,
+      "start": 676.4,
+      "end": 677.22,
+      "text": "out"
+    },
+    {
+      "id": 349,
+      "start": 677.22,
+      "end": 677.82,
+      "text": "ki"
+    },
+    {
+      "id": 350,
+      "start": 677.82,
+      "end": 678.72,
+      "text": "آپ لو کو"
+    },
+    {
+      "id": 351,
+      "start": 678.72,
+      "end": 679.4,
+      "text": "sirf"
+    },
+    {
+      "id": 352,
+      "start": 679.4,
+      "end": 679.92,
+      "text": "yewala print"
+    },
+    {
+      "id": 353,
+      "start": 679.92,
+      "end": 680.32,
+      "text": "statement"
+    },
+    {
+      "id": 354,
+      "start": 680.32,
+      "end": 681.36,
+      "text": "ka output de keka"
+    },
+    {
+      "id": 355,
+      "start": 681.36,
+      "end": 681.66,
+      "text": "sabaj"
+    },
+    {
+      "id": 356,
+      "start": 681.66,
+      "end": 682.4,
+      "text": "gana"
+    },
+    {
+      "id": 357,
+      "start": 682.4,
+      "end": 682.72,
+      "text": "aap"
+    },
+    {
+      "id": 358,
+      "start": 682.72,
+      "end": 683.2,
+      "text": "kiya"
+    },
+    {
+      "id": 359,
+      "start": 683.2,
+      "end": 683.52,
+      "text": "aap"
+    },
+    {
+      "id": 360,
+      "start": 683.52,
+      "end": 684.02,
+      "text": "fokas"
+    },
+    {
+      "id": 361,
+      "start": 684.02,
+      "end": 684.22,
+      "text": "raho"
+    },
+    {
+      "id": 362,
+      "start": 684.22,
+      "end": 684.4,
+      "text": "sirf"
+    },
+    {
+      "id": 363,
+      "start": 684.4,
+      "end": 684.92,
+      "text": "print"
+    },
+    {
+      "id": 364,
+      "start": 684.92,
+      "end": 685.42,
+      "text": "statement"
+    },
+    {
+      "id": 365,
+      "start": 685.42,
+      "end": 685.62,
+      "text": "me"
+    },
+    {
+      "id": 366,
+      "start": 685.62,
+      "end": 685.92,
+      "text": "hey"
+    },
+    {
+      "id": 367,
+      "start": 685.92,
+      "end": 686.2,
+      "text": "aap"
+    },
+    {
+      "id": 368,
+      "start": 686.2,
+      "end": 686.56,
+      "text": "a good boy"
+    },
+    {
+      "id": 369,
+      "start": 686.56,
+      "end": 687.32,
+      "text": "and this"
+    },
+    {
+      "id": 370,
+      "start": 687.32,
+      "end": 688.62,
+      "text": "viewer is also"
+    },
+    {
+      "id": 371,
+      "start": 688.62,
+      "end": 690.12,
+      "text": "a good boy slash girl"
+    },
+    {
+      "id": 372,
+      "start": 690.12,
+      "end": 690.72,
+      "text": "kiya"
+    },
+    {
+      "id": 373,
+      "start": 690.72,
+      "end": 691.04,
+      "text": "aap"
+    },
+    {
+      "id": 374,
+      "start": 691.04,
+      "end": 691.1,
+      "text": "aap"
+    },
+    {
+      "id": 375,
+      "start": 691.1,
+      "end": 691.2,
+      "text": "aap"
+    },
+    {
+      "id": 376,
+      "start": 691.2,
+      "end": 691.54,
+      "text": "aap"
+    },
+    {
+      "id": 377,
+      "start": 691.54,
+      "end": 691.7,
+      "text": "aap"
+    },
+    {
+      "id": 378,
+      "start": 691.7,
+      "end": 692.0,
+      "text": "aap"
+    },
+    {
+      "id": 379,
+      "start": 692.0,
+      "end": 692.06,
+      "text": "aap"
+    },
+    {
+      "id": 380,
+      "start": 692.06,
+      "end": 692.3,
+      "text": "aap"
+    },
+    {
+      "id": 381,
+      "start": 692.3,
+      "end": 693.04,
+      "text": "aap"
+    },
+    {
+      "id": 382,
+      "start": 693.04,
+      "end": 693.2,
+      "text": "aap"
+    },
+    {
+      "id": 383,
+      "start": 693.2,
+      "end": 694.04,
+      "text": "aap"
+    },
+    {
+      "id": 384,
+      "start": 694.04,
+      "end": 694.06,
+      "text": "aap"
+    },
+    {
+      "id": 385,
+      "start": 694.06,
+      "end": 694.2,
+      "text": "aap"
+    },
+    {
+      "id": 386,
+      "start": 694.2,
+      "end": 694.3,
+      "text": "aap"
+    },
+    {
+      "id": 387,
+      "start": 694.3,
+      "end": 694.4,
+      "text": "aap"
+    },
+    {
+      "id": 388,
+      "start": 694.4,
+      "end": 694.9,
+      "text": "aap"
+    },
+    {
+      "id": 389,
+      "start": 694.9,
+      "end": 695.2,
+      "text": "aap"
+    },
+    {
+      "id": 390,
+      "start": 695.2,
+      "end": 695.4,
+      "text": "aap"
+    },
+    {
+      "id": 391,
+      "start": 695.4,
+      "end": 695.9,
+      "text": "aap"
+    },
+    {
+      "id": 392,
+      "start": 695.9,
+      "end": 696.4,
+      "text": "aap"
+    },
+    {
+      "id": 393,
+      "start": 696.4,
+      "end": 696.42,
+      "text": "aap"
+    },
+    {
+      "id": 394,
+      "start": 696.42,
+      "end": 697.4,
+      "text": "aap"
+    },
+    {
+      "id": 395,
+      "start": 697.4,
+      "end": 697.42,
+      "text": "aap"
+    },
+    {
+      "id": 396,
+      "start": 697.42,
+      "end": 698.4,
+      "text": "aap"
+    },
+    {
+      "id": 397,
+      "start": 698.4,
+      "end": 704.76,
+      "text": "scenes"
+    },
+    {
+      "id": 398,
+      "start": 704.76,
+      "end": 705.68,
+      "text": "aap"
+    },
+    {
+      "id": 399,
+      "start": 705.68,
+      "end": 706.44,
+      "text": "s"
+    },
+    {
+      "id": 400,
+      "start": 706.44,
+      "end": 706.64,
+      "text": "aap"
+    },
+    {
+      "id": 401,
+      "start": 706.64,
+      "end": 707.76,
+      "text": "haap"
+    },
+    {
+      "id": 402,
+      "start": 707.76,
+      "end": 708.66,
+      "text": "haap"
+    },
+    {
+      "id": 403,
+      "start": 708.66,
+      "end": 708.96,
+      "text": "haap"
+    },
+    {
+      "id": 404,
+      "start": 708.96,
+      "end": 709.24,
+      "text": "haap"
+    },
+    {
+      "id": 405,
+      "start": 709.24,
+      "end": 709.26,
+      "text": "haap"
+    },
+    {
+      "id": 406,
+      "start": 709.26,
+      "end": 710.52,
+      "text": "haap"
+    },
+    {
+      "id": 407,
+      "start": 710.52,
+      "end": 711.6,
+      "text": "haap"
+    },
+    {
+      "id": 408,
+      "start": 711.6,
+      "end": 712.12,
+      "text": "haap"
+    },
+    {
+      "id": 409,
+      "start": 712.12,
+      "end": 712.6,
+      "text": "haap"
+    },
+    {
+      "id": 410,
+      "start": 712.6,
+      "end": 715.42,
+      "text": "haap"
+    },
+    {
+      "id": 411,
+      "start": 715.42,
+      "end": 718.88,
+      "text": "haap"
+    },
+    {
+      "id": 412,
+      "start": 718.88,
+      "end": 721.6,
+      "text": "aap"
+    },
+    {
+      "id": 413,
+      "start": 721.6,
+      "end": 722.56,
+      "text": "haap"
+    },
+    {
+      "id": 414,
+      "start": 722.56,
+      "end": 724.82,
+      "text": "haap"
+    },
+    {
+      "id": 415,
+      "start": 724.82,
+      "end": 726.16,
+      "text": "haap"
+    },
+    {
+      "id": 416,
+      "start": 726.16,
+      "end": 726.56,
+      "text": "haap"
+    },
+    {
+      "id": 417,
+      "start": 726.56,
+      "end": 729.26,
+      "text": "باکسلشن ایک کراکٹر ہے جو کی نیو لین کراکٹر ہے"
+    },
+    {
+      "id": 418,
+      "start": 729.26,
+      "end": 732.1,
+      "text": "ایک اسکیف سیکونز کراکٹر ہے جس کو آپ کبھی بھی دالو گئے"
+    },
+    {
+      "id": 419,
+      "start": 732.1,
+      "end": 734.56,
+      "text": "his drink and then you will see a new line"
+    },
+    {
+      "id": 420,
+      "start": 734.56,
+      "end": 736.74,
+      "text": "اگر کچھ سترس تو مگر اس کو رن کروں گا بھی"
+    },
+    {
+      "id": 421,
+      "start": 736.74,
+      "end": 739.7,
+      "text": "تو ہے ایم اگر جیا جائے گا"
+    },
+    {
+      "id": 422,
+      "start": 739.7,
+      "end": 741.3,
+      "text": "what about me"
+    },
+    {
+      "id": 423,
+      "start": 741.3,
+      "end": 742.7,
+      "text": "ayam a good boy"
+    },
+    {
+      "id": 424,
+      "start": 742.7,
+      "end": 744.9,
+      "text": "کو double code میں انتلوز کرنا چاہتا ہوں"
+    },
+    {
+      "id": 425,
+      "start": 744.9,
+      "end": 745.74,
+      "text": "کچھ سترسے"
+    },
+    {
+      "id": 426,
+      "start": 745.74,
+      "end": 746.92,
+      "text": "یہ تو چلنا چھیئے نا"
+    },
+    {
+      "id": 427,
+      "start": 746.92,
+      "end": 747.92,
+      "text": "اس میں کیا پلوبل میں"
+    },
+    {
+      "id": 428,
+      "start": 747.92,
+      "end": 750.22,
+      "text": "ایس آپ لکس ہو چاہ گیا گا آپ لوگ ایس ستوچھتے ہو"
+    },
+    {
+      "id": 429,
+      "start": 750.22,
+      "end": 751.22,
+      "text": "تو یہ رید لین دیکھرے ہو"
+    },
+    {
+      "id": 430,
+      "start": 751.22,
+      "end": 753.22,
+      "text": "رہا پلٹنے سنکے دی دیا ہے"
+    },
+    {
+      "id": 431,
+      "start": 753.22,
+      "end": 754.72,
+      "text": "خترے کی گھنٹی وجادی گا"
+    },
+    {
+      "id": 432,
+      "start": 754.72,
+      "end": 756.02,
+      "text": "ٹنٹنٹنٹنٹنٹنٹنٹنٹ"
+    },
+    {
+      "id": 433,
+      "start": 756.02,
+      "end": 758.22,
+      "text": "ٹیگے تو ایڈی خترے کی گھنٹی وجادی"
+    },
+    {
+      "id": 434,
+      "start": 758.22,
+      "end": 758.7,
+      "text": "دیگے دیگے دیگے"
+    },
+    {
+      "id": 435,
+      "start": 758.7,
+      "end": 760.6,
+      "text": "اس کو رن تو کرنے گی جو رہا بھی مد کرلنا"
+    },
+    {
+      "id": 436,
+      "start": 760.6,
+      "end": 761.68,
+      "text": "رہا آپ نے کر لی"
+    },
+    {
+      "id": 437,
+      "start": 761.68,
+      "end": 763.0,
+      "text": "تو یہ دیکھو یہ ہو گا"
+    },
+    {
+      "id": 438,
+      "start": 763.0,
+      "end": 764.4,
+      "text": "آپ کو ارر دیکھنے کو ملے گا"
+    },
+    {
+      "id": 439,
+      "start": 764.4,
+      "end": 765.84,
+      "text": "ان ملےٹ سرنتے سو آپ لوگ اگر"
+    },
+    {
+      "id": 440,
+      "start": 765.84,
+      "end": 767.2,
+      "text": "اس میں کیا پر آبلا میں ایر"
+    },
+    {
+      "id": 441,
+      "start": 797.2,
+      "end": 799.2,
+      "text": "تو اس کے بعد یہ جو دوگ بای کیا ہے"
+    },
+    {
+      "id": 442,
+      "start": 799.2,
+      "end": 800.2,
+      "text": "یہ کہاں بہت سرنتے سو آپ کو دیکھنے گا"
+    },
+    {
+      "id": 443,
+      "start": 800.2,
+      "end": 801.2,
+      "text": "ان ملے گا ارر"
+    },
+    {
+      "id": 444,
+      "start": 801.2,
+      "end": 802.2,
+      "text": "تو اس سے بچنے کے لئے"
+    },
+    {
+      "id": 445,
+      "start": 802.2,
+      "end": 804.2,
+      "text": "ہم لوگ دوگ کٹھ کراکٹر کا سمال نہیں کرتے ہیں"
+    },
+    {
+      "id": 446,
+      "start": 804.2,
+      "end": 807.2,
+      "text": "ہم لوگ باکسلاش دوگ کٹھ کا سمال کرتے ہیں"
+    },
+    {
+      "id": 447,
+      "start": 807.2,
+      "end": 810.2,
+      "text": "جو کی ایک دوگ کٹھ اس کے سیکنز کراکٹر ہے"
+    },
+    {
+      "id": 448,
+      "start": 810.2,
+      "end": 812.2,
+      "text": "تو یہ ایک کراکٹر ہے"
+    },
+    {
+      "id": 449,
+      "start": 812.2,
+      "end": 813.2,
+      "text": "یہ ایک کراکٹر ہے"
+    },
+    {
+      "id": 450,
+      "start": 813.2,
+      "end": 815.2,
+      "text": "اب میں اس کو رن کرنے گا"
+    },
+    {
+      "id": 451,
+      "start": 815.2,
+      "end": 816.2,
+      "text": "تو یہ یہ آم پر مجھر"
+    },
+    {
+      "id": 452,
+      "start": 816.2,
+      "end": 817.2,
+      "text": "دوگ کٹھ دیگے گا"
+    },
+    {
+      "id": 453,
+      "start": 817.2,
+      "end": 820.2,
+      "text": "اب میں اس کو رنک دوگ کٹھ کراکٹر کیا کرنے گا"
+    },
+    {
+      "id": 454,
+      "start": 820.2,
+      "end": 822.2,
+      "text": "باکسلاش دیکھا آپ کو یہاں پر نہیں دیکھا"
+    },
+    {
+      "id": 455,
+      "start": 822.2,
+      "end": 824.2,
+      "text": "but my backslash used کیا"
+    },
+    {
+      "id": 456,
+      "start": 824.2,
+      "end": 826.2,
+      "text": "کیوں کیا"
+    },
+    {
+      "id": 457,
+      "start": 826.2,
+      "end": 827.2,
+      "text": "کیوں کی my backslash"
+    },
+    {
+      "id": 458,
+      "start": 827.2,
+      "end": 829.2,
+      "text": "double coat کو used کرنے گا چاہتے ہیں"
+    },
+    {
+      "id": 459,
+      "start": 829.2,
+      "end": 830.2,
+      "text": "جو کی ایک کراکٹر ہے"
+    },
+    {
+      "id": 460,
+      "start": 830.2,
+      "end": 832.2,
+      "text": "دیکھنے میں تو دوگ رتی تو تھی لیکن یہ ایک کراکٹر ہے"
+    },
+    {
+      "id": 461,
+      "start": 832.2,
+      "end": 833.2,
+      "text": "backslash double coat"
+    },
+    {
+      "id": 462,
+      "start": 833.2,
+      "end": 835.2,
+      "text": "جو کی ایک کراکٹر آپ کو روڑیس کرتے ہیں"
+    },
+    {
+      "id": 463,
+      "start": 835.2,
+      "end": 839.2,
+      "text": "ایکсکیپ سیکنز کراکٹر ہے"
+    },
+    {
+      "id": 464,
+      "start": 839.2,
+      "end": 841.68,
+      "text": "and escape sequence character is a backslash"
+    },
+    {
+      "id": 465,
+      "start": 841.68,
+      "end": 844.2,
+      "text": "followed by the character you want to insert"
+    },
+    {
+      "id": 466,
+      "start": 874.2,
+      "end": 876.2,
+      "text": "tg 2 single good is the strength"
+    },
+    {
+      "id": 467,
+      "start": 876.2,
+      "end": 881.2,
+      "text": "so this is our escape sequence character i hope you guys understood"
+    },
+    {
+      "id": 468,
+      "start": 881.2,
+      "end": 885.2,
+      "text": "now i want to tell you about print statement"
+    },
+    {
+      "id": 469,
+      "start": 885.2,
+      "end": 889.2,
+      "text": "first of all what i want to tell you is that in print you can only"
+    },
+    {
+      "id": 470,
+      "start": 889.2,
+      "end": 891.2,
+      "text": "give you multiple values"
+    },
+    {
+      "id": 471,
+      "start": 891.2,
+      "end": 894.2,
+      "text": "i can give you 6 and 7"
+    },
+    {
+      "id": 472,
+      "start": 894.2,
+      "end": 897.2,
+      "text": "i will run 3 and i will get 3"
+    },
+    {
+      "id": 473,
+      "start": 897.2,
+      "end": 899.2,
+      "text": "this is 6 and 7"
+    },
+    {
+      "id": 474,
+      "start": 899.2,
+      "end": 902.2,
+      "text": "you can see in your computer screen"
+    },
+    {
+      "id": 475,
+      "start": 902.2,
+      "end": 905.2,
+      "text": "now i will get another parameter"
+    },
+    {
+      "id": 476,
+      "start": 905.2,
+      "end": 909.2,
+      "text": "i will get this as the sp is equal to"
+    },
+    {
+      "id": 477,
+      "start": 909.2,
+      "end": 911.2,
+      "text": "now i will run it"
+    },
+    {
+      "id": 478,
+      "start": 911.2,
+      "end": 914.2,
+      "text": "i will get this as the sp is equal to"
+    },
+    {
+      "id": 479,
+      "start": 914.2,
+      "end": 917.2,
+      "text": "this will be the separate till date"
+    },
+    {
+      "id": 480,
+      "start": 917.2,
+      "end": 919.2,
+      "text": "you can see here"
+    },
+    {
+      "id": 481,
+      "start": 919.2,
+      "end": 921.2,
+      "text": "after that till date"
+    },
+    {
+      "id": 482,
+      "start": 921.2,
+      "end": 924.2,
+      "text": "you can join"
+    },
+    {
+      "id": 483,
+      "start": 924.2,
+      "end": 926.2,
+      "text": "3 things"
+    },
+    {
+      "id": 484,
+      "start": 926.2,
+      "end": 929.2,
+      "text": "i have done in this way"
+    },
+    {
+      "id": 485,
+      "start": 929.2,
+      "end": 931.2,
+      "text": "you can do this"
+    },
+    {
+      "id": 486,
+      "start": 931.2,
+      "end": 933.2,
+      "text": "after that one more parameter"
+    },
+    {
+      "id": 487,
+      "start": 933.2,
+      "end": 935.2,
+      "text": "end is equal to"
+    },
+    {
+      "id": 488,
+      "start": 935.2,
+      "end": 937.2,
+      "text": "i will write end is equal to"
+    },
+    {
+      "id": 489,
+      "start": 937.2,
+      "end": 939.2,
+      "text": "double 0 9"
+    },
+    {
+      "id": 490,
+      "start": 939.2,
+      "end": 941.2,
+      "text": "what does it mean?"
+    },
+    {
+      "id": 491,
+      "start": 941.2,
+      "end": 943.2,
+      "text": "i will write a print statement"
+    },
+    {
+      "id": 492,
+      "start": 943.2,
+      "end": 946.2,
+      "text": "and i will write print Harry"
+    },
+    {
+      "id": 493,
+      "start": 946.2,
+      "end": 948.2,
+      "text": "and i will run it"
+    },
+    {
+      "id": 494,
+      "start": 948.2,
+      "end": 949.2,
+      "text": "you can see that"
+    },
+    {
+      "id": 495,
+      "start": 949.2,
+      "end": 951.2,
+      "text": "6 and 7"
+    },
+    {
+      "id": 496,
+      "start": 951.2,
+      "end": 953.2,
+      "text": "and the next print statement"
+    },
+    {
+      "id": 497,
+      "start": 953.2,
+      "end": 955.2,
+      "text": "will be 0 9"
+    },
+    {
+      "id": 498,
+      "start": 955.2,
+      "end": 957.2,
+      "text": "ideally we will write"
+    },
+    {
+      "id": 499,
+      "start": 957.2,
+      "end": 959.2,
+      "text": "i will write 0 9"
+    },
+    {
+      "id": 500,
+      "start": 959.2,
+      "end": 961.2,
+      "text": "and i will write backslash"
+    },
+    {
+      "id": 501,
+      "start": 961.2,
+      "end": 963.2,
+      "text": "i will put backslash and"
+    },
+    {
+      "id": 502,
+      "start": 963.2,
+      "end": 964.2,
+      "text": "i will write a note"
+    },
+    {
+      "id": 503,
+      "start": 964.2,
+      "end": 966.2,
+      "text": "bidefall backslash"
+    },
+    {
+      "id": 504,
+      "start": 966.2,
+      "end": 968.2,
+      "text": "and i will write this note"
+    },
+    {
+      "id": 505,
+      "start": 968.2,
+      "end": 970.2,
+      "text": "you should also tell"
+    },
+    {
+      "id": 506,
+      "start": 970.2,
+      "end": 972.2,
+      "text": "i will write a note"
+    },
+    {
+      "id": 507,
+      "start": 972.2,
+      "end": 974.2,
+      "text": "and i will write a note"
+    },
+    {
+      "id": 508,
+      "start": 974.2,
+      "end": 975.2,
+      "text": "so if i run the next print statement"
+    },
+    {
+      "id": 509,
+      "start": 975.2,
+      "end": 977.2,
+      "text": "i will write 0 9 backslash"
+    },
+    {
+      "id": 510,
+      "start": 977.2,
+      "end": 980.2,
+      "text": "and i will write this one"
+    },
+    {
+      "id": 511,
+      "start": 980.2,
+      "end": 982.2,
+      "text": "what difference is it"
+    },
+    {
+      "id": 512,
+      "start": 982.2,
+      "end": 984.2,
+      "text": "in the end?"
+    },
+    {
+      "id": 513,
+      "start": 984.2,
+      "end": 988.2,
+      "text": "dfult s appritter"
+    },
+    {
+      "id": 514,
+      "start": 988.2,
+      "end": 992.2,
+      "text": "vauta space"
+    },
+    {
+      "id": 515,
+      "start": 992.2,
+      "end": 994.2,
+      "text": "dfult s appritter space"
+    },
+    {
+      "id": 516,
+      "start": 994.2,
+      "end": 996.2,
+      "text": "spesy by v2 print"
+    },
+    {
+      "id": 517,
+      "start": 996.2,
+      "end": 998.2,
+      "text": "dn"
+    },
+    {
+      "id": 518,
+      "start": 998.2,
+      "end": 1000.2,
+      "text": "print"
+    },
+    {
+      "id": 519,
+      "start": 1000.2,
+      "end": 1002.2,
+      "text": "print"
+    },
+    {
+      "id": 520,
+      "start": 1002.2,
+      "end": 1004.2,
+      "text": "new line"
+    },
+    {
+      "id": 521,
+      "start": 1004.2,
+      "end": 1006.2,
+      "text": "new line"
+    },
+    {
+      "id": 522,
+      "start": 1006.2,
+      "end": 1008.2,
+      "text": "new line"
+    },
+    {
+      "id": 523,
+      "start": 1008.2,
+      "end": 1010.2,
+      "text": "new line"
+    },
+    {
+      "id": 524,
+      "start": 1010.2,
+      "end": 1012.2,
+      "text": "new line"
+    },
+    {
+      "id": 525,
+      "start": 1012.2,
+      "end": 1016.2,
+      "text": "print"
+    },
+    {
+      "id": 526,
+      "start": 1018.2,
+      "end": 1020.2,
+      "text": "print"
+    },
+    {
+      "id": 527,
+      "start": 1020.2,
+      "end": 1022.2,
+      "text": "print"
+    },
+    {
+      "id": 528,
+      "start": 1022.2,
+      "end": 1026.2,
+      "text": "print"
+    },
+    {
+      "id": 529,
+      "start": 1026.2,
+      "end": 1030.2,
+      "text": "print"
+    },
+    {
+      "id": 530,
+      "start": 1030.2,
+      "end": 1034.2,
+      "text": "print"
+    },
+    {
+      "id": 531,
+      "start": 1034.2,
+      "end": 1053.16,
+      "text": "variants"
+    },
+    {
+      "id": 532,
+      "start": 1053.16,
+      "end": 1080.28,
+      "text": "veujный viwouu"
+    },
+    {
+      "id": 533,
+      "start": 1080.28,
+      "end": 1082.28,
+      "text": "valyo zi zi single value bhi abdhe sagdhe"
+    },
+    {
+      "id": 534,
+      "start": 1082.28,
+      "end": 1085.08,
+      "text": "baat multiple values bhi doge na tabhi chalei ka"
+    },
+    {
+      "id": 535,
+      "start": 1085.08,
+      "end": 1085.88,
+      "text": "tig hai"
+    },
+    {
+      "id": 536,
+      "start": 1085.88,
+      "end": 1088.68,
+      "text": "hai hob ki mazar hai haap logu ko haap logu nye bhi"
+    },
+    {
+      "id": 537,
+      "start": 1088.68,
+      "end": 1090.68,
+      "text": "ta ghi kod access ni kya to kar le na"
+    },
+    {
+      "id": 538,
+      "start": 1090.68,
+      "end": 1091.8,
+      "text": "playlist sublog bhogman"
+    },
+    {
+      "id": 539,
+      "start": 1091.8,
+      "end": 1092.52,
+      "text": "zaru kar le na"
+    },
+    {
+      "id": 540,
+      "start": 1092.52,
+      "end": 1094.84,
+      "text": "ghi jo playlist mi saane videos ado na wale haap logu"
+    },
+    {
+      "id": 541,
+      "start": 1094.84,
+      "end": 1096.04,
+      "text": "klik kar na upar"
+    },
+    {
+      "id": 542,
+      "start": 1096.04,
+      "end": 1098.84,
+      "text": "yaha klik kar ke playlist ko bhogman kar le na"
+    },
+    {
+      "id": 543,
+      "start": 1098.84,
+      "end": 1101.16,
+      "text": "aur yaha klik kar ke s ko save kar le na"
+    },
+    {
+      "id": 544,
+      "start": 1101.16,
+      "end": 1102.84,
+      "text": "bhi gale s video me itna hai guys"
+    },
+    {
+      "id": 545,
+      "start": 1102.84,
+      "end": 1105.24,
+      "text": "thank you so much guys for watching this video"
+    },
+    {
+      "id": 546,
+      "start": 1105.24,
+      "end": 1108.44,
+      "text": "and i will see you next time"
+    }
+  ]
+}

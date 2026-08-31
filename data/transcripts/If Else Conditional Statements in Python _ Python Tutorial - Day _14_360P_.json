@@ -1,0 +1,2742 @@
+{
+  "video_stem": "If Else Conditional Statements in Python _ Python Tutorial - Day _14(360P)",
+  "video_title": "If Else Conditional Statements in Python   Python Tutorial - Day",
+  "audio_path": "D:\\RAG Base Ai\\audios\\If Else Conditional Statements in Python _ Python Tutorial - Day _14_360P_.mp3",
+  "engine": "local_whisper",
+  "model": "base",
+  "language": "hi",
+  "duration": 1166.26,
+  "total_segments": 455,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 11.68,
+      "text": "یادیں بچپل میں جب بارے شو تی دی ہم لوگ اسکول نہیں جاؤں گا اور اگر بارے ش نہیں ہی تو چلیں گیا ہے اسکولہ سے میں میں کھڑ دیسیجن میکن کرتے تھے ہم اپنے لیف میں بہت ساری دیسیجن میکن کرتے"
+    },
+    {
+      "id": 1,
+      "start": 11.68,
+      "end": 37.94,
+      "text": "اگر میں لوگ اسکولہ سے میکن کرتے ہیں، اسکولہ سے میکن کرتے ہیں"
+    },
+    {
+      "id": 2,
+      "start": 41.68,
+      "end": 43.68,
+      "text": "5th & Programming, we will use this in our video"
+    },
+    {
+      "id": 3,
+      "start": 43.68,
+      "end": 45.68,
+      "text": "i will tell you today"
+    },
+    {
+      "id": 4,
+      "start": 45.68,
+      "end": 47.68,
+      "text": "let's get started"
+    },
+    {
+      "id": 5,
+      "start": 57.68,
+      "end": 59.68,
+      "text": "i will open my Rappl"
+    },
+    {
+      "id": 6,
+      "start": 59.68,
+      "end": 61.68,
+      "text": "first of all, day 14"
+    },
+    {
+      "id": 7,
+      "start": 61.68,
+      "end": 63.68,
+      "text": "you can see here"
+    },
+    {
+      "id": 8,
+      "start": 63.68,
+      "end": 65.68,
+      "text": "in this video, i will do some work"
+    },
+    {
+      "id": 9,
+      "start": 65.68,
+      "end": 69.68,
+      "text": "for example, i will take an input"
+    },
+    {
+      "id": 10,
+      "start": 69.68,
+      "end": 73.68,
+      "text": "called intinput"
+    },
+    {
+      "id": 11,
+      "start": 73.68,
+      "end": 75.68,
+      "text": "input is in later"
+    },
+    {
+      "id": 12,
+      "start": 75.68,
+      "end": 77.68,
+      "text": "i will adjust the input"
+    },
+    {
+      "id": 13,
+      "start": 77.68,
+      "end": 79.56,
+      "text": "apparently"
+    },
+    {
+      "id": 14,
+      "start": 79.56,
+      "end": 82.96,
+      "text": "whatever input comes, i use it as a string"
+    },
+    {
+      "id": 15,
+      "start": 83.78,
+      "end": 85.76,
+      "text": "use that multiple function"
+    },
+    {
+      "id": 16,
+      "start": 87.76,
+      "end": 89.76,
+      "text": "while i will say enter your age"
+    },
+    {
+      "id": 17,
+      "start": 92.72,
+      "end": 94.72,
+      "text": "a is an age of user"
+    },
+    {
+      "id": 18,
+      "start": 94.72,
+      "end": 96.72,
+      "text": "i use this as"
+    },
+    {
+      "id": 19,
+      "start": 96.72,
+      "end": 104.52,
+      "text": "ایج ایس ار میں کوئیس طرح سے کمالکا کے اس کی ایج ایس کو پرینٹ کر دیکھاں"
+    },
+    {
+      "id": 20,
+      "start": 104.52,
+      "end": 108.78,
+      "text": "اس کے بعد میں کندیشنلی اگر اس کی ایج اٹھرہ سے زادہ ہے تو اس کو"
+    },
+    {
+      "id": 21,
+      "start": 108.78,
+      "end": 112.38,
+      "text": "дисپلے کرا سکتاں کیا آپ דریب کر سکتے ہیں آپ دریب نہیں کر سکتے ہیں"
+    },
+    {
+      "id": 22,
+      "start": 112.38,
+      "end": 117.38,
+      "text": "ان دونوں میں سے کوئی ایک چیس ٹیکہ من لوگ ایس کی جو ایج ہے وہ ہے"
+    },
+    {
+      "id": 23,
+      "start": 117.38,
+      "end": 121.84,
+      "text": "گریٹر دن ایٹین دیکھیں دو میں او اس سے کہوں گا کی آپ کیا کریں"
+    },
+    {
+      "id": 24,
+      "start": 121.84,
+      "end": 126.7,
+      "text": "میں سے کولل لگاں اینٹر ماروں گا اور اس کے بعد میں کہوں گا کی بہی پرینٹ"
+    },
+    {
+      "id": 25,
+      "start": 126.7,
+      "end": 131.94,
+      "text": "you can try اور اس کے بعد دیکھو میں ایو پیلے پر روگرام لکتے"
+    },
+    {
+      "id": 26,
+      "start": 131.94,
+      "end": 134.82,
+      "text": "ایس کے بعد آپ لوگوں سمجانوں ایک ایک کر کی کیا چیس کیا ہے"
+    },
+    {
+      "id": 27,
+      "start": 134.82,
+      "end": 138.96,
+      "text": "اس پیس کون سی دی ہے ان دیشن کیا ہے you cannot drive"
+    },
+    {
+      "id": 28,
+      "start": 138.96,
+      "end": 142.56,
+      "text": "تکیں Enter your age میں من لوگ میں نے نولیکہ your ages"
+    },
+    {
+      "id": 29,
+      "start": 142.56,
+      "end": 145.18,
+      "text": "not yet I am doing program 2 دو بارے رن کر رہوں پر رہان کو ان دونوں"
+    },
+    {
+      "id": 30,
+      "start": 145.18,
+      "end": 149.46,
+      "text": "if l statement کے ساتھ اگر میں نے نولیکہ انٹر مارا تو دیکھو you cannot"
+    },
+    {
+      "id": 31,
+      "start": 149.46,
+      "end": 153.46,
+      "text": "drive but if i write 90 or 78"
+    },
+    {
+      "id": 32,
+      "start": 153.46,
+      "end": 156.8,
+      "text": "ابھی تک چلا نہیں program 78"
+    },
+    {
+      "id": 33,
+      "start": 156.8,
+      "end": 161.46,
+      "text": "لکھوں گا گا کر in fact one big number is giving me 76"
+    },
+    {
+      "id": 34,
+      "start": 161.46,
+      "end": 165.32,
+      "text": "76 لگا your age 76 you can drive"
+    },
+    {
+      "id": 35,
+      "start": 165.32,
+      "end": 169.46,
+      "text": "لکھا رہا ہے اینٹر مجھلسے اینٹر کوللنس بیز دیتا"
+    },
+    {
+      "id": 36,
+      "start": 169.46,
+      "end": 173.58,
+      "text": "تو based on input we have determined that one can drive"
+    },
+    {
+      "id": 37,
+      "start": 173.58,
+      "end": 176.26,
+      "text": "کر سکتا ہے کی نہیں کر سکتا ہے اور اینٹر مارا چاہوں گا یہاں پر"
+    },
+    {
+      "id": 38,
+      "start": 206.26,
+      "end": 210.26,
+      "text": "greater than or equal to less than or equal to"
+    },
+    {
+      "id": 39,
+      "start": 210.26,
+      "end": 214.26,
+      "text": "and then double equal to the equal to"
+    },
+    {
+      "id": 40,
+      "start": 214.26,
+      "end": 217.26,
+      "text": "you check whether 2 numbers are equal or not"
+    },
+    {
+      "id": 41,
+      "start": 217.26,
+      "end": 219.26,
+      "text": "تو میں اذا رہا ہوں کو ایک زامل دیتا ہوں"
+    },
+    {
+      "id": 42,
+      "start": 219.26,
+      "end": 222.26,
+      "text": "میں اس پرینٹ کروں گا یہاں is greater than 18"
+    },
+    {
+      "id": 43,
+      "start": 222.26,
+      "end": 225.26,
+      "text": "اور میں اس پرینٹ کروں گا یہاں is less than equal to 18"
+    },
+    {
+      "id": 44,
+      "start": 225.26,
+      "end": 229.26,
+      "text": "اور اس کے بعد میں پرینٹ کروں گا"
+    },
+    {
+      "id": 45,
+      "start": 229.26,
+      "end": 231.26,
+      "text": "a is double equals to 18"
+    },
+    {
+      "id": 46,
+      "start": 231.26,
+      "end": 234.26,
+      "text": "اور اس کے بعد میں پرینٹ کروں گا"
+    },
+    {
+      "id": 47,
+      "start": 234.26,
+      "end": 237.26,
+      "text": "a is not equal to 18"
+    },
+    {
+      "id": 48,
+      "start": 237.26,
+      "end": 239.26,
+      "text": "یہ not equal to be a our conditional operator"
+    },
+    {
+      "id": 49,
+      "start": 239.26,
+      "end": 240.26,
+      "text": "not equal to"
+    },
+    {
+      "id": 50,
+      "start": 240.26,
+      "end": 242.26,
+      "text": "اب ایس کو پرینٹ کروں گا"
+    },
+    {
+      "id": 51,
+      "start": 242.26,
+      "end": 245.26,
+      "text": "اب ایج کو دینامی کلی لیروں as an input from the user"
+    },
+    {
+      "id": 52,
+      "start": 245.26,
+      "end": 247.26,
+      "text": "انا ایج کو رکھنا چاہوں"
+    },
+    {
+      "id": 53,
+      "start": 247.26,
+      "end": 249.26,
+      "text": "18 میں نے 18 رکھا ایج کو"
+    },
+    {
+      "id": 54,
+      "start": 249.26,
+      "end": 250.26,
+      "text": "تو اب ایک کیا ہوگا"
+    },
+    {
+      "id": 55,
+      "start": 250.26,
+      "end": 253.26,
+      "text": "کیا h is less than greater than 18"
+    },
+    {
+      "id": 56,
+      "start": 253.26,
+      "end": 255.26,
+      "text": "no it is not greater than 18"
+    },
+    {
+      "id": 57,
+      "start": 255.26,
+      "end": 257.26,
+      "text": "even if it is 18"
+    },
+    {
+      "id": 58,
+      "start": 258.26,
+      "end": 268.26,
+      "text": "وطرس فقط اافолادہ"
+    },
+    {
+      "id": 59,
+      "start": 268.26,
+      "end": 270.26,
+      "text": "اھی گاتی niż تو"
+    },
+    {
+      "id": 60,
+      "start": 270.26,
+      "end": 272.24,
+      "text": "اب JUDY قبل اس ہrei"
+    },
+    {
+      "id": 61,
+      "start": 272.24,
+      "end": 276.26,
+      "text": "ات amarکہ"
+    },
+    {
+      "id": 62,
+      "start": 276.26,
+      "end": 280.26,
+      "text": "apro pictured"
+    },
+    {
+      "id": 63,
+      "start": 280.26,
+      "end": 285.76,
+      "text": "a is less than equal to greater than equal to double equal to a is greater than 18"
+    },
+    {
+      "id": 64,
+      "start": 285.76,
+      "end": 289.76,
+      "text": "he is our Boolean type written. a is not equal to 18"
+    },
+    {
+      "id": 65,
+      "start": 289.76,
+      "end": 293.26,
+      "text": "is this true? no this is not true a is actually equal to 18"
+    },
+    {
+      "id": 66,
+      "start": 293.26,
+      "end": 295.26,
+      "text": "see we have our conditional operators"
+    },
+    {
+      "id": 67,
+      "start": 295.26,
+      "end": 297.76,
+      "text": "let me comment on this I hope you understood"
+    },
+    {
+      "id": 68,
+      "start": 297.76,
+      "end": 301.76,
+      "text": "the f statement is that conditional operator"
+    },
+    {
+      "id": 69,
+      "start": 301.76,
+      "end": 305.76,
+      "text": "that is a condition which here true or false value it will be"
+    },
+    {
+      "id": 70,
+      "start": 306.26,
+      "end": 309.76,
+      "text": "and after seeing this is true"
+    },
+    {
+      "id": 71,
+      "start": 309.76,
+      "end": 313.76,
+      "text": "if A is greater than 18 then this block of code is printed"
+    },
+    {
+      "id": 72,
+      "start": 313.76,
+      "end": 317.76,
+      "text": "and if this is not true then this block of code is printed"
+    },
+    {
+      "id": 73,
+      "start": 317.76,
+      "end": 319.76,
+      "text": "but both will never be printed"
+    },
+    {
+      "id": 74,
+      "start": 319.76,
+      "end": 322.76,
+      "text": "whether f is going inside or else it will be inside"
+    },
+    {
+      "id": 75,
+      "start": 322.76,
+      "end": 323.76,
+      "text": "both will be inside"
+    },
+    {
+      "id": 76,
+      "start": 323.76,
+      "end": 325.76,
+      "text": "now you have thought about this colon"
+    },
+    {
+      "id": 77,
+      "start": 325.76,
+      "end": 327.76,
+      "text": "and why did I keep this space?"
+    },
+    {
+      "id": 78,
+      "start": 327.76,
+      "end": 329.76,
+      "text": "why can't I give this space?"
+    },
+    {
+      "id": 79,
+      "start": 329.76,
+      "end": 331.76,
+      "text": "now see I have taken this space here"
+    },
+    {
+      "id": 80,
+      "start": 331.76,
+      "end": 332.76,
+      "text": "I have seen error"
+    },
+    {
+      "id": 81,
+      "start": 332.76,
+      "end": 334.76,
+      "text": "this space is called indentation in python"
+    },
+    {
+      "id": 82,
+      "start": 334.76,
+      "end": 337.76,
+      "text": "and modern IDEs should be used as a VSCode"
+    },
+    {
+      "id": 83,
+      "start": 337.76,
+      "end": 340.76,
+      "text": "use PYT or use Rapplid"
+    },
+    {
+      "id": 84,
+      "start": 340.76,
+      "end": 344.76,
+      "text": "if you are using it then automatically this space will be given to you"
+    },
+    {
+      "id": 85,
+      "start": 344.76,
+      "end": 346.76,
+      "text": "this space is called indentation in python"
+    },
+    {
+      "id": 86,
+      "start": 346.76,
+      "end": 350.76,
+      "text": "indentation means that you are starting a block"
+    },
+    {
+      "id": 87,
+      "start": 350.76,
+      "end": 353.76,
+      "text": "if you are using C language then you understand"
+    },
+    {
+      "id": 88,
+      "start": 353.76,
+      "end": 355.76,
+      "text": "we do not use curly brackets here"
+    },
+    {
+      "id": 89,
+      "start": 355.76,
+      "end": 360.76,
+      "text": "we will only tell you in this block that we have entered this block"
+    },
+    {
+      "id": 90,
+      "start": 360.76,
+      "end": 364.76,
+      "text": "after this we have applied a colon and then we have given a space"
+    },
+    {
+      "id": 91,
+      "start": 364.76,
+      "end": 366.76,
+      "text": "that is we have entered the block of f"
+    },
+    {
+      "id": 92,
+      "start": 366.76,
+      "end": 369.76,
+      "text": "I will enter here if I write print yes"
+    },
+    {
+      "id": 93,
+      "start": 369.76,
+      "end": 371.76,
+      "text": "then we are inside the block of f"
+    },
+    {
+      "id": 94,
+      "start": 371.76,
+      "end": 375.76,
+      "text": "if I write print no then we are inside the else"
+    },
+    {
+      "id": 95,
+      "start": 375.76,
+      "end": 378.76,
+      "text": "because we have started inside the block of f"
+    },
+    {
+      "id": 96,
+      "start": 378.76,
+      "end": 381.76,
+      "text": "and you can comment to me"
+    },
+    {
+      "id": 97,
+      "start": 381.76,
+      "end": 384.76,
+      "text": "is this inside the block of f"
+    },
+    {
+      "id": 98,
+      "start": 384.76,
+      "end": 386.76,
+      "text": "or is this inside the block?"
+    },
+    {
+      "id": 99,
+      "start": 386.76,
+      "end": 387.76,
+      "text": "no inside the block"
+    },
+    {
+      "id": 100,
+      "start": 387.76,
+      "end": 390.76,
+      "text": "if you are in the code of f"
+    },
+    {
+      "id": 101,
+      "start": 390.76,
+      "end": 392.76,
+      "text": "or is it executed?"
+    },
+    {
+      "id": 102,
+      "start": 392.76,
+      "end": 395.76,
+      "text": "then you can also write the code of f"
+    },
+    {
+      "id": 103,
+      "start": 395.76,
+      "end": 397.76,
+      "text": "if you are not in print"
+    },
+    {
+      "id": 104,
+      "start": 397.76,
+      "end": 400.76,
+      "text": "then you can also write the code of f"
+    },
+    {
+      "id": 105,
+      "start": 400.76,
+      "end": 402.76,
+      "text": "or is it not executed?"
+    },
+    {
+      "id": 106,
+      "start": 402.76,
+      "end": 404.76,
+      "text": "or is it executed?"
+    },
+    {
+      "id": 107,
+      "start": 404.76,
+      "end": 406.76,
+      "text": "if the age is greater than 18"
+    },
+    {
+      "id": 108,
+      "start": 406.76,
+      "end": 408.76,
+      "text": "I will write the age of 18"
+    },
+    {
+      "id": 109,
+      "start": 408.76,
+      "end": 410.76,
+      "text": "I know that I am 48"
+    },
+    {
+      "id": 110,
+      "start": 410.76,
+      "end": 413.76,
+      "text": "so for age 48 what is this print?"
+    },
+    {
+      "id": 111,
+      "start": 413.76,
+      "end": 414.76,
+      "text": "yes it is"
+    },
+    {
+      "id": 112,
+      "start": 414.76,
+      "end": 416.76,
+      "text": "not the same as the age of 18"
+    },
+    {
+      "id": 113,
+      "start": 416.76,
+      "end": 418.76,
+      "text": "it is written outside the block of f"
+    },
+    {
+      "id": 114,
+      "start": 418.76,
+      "end": 420.76,
+      "text": "you are inside the block of f"
+    },
+    {
+      "id": 115,
+      "start": 420.76,
+      "end": 422.76,
+      "text": "sorry it is written inside the block of f"
+    },
+    {
+      "id": 116,
+      "start": 422.76,
+      "end": 424.76,
+      "text": "because it is greater than 18"
+    },
+    {
+      "id": 117,
+      "start": 424.76,
+      "end": 426.76,
+      "text": "you can also write the age of 18"
+    },
+    {
+      "id": 118,
+      "start": 426.76,
+      "end": 429.76,
+      "text": "but if I write the age of 18"
+    },
+    {
+      "id": 119,
+      "start": 429.76,
+      "end": 431.76,
+      "text": "because it is less than 18"
+    },
+    {
+      "id": 120,
+      "start": 431.76,
+      "end": 433.76,
+      "text": "then I will do this"
+    },
+    {
+      "id": 121,
+      "start": 433.76,
+      "end": 435.76,
+      "text": "no print and this is also print"
+    },
+    {
+      "id": 122,
+      "start": 435.76,
+      "end": 438.76,
+      "text": "but if I put this in the middle"
+    },
+    {
+      "id": 123,
+      "start": 438.76,
+      "end": 441.76,
+      "text": "then you have seen the age of 18"
+    },
+    {
+      "id": 124,
+      "start": 441.76,
+      "end": 443.76,
+      "text": "because I have given an indentation"
+    },
+    {
+      "id": 125,
+      "start": 443.76,
+      "end": 445.76,
+      "text": "I will not speak about space"
+    },
+    {
+      "id": 126,
+      "start": 445.76,
+      "end": 447.76,
+      "text": "now I will do indentation"
+    },
+    {
+      "id": 127,
+      "start": 447.76,
+      "end": 449.76,
+      "text": "then when I will do indentation"
+    },
+    {
+      "id": 128,
+      "start": 449.76,
+      "end": 451.76,
+      "text": "I have already entered the block of f"
+    },
+    {
+      "id": 129,
+      "start": 451.76,
+      "end": 453.76,
+      "text": "I have already entered the block of f"
+    },
+    {
+      "id": 130,
+      "start": 453.76,
+      "end": 455.76,
+      "text": "and I have already entered the block of f"
+    },
+    {
+      "id": 131,
+      "start": 455.76,
+      "end": 457.76,
+      "text": "and because I have already entered the block of f"
+    },
+    {
+      "id": 132,
+      "start": 457.76,
+      "end": 460.76,
+      "text": "so if the age is greater than 18"
+    },
+    {
+      "id": 133,
+      "start": 460.76,
+      "end": 462.76,
+      "text": "then this print will be"
+    },
+    {
+      "id": 134,
+      "start": 462.76,
+      "end": 464.76,
+      "text": "but if I put this in the middle"
+    },
+    {
+      "id": 135,
+      "start": 464.76,
+      "end": 467.76,
+      "text": "then this print will not be"
+    },
+    {
+      "id": 136,
+      "start": 467.76,
+      "end": 469.76,
+      "text": "you see for age 78"
+    },
+    {
+      "id": 137,
+      "start": 469.76,
+      "end": 471.76,
+      "text": "for age 78"
+    },
+    {
+      "id": 138,
+      "start": 471.76,
+      "end": 473.76,
+      "text": "and here this print is also print"
+    },
+    {
+      "id": 139,
+      "start": 473.76,
+      "end": 475.76,
+      "text": "because this is the belt"
+    },
+    {
+      "id": 140,
+      "start": 475.76,
+      "end": 477.76,
+      "text": "in this way we have seen the age of 18"
+    },
+    {
+      "id": 141,
+      "start": 477.76,
+      "end": 479.76,
+      "text": "from the same way we have a"
+    },
+    {
+      "id": 142,
+      "start": 479.76,
+      "end": 481.76,
+      "text": "L-SIF statement"
+    },
+    {
+      "id": 143,
+      "start": 481.76,
+      "end": 483.76,
+      "text": "we have a nested age of 18"
+    },
+    {
+      "id": 144,
+      "start": 483.76,
+      "end": 485.76,
+      "text": "so I will talk about everything in this video"
+    },
+    {
+      "id": 145,
+      "start": 485.76,
+      "end": 487.76,
+      "text": "I have written all this"
+    },
+    {
+      "id": 146,
+      "start": 487.76,
+      "end": 489.76,
+      "text": "and I will tell you the same thing"
+    },
+    {
+      "id": 147,
+      "start": 489.76,
+      "end": 491.76,
+      "text": "if the evaluate is true"
+    },
+    {
+      "id": 148,
+      "start": 491.76,
+      "end": 493.76,
+      "text": "then it will enter the f"
+    },
+    {
+      "id": 149,
+      "start": 493.76,
+      "end": 495.76,
+      "text": "so I have written the symbol of the belt"
+    },
+    {
+      "id": 150,
+      "start": 495.76,
+      "end": 497.76,
+      "text": "so let's make a new file in the template"
+    },
+    {
+      "id": 151,
+      "start": 497.76,
+      "end": 499.76,
+      "text": "I was working with only one file"
+    },
+    {
+      "id": 152,
+      "start": 499.76,
+      "end": 501.76,
+      "text": "I will make a new file"
+    },
+    {
+      "id": 153,
+      "start": 501.76,
+      "end": 503.76,
+      "text": "if I will make a new file"
+    },
+    {
+      "id": 154,
+      "start": 503.76,
+      "end": 505.76,
+      "text": "so I have made a new file"
+    },
+    {
+      "id": 155,
+      "start": 505.76,
+      "end": 507.76,
+      "text": "I will copy it"
+    },
+    {
+      "id": 156,
+      "start": 507.76,
+      "end": 509.76,
+      "text": "I will paste it and run it"
+    },
+    {
+      "id": 157,
+      "start": 509.76,
+      "end": 511.76,
+      "text": "so what is happening here?"
+    },
+    {
+      "id": 158,
+      "start": 511.76,
+      "end": 513.76,
+      "text": "Apple price is 200"
+    },
+    {
+      "id": 159,
+      "start": 513.76,
+      "end": 515.76,
+      "text": "so I have run the main"
+    },
+    {
+      "id": 160,
+      "start": 515.76,
+      "end": 517.76,
+      "text": "I will stop it"
+    },
+    {
+      "id": 161,
+      "start": 517.76,
+      "end": 519.76,
+      "text": "I want to run the main file"
+    },
+    {
+      "id": 162,
+      "start": 519.76,
+      "end": 521.76,
+      "text": "and actually the template of Python"
+    },
+    {
+      "id": 163,
+      "start": 521.76,
+      "end": 523.76,
+      "text": "is in the template of Python"
+    },
+    {
+      "id": 164,
+      "start": 523.76,
+      "end": 525.76,
+      "text": "there is a main.py file"
+    },
+    {
+      "id": 165,
+      "start": 525.76,
+      "end": 527.76,
+      "text": "so I will do the work here"
+    },
+    {
+      "id": 166,
+      "start": 527.76,
+      "end": 531.76,
+      "text": "I will open the console and I will open the shell"
+    },
+    {
+      "id": 167,
+      "start": 531.76,
+      "end": 533.76,
+      "text": "and I will write Python"
+    },
+    {
+      "id": 168,
+      "start": 533.76,
+      "end": 535.76,
+      "text": "if I will write the file"
+    },
+    {
+      "id": 169,
+      "start": 535.76,
+      "end": 537.76,
+      "text": "if I will write the file"
+    },
+    {
+      "id": 170,
+      "start": 537.76,
+      "end": 539.76,
+      "text": "and Alexa do not add apples"
+    },
+    {
+      "id": 171,
+      "start": 539.76,
+      "end": 541.76,
+      "text": "to the cart"
+    },
+    {
+      "id": 172,
+      "start": 541.76,
+      "end": 543.76,
+      "text": "why do I see this?"
+    },
+    {
+      "id": 173,
+      "start": 543.76,
+      "end": 545.76,
+      "text": "I will put the shell here"
+    },
+    {
+      "id": 174,
+      "start": 545.76,
+      "end": 547.76,
+      "text": "why do I want to tell you"
+    },
+    {
+      "id": 175,
+      "start": 547.76,
+      "end": 549.76,
+      "text": "Apple price is 210"
+    },
+    {
+      "id": 176,
+      "start": 549.76,
+      "end": 551.76,
+      "text": "and after that you can see my budget is 200"
+    },
+    {
+      "id": 177,
+      "start": 551.76,
+      "end": 553.76,
+      "text": "I said if the price is small"
+    },
+    {
+      "id": 178,
+      "start": 553.76,
+      "end": 557.76,
+      "text": "then obviously if the budget is big"
+    },
+    {
+      "id": 179,
+      "start": 557.76,
+      "end": 559.76,
+      "text": "then I will add the price"
+    },
+    {
+      "id": 180,
+      "start": 559.76,
+      "end": 563.76,
+      "text": "I will say Alexa add 1 kg apples to the cart"
+    },
+    {
+      "id": 181,
+      "start": 563.76,
+      "end": 565.76,
+      "text": "and I will say do not add"
+    },
+    {
+      "id": 182,
+      "start": 565.76,
+      "end": 567.76,
+      "text": "so I have done the process of if else"
+    },
+    {
+      "id": 183,
+      "start": 567.76,
+      "end": 569.76,
+      "text": "it is very simple example"
+    },
+    {
+      "id": 184,
+      "start": 569.76,
+      "end": 571.76,
+      "text": "we have taken it"
+    },
+    {
+      "id": 185,
+      "start": 571.76,
+      "end": 573.76,
+      "text": "so we will move on"
+    },
+    {
+      "id": 186,
+      "start": 573.76,
+      "end": 575.76,
+      "text": "we will see about the live statement"
+    },
+    {
+      "id": 187,
+      "start": 575.76,
+      "end": 577.76,
+      "text": "if you want to know"
+    },
+    {
+      "id": 188,
+      "start": 577.76,
+      "end": 579.76,
+      "text": "that I have more statements"
+    },
+    {
+      "id": 189,
+      "start": 579.76,
+      "end": 581.76,
+      "text": "to execute based on certain condition"
+    },
+    {
+      "id": 190,
+      "start": 581.76,
+      "end": 583.76,
+      "text": "if you want to know"
+    },
+    {
+      "id": 191,
+      "start": 583.76,
+      "end": 585.76,
+      "text": "that if you want to buy a budget"
+    },
+    {
+      "id": 192,
+      "start": 585.76,
+      "end": 587.76,
+      "text": "then the budget is very low"
+    },
+    {
+      "id": 193,
+      "start": 587.76,
+      "end": 589.76,
+      "text": "so maybe"
+    },
+    {
+      "id": 194,
+      "start": 589.76,
+      "end": 591.76,
+      "text": "if you want to buy apples"
+    },
+    {
+      "id": 195,
+      "start": 591.76,
+      "end": 593.76,
+      "text": "then you should not buy apples"
+    },
+    {
+      "id": 196,
+      "start": 593.76,
+      "end": 595.76,
+      "text": "if you want to buy apples"
+    },
+    {
+      "id": 197,
+      "start": 595.76,
+      "end": 597.76,
+      "text": "then you should not buy"
+    },
+    {
+      "id": 198,
+      "start": 597.76,
+      "end": 599.76,
+      "text": "so I will do the work"
+    },
+    {
+      "id": 199,
+      "start": 599.76,
+      "end": 601.76,
+      "text": "if you want to buy apples"
+    },
+    {
+      "id": 200,
+      "start": 601.76,
+      "end": 603.76,
+      "text": "then you should check the condition"
+    },
+    {
+      "id": 201,
+      "start": 603.76,
+      "end": 605.76,
+      "text": "and I will say"
+    },
+    {
+      "id": 202,
+      "start": 605.76,
+      "end": 607.76,
+      "text": "Apple price"
+    },
+    {
+      "id": 203,
+      "start": 607.76,
+      "end": 609.76,
+      "text": "or budget minus apple price"
+    },
+    {
+      "id": 204,
+      "start": 609.76,
+      "end": 611.76,
+      "text": "what am I doing here"
+    },
+    {
+      "id": 205,
+      "start": 611.76,
+      "end": 613.76,
+      "text": "budget minus apple price"
+    },
+    {
+      "id": 206,
+      "start": 613.76,
+      "end": 615.76,
+      "text": "is greater than"
+    },
+    {
+      "id": 207,
+      "start": 615.76,
+      "end": 617.76,
+      "text": "which I have money"
+    },
+    {
+      "id": 208,
+      "start": 617.76,
+      "end": 619.76,
+      "text": "I have 20,000 rupees"
+    },
+    {
+      "id": 209,
+      "start": 619.76,
+      "end": 621.76,
+      "text": "and apple is 10000 rupees"
+    },
+    {
+      "id": 210,
+      "start": 621.76,
+      "end": 623.76,
+      "text": "so if I have money"
+    },
+    {
+      "id": 211,
+      "start": 623.76,
+      "end": 625.76,
+      "text": "that means that this money"
+    },
+    {
+      "id": 212,
+      "start": 625.76,
+      "end": 627.76,
+      "text": "will save me after buying apple"
+    },
+    {
+      "id": 213,
+      "start": 627.76,
+      "end": 629.76,
+      "text": "I see my budget is"
+    },
+    {
+      "id": 214,
+      "start": 629.76,
+      "end": 631.76,
+      "text": "10000 rupees"
+    },
+    {
+      "id": 215,
+      "start": 631.76,
+      "end": 633.76,
+      "text": "and I simplify it"
+    },
+    {
+      "id": 216,
+      "start": 633.76,
+      "end": 635.76,
+      "text": "so 10000 is my budget"
+    },
+    {
+      "id": 217,
+      "start": 635.76,
+      "end": 637.76,
+      "text": "so if the price is 50%"
+    },
+    {
+      "id": 218,
+      "start": 637.76,
+      "end": 639.76,
+      "text": "I will buy the apples"
+    },
+    {
+      "id": 219,
+      "start": 639.76,
+      "end": 641.76,
+      "text": "but"
+    },
+    {
+      "id": 220,
+      "start": 641.76,
+      "end": 643.76,
+      "text": "LF"
+    },
+    {
+      "id": 221,
+      "start": 643.76,
+      "end": 645.76,
+      "text": "but if the budget"
+    },
+    {
+      "id": 222,
+      "start": 645.76,
+      "end": 647.76,
+      "text": "minus apple price"
+    },
+    {
+      "id": 223,
+      "start": 647.76,
+      "end": 649.76,
+      "text": "is"
+    },
+    {
+      "id": 224,
+      "start": 649.76,
+      "end": 651.76,
+      "text": "greater than 20"
+    },
+    {
+      "id": 225,
+      "start": 651.76,
+      "end": 653.76,
+      "text": "or greater than 70"
+    },
+    {
+      "id": 226,
+      "start": 653.76,
+      "end": 655.76,
+      "text": "then what will I do"
+    },
+    {
+      "id": 227,
+      "start": 655.76,
+      "end": 657.76,
+      "text": "I will print"
+    },
+    {
+      "id": 228,
+      "start": 657.76,
+      "end": 659.76,
+      "text": "it is okay"
+    },
+    {
+      "id": 229,
+      "start": 659.76,
+      "end": 661.76,
+      "text": "I will print it"
+    },
+    {
+      "id": 230,
+      "start": 661.76,
+      "end": 663.76,
+      "text": "now I will do this"
+    },
+    {
+      "id": 231,
+      "start": 663.76,
+      "end": 665.76,
+      "text": "so you can see"
+    },
+    {
+      "id": 232,
+      "start": 665.76,
+      "end": 667.76,
+      "text": "I will print it"
+    },
+    {
+      "id": 233,
+      "start": 667.76,
+      "end": 669.76,
+      "text": "like this"
+    },
+    {
+      "id": 234,
+      "start": 669.76,
+      "end": 671.76,
+      "text": "add 1 kg apples"
+    },
+    {
+      "id": 235,
+      "start": 671.76,
+      "end": 673.76,
+      "text": "what happened"
+    },
+    {
+      "id": 236,
+      "start": 673.76,
+      "end": 675.76,
+      "text": "so this is how I execute"
+    },
+    {
+      "id": 237,
+      "start": 675.76,
+      "end": 677.76,
+      "text": "if the condition falls"
+    },
+    {
+      "id": 238,
+      "start": 677.76,
+      "end": 679.76,
+      "text": "then check this"
+    },
+    {
+      "id": 239,
+      "start": 679.76,
+      "end": 681.76,
+      "text": "and so on"
+    },
+    {
+      "id": 240,
+      "start": 681.76,
+      "end": 683.76,
+      "text": "let me change the example"
+    },
+    {
+      "id": 241,
+      "start": 683.76,
+      "end": 685.76,
+      "text": "and I will revert the"
+    },
+    {
+      "id": 242,
+      "start": 685.76,
+      "end": 687.76,
+      "text": "ifl.py"
+    },
+    {
+      "id": 243,
+      "start": 687.76,
+      "end": 689.76,
+      "text": "and I will copy"
+    },
+    {
+      "id": 244,
+      "start": 689.76,
+      "end": 691.76,
+      "text": "this for a good example"
+    },
+    {
+      "id": 245,
+      "start": 691.76,
+      "end": 693.76,
+      "text": "so here"
+    },
+    {
+      "id": 246,
+      "start": 693.76,
+      "end": 695.76,
+      "text": "ifl statements"
+    },
+    {
+      "id": 247,
+      "start": 695.76,
+      "end": 697.76,
+      "text": "ifl statements"
+    },
+    {
+      "id": 248,
+      "start": 697.76,
+      "end": 699.76,
+      "text": "I copy this"
+    },
+    {
+      "id": 249,
+      "start": 699.76,
+      "end": 701.76,
+      "text": "and I will make the"
+    },
+    {
+      "id": 250,
+      "start": 701.76,
+      "end": 703.76,
+      "text": "program of the"
+    },
+    {
+      "id": 251,
+      "start": 703.76,
+      "end": 705.76,
+      "text": "LF.py"
+    },
+    {
+      "id": 252,
+      "start": 705.76,
+      "end": 707.76,
+      "text": "program is"
+    },
+    {
+      "id": 253,
+      "start": 707.76,
+      "end": 709.76,
+      "text": "the value of the name"
+    },
+    {
+      "id": 254,
+      "start": 709.76,
+      "end": 711.76,
+      "text": "and the value"
+    },
+    {
+      "id": 255,
+      "start": 711.76,
+      "end": 713.76,
+      "text": "and the value"
+    },
+    {
+      "id": 256,
+      "start": 713.76,
+      "end": 715.76,
+      "text": "of the name"
+    },
+    {
+      "id": 257,
+      "start": 715.76,
+      "end": 717.76,
+      "text": "I have done it"
+    },
+    {
+      "id": 258,
+      "start": 717.76,
+      "end": 719.76,
+      "text": "but the number is"
+    },
+    {
+      "id": 259,
+      "start": 719.76,
+      "end": 721.76,
+      "text": "positive"
+    },
+    {
+      "id": 260,
+      "start": 721.76,
+      "end": 723.76,
+      "text": "or 0"
+    },
+    {
+      "id": 261,
+      "start": 723.76,
+      "end": 725.76,
+      "text": "or positive"
+    },
+    {
+      "id": 262,
+      "start": 725.76,
+      "end": 727.76,
+      "text": "and if I"
+    },
+    {
+      "id": 263,
+      "start": 727.76,
+      "end": 729.76,
+      "text": "write python"
+    },
+    {
+      "id": 264,
+      "start": 729.76,
+      "end": 731.76,
+      "text": "and write"
+    },
+    {
+      "id": 265,
+      "start": 731.76,
+      "end": 733.76,
+      "text": "LF.py"
+    },
+    {
+      "id": 266,
+      "start": 733.76,
+      "end": 735.76,
+      "text": "and the value of the name"
+    },
+    {
+      "id": 267,
+      "start": 735.76,
+      "end": 737.76,
+      "text": "I will write the program"
+    },
+    {
+      "id": 268,
+      "start": 737.76,
+      "end": 739.76,
+      "text": "and the number is negative"
+    },
+    {
+      "id": 269,
+      "start": 739.76,
+      "end": 741.76,
+      "text": "and if I give 0"
+    },
+    {
+      "id": 270,
+      "start": 741.76,
+      "end": 743.76,
+      "text": "then the number is 0"
+    },
+    {
+      "id": 271,
+      "start": 743.76,
+      "end": 745.76,
+      "text": "and you can see"
+    },
+    {
+      "id": 272,
+      "start": 745.76,
+      "end": 747.76,
+      "text": "this is how to do it"
+    },
+    {
+      "id": 273,
+      "start": 747.76,
+      "end": 749.76,
+      "text": "if it is true"
+    },
+    {
+      "id": 274,
+      "start": 749.76,
+      "end": 751.76,
+      "text": "then only 1 is"
+    },
+    {
+      "id": 275,
+      "start": 751.76,
+      "end": 753.76,
+      "text": "executed"
+    },
+    {
+      "id": 276,
+      "start": 753.76,
+      "end": 755.76,
+      "text": "if the condition is true"
+    },
+    {
+      "id": 277,
+      "start": 755.76,
+      "end": 757.76,
+      "text": "but if the condition is not true"
+    },
+    {
+      "id": 278,
+      "start": 757.76,
+      "end": 759.76,
+      "text": "then it will go"
+    },
+    {
+      "id": 279,
+      "start": 759.76,
+      "end": 761.76,
+      "text": "and try to match it"
+    },
+    {
+      "id": 280,
+      "start": 761.76,
+      "end": 763.76,
+      "text": "if you know"
+    },
+    {
+      "id": 281,
+      "start": 763.76,
+      "end": 765.76,
+      "text": "if there is another"
+    },
+    {
+      "id": 282,
+      "start": 765.76,
+      "end": 767.76,
+      "text": "LF"
+    },
+    {
+      "id": 283,
+      "start": 767.76,
+      "end": 769.76,
+      "text": "if num is equal"
+    },
+    {
+      "id": 284,
+      "start": 769.76,
+      "end": 771.76,
+      "text": "to minus"
+    },
+    {
+      "id": 285,
+      "start": 771.76,
+      "end": 773.76,
+      "text": "triple line"
+    },
+    {
+      "id": 286,
+      "start": 773.76,
+      "end": 775.76,
+      "text": "because it is minus"
+    },
+    {
+      "id": 287,
+      "start": 775.76,
+      "end": 777.76,
+      "text": "triple line"
+    },
+    {
+      "id": 288,
+      "start": 777.76,
+      "end": 779.76,
+      "text": "and if it is"
+    },
+    {
+      "id": 289,
+      "start": 779.76,
+      "end": 781.76,
+      "text": "triple line"
+    },
+    {
+      "id": 290,
+      "start": 781.76,
+      "end": 783.76,
+      "text": "I will do it"
+    },
+    {
+      "id": 291,
+      "start": 783.76,
+      "end": 785.76,
+      "text": "else"
+    },
+    {
+      "id": 292,
+      "start": 785.76,
+      "end": 787.76,
+      "text": "if I do it"
+    },
+    {
+      "id": 293,
+      "start": 787.76,
+      "end": 789.76,
+      "text": "then it is"
+    },
+    {
+      "id": 294,
+      "start": 789.76,
+      "end": 791.76,
+      "text": "not special"
+    },
+    {
+      "id": 295,
+      "start": 791.76,
+      "end": 793.76,
+      "text": "then how to do it"
+    },
+    {
+      "id": 296,
+      "start": 793.76,
+      "end": 795.76,
+      "text": "if the condition is true"
+    },
+    {
+      "id": 297,
+      "start": 795.76,
+      "end": 797.76,
+      "text": "then it will go"
+    },
+    {
+      "id": 298,
+      "start": 797.76,
+      "end": 799.76,
+      "text": "and try to match it"
+    },
+    {
+      "id": 299,
+      "start": 799.76,
+      "end": 801.76,
+      "text": "here"
+    },
+    {
+      "id": 300,
+      "start": 801.76,
+      "end": 803.76,
+      "text": "I will write"
+    },
+    {
+      "id": 301,
+      "start": 803.76,
+      "end": 805.76,
+      "text": "I am happy now"
+    },
+    {
+      "id": 302,
+      "start": 805.76,
+      "end": 807.76,
+      "text": "this will be happy"
+    },
+    {
+      "id": 303,
+      "start": 807.76,
+      "end": 809.76,
+      "text": "and I will do it"
+    },
+    {
+      "id": 304,
+      "start": 809.76,
+      "end": 811.76,
+      "text": "and once the condition is"
+    },
+    {
+      "id": 305,
+      "start": 811.76,
+      "end": 813.76,
+      "text": "matched"
+    },
+    {
+      "id": 306,
+      "start": 813.76,
+      "end": 815.76,
+      "text": "then it will go"
+    },
+    {
+      "id": 307,
+      "start": 815.76,
+      "end": 817.76,
+      "text": "and if it is true"
+    },
+    {
+      "id": 308,
+      "start": 817.76,
+      "end": 819.76,
+      "text": "then it will go"
+    },
+    {
+      "id": 309,
+      "start": 819.76,
+      "end": 821.76,
+      "text": "and if it is true"
+    },
+    {
+      "id": 310,
+      "start": 821.76,
+      "end": 823.76,
+      "text": "then it will go"
+    },
+    {
+      "id": 311,
+      "start": 823.76,
+      "end": 825.76,
+      "text": "and if it is true"
+    },
+    {
+      "id": 312,
+      "start": 825.76,
+      "end": 827.76,
+      "text": "then it will go"
+    },
+    {
+      "id": 313,
+      "start": 827.76,
+      "end": 829.76,
+      "text": "and try to match"
+    },
+    {
+      "id": 314,
+      "start": 829.76,
+      "end": 831.76,
+      "text": "the condition is 0"
+    },
+    {
+      "id": 315,
+      "start": 831.76,
+      "end": 833.76,
+      "text": "not equal"
+    },
+    {
+      "id": 316,
+      "start": 833.76,
+      "end": 835.76,
+      "text": "to the upper left"
+    },
+    {
+      "id": 317,
+      "start": 835.76,
+      "end": 837.76,
+      "text": "those types of positions"
+    },
+    {
+      "id": 318,
+      "start": 837.76,
+      "end": 840.76,
+      "text": "call it"
+    },
+    {
+      "id": 319,
+      "start": 843.76,
+      "end": 845.76,
+      "text": "twice double"
+    },
+    {
+      "id": 320,
+      "start": 845.76,
+      "end": 847.76,
+      "text": "double"
+    },
+    {
+      "id": 321,
+      "start": 847.76,
+      "end": 849.76,
+      "text": "double 0"
+    },
+    {
+      "id": 322,
+      "start": 849.76,
+      "end": 851.76,
+      "text": "LF"
+    },
+    {
+      "id": 323,
+      "start": 851.76,
+      "end": 853.76,
+      "text": "in this case"
+    },
+    {
+      "id": 324,
+      "start": 853.76,
+      "end": 855.76,
+      "text": "it will come"
+    },
+    {
+      "id": 325,
+      "start": 855.76,
+      "end": 857.76,
+      "text": "இயے آبر جمپو رہا ہے"
+    },
+    {
+      "id": 326,
+      "start": 857.76,
+      "end": 859.26,
+      "text": "i am happy now"
+    },
+    {
+      "id": 327,
+      "start": 859.26,
+      "end": 860.76,
+      "text": "مجھے دیکھنے کو ملے گا"
+    },
+    {
+      "id": 328,
+      "start": 860.76,
+      "end": 861.76,
+      "text": "تو یہاں پر دیکھو"
+    },
+    {
+      "id": 329,
+      "start": 861.76,
+      "end": 863.3,
+      "text": "ایک تو اس کے انڈر کا کوڑ دیکھنے کو ملے گا"
+    },
+    {
+      "id": 330,
+      "start": 863.3,
+      "end": 864.12,
+      "text": "اور i am happy now"
+    },
+    {
+      "id": 331,
+      "start": 864.12,
+      "end": 866.12,
+      "text": "تو ملے گای دیکھنے کو چاں کچھ بھی ایک سکیوٹو"
+    },
+    {
+      "id": 332,
+      "start": 866.12,
+      "end": 868.46,
+      "text": "enter the value of number 7"
+    },
+    {
+      "id": 333,
+      "start": 868.46,
+      "end": 870.46,
+      "text": "number is positive"
+    },
+    {
+      "id": 334,
+      "start": 870.46,
+      "end": 871.26,
+      "text": "i am happy now"
+    },
+    {
+      "id": 335,
+      "start": 871.26,
+      "end": 872.46,
+      "text": "enter the value of number"
+    },
+    {
+      "id": 336,
+      "start": 872.46,
+      "end": 874.56,
+      "text": "malo minus 9"
+    },
+    {
+      "id": 337,
+      "start": 874.56,
+      "end": 875.56,
+      "text": "number is negative"
+    },
+    {
+      "id": 338,
+      "start": 875.56,
+      "end": 876.56,
+      "text": "i am happy now"
+    },
+    {
+      "id": 339,
+      "start": 876.56,
+      "end": 877.56,
+      "text": "triple line"
+    },
+    {
+      "id": 340,
+      "start": 877.56,
+      "end": 878.76,
+      "text": "number is special"
+    },
+    {
+      "id": 341,
+      "start": 878.76,
+      "end": 879.46,
+      "text": "i am happy now"
+    },
+    {
+      "id": 342,
+      "start": 879.46,
+      "end": 880.86,
+      "text": "so i am happy now"
+    },
+    {
+      "id": 343,
+      "start": 880.86,
+      "end": 882.56,
+      "text": "کا اس if else"
+    },
+    {
+      "id": 344,
+      "start": 882.56,
+      "end": 884.06,
+      "text": "ladder سے کوئی مطلب نہیں ہے"
+    },
+    {
+      "id": 345,
+      "start": 884.06,
+      "end": 886.06,
+      "text": "کوئی مطلب نہیں ہے"
+    },
+    {
+      "id": 346,
+      "start": 886.06,
+      "end": 888.06,
+      "text": "اس if else ladder سے"
+    },
+    {
+      "id": 347,
+      "start": 888.06,
+      "end": 889.46,
+      "text": "if alif alif"
+    },
+    {
+      "id": 348,
+      "start": 889.46,
+      "end": 891.46,
+      "text": "کتھنے بھی منچا ہے میں alif la'a sarpnum"
+    },
+    {
+      "id": 349,
+      "start": 891.46,
+      "end": 894.46,
+      "text": "و وہ سب چیک ہوتے رہیں جب تکنڈیشن مجھنے ہو جاتی"
+    },
+    {
+      "id": 350,
+      "start": 894.46,
+      "end": 895.46,
+      "text": "تو اس طنہ سے"
+    },
+    {
+      "id": 351,
+      "start": 895.46,
+      "end": 896.46,
+      "text": "if else alif"
+    },
+    {
+      "id": 352,
+      "start": 896.46,
+      "end": 897.46,
+      "text": "کام کرتے ہیں"
+    },
+    {
+      "id": 353,
+      "start": 897.46,
+      "end": 899.46,
+      "text": "I hope you understood"
+    },
+    {
+      "id": 354,
+      "start": 899.46,
+      "end": 901.46,
+      "text": "اب اس کے بعد میں آپ کو nest state"
+    },
+    {
+      "id": 355,
+      "start": 901.46,
+      "end": 902.46,
+      "text": "کی نام سے ایک program"
+    },
+    {
+      "id": 356,
+      "start": 902.46,
+      "end": 903.66,
+      "text": "بنا کرتے تھا اس کا نام میں رکھوں گا"
+    },
+    {
+      "id": 357,
+      "start": 903.66,
+      "end": 905.16,
+      "text": "nested.pms کا"
+    },
+    {
+      "id": 358,
+      "start": 905.16,
+      "end": 906.16,
+      "text": "Rename کر کے ذرا"
+    },
+    {
+      "id": 359,
+      "start": 906.16,
+      "end": 907.16,
+      "text": "Rename"
+    },
+    {
+      "id": 360,
+      "start": 907.16,
+      "end": 908.06,
+      "text": "Spelling Thicker"
+    },
+    {
+      "id": 361,
+      "start": 908.06,
+      "end": 908.86,
+      "text": "دیکھنے کی"
+    },
+    {
+      "id": 362,
+      "start": 908.86,
+      "end": 910.66,
+      "text": "بسے کبھی بھی نہ پیتن کے کیورٹ"
+    },
+    {
+      "id": 363,
+      "start": 910.66,
+      "end": 912.36,
+      "text": "پیتن کے پاکیج"
+    },
+    {
+      "id": 364,
+      "start": 912.46,
+      "end": 913.46,
+      "text": "ان کے نام سے program"
+    },
+    {
+      "id": 365,
+      "start": 913.46,
+      "end": 914.16,
+      "text": "نہیں بنانا چی"
+    },
+    {
+      "id": 366,
+      "start": 914.16,
+      "end": 915.46,
+      "text": "اسی میں اس کا نام رکھ دوگا"
+    },
+    {
+      "id": 367,
+      "start": 915.46,
+      "end": 917.46,
+      "text": "myif.p w"
+    },
+    {
+      "id": 368,
+      "start": 917.46,
+      "end": 918.06,
+      "text": "دیکھنے کی"
+    },
+    {
+      "id": 369,
+      "start": 918.06,
+      "end": 918.56,
+      "text": "because if"
+    },
+    {
+      "id": 370,
+      "start": 918.56,
+      "end": 919.16,
+      "text": "جو ہے وہ"
+    },
+    {
+      "id": 371,
+      "start": 919.16,
+      "end": 920.46,
+      "text": "ہمارا پیتن میں کیورٹ"
+    },
+    {
+      "id": 372,
+      "start": 920.46,
+      "end": 921.24,
+      "text": "میں نہیں چاہتا کی"
+    },
+    {
+      "id": 373,
+      "start": 921.24,
+      "end": 921.96,
+      "text": "give word clash"
+    },
+    {
+      "id": 374,
+      "start": 921.96,
+      "end": 922.46,
+      "text": "or any file"
+    },
+    {
+      "id": 375,
+      "start": 922.46,
+      "end": 923.46,
+      "text": "کنام clash"
+    },
+    {
+      "id": 376,
+      "start": 923.46,
+      "end": 923.96,
+      "text": "or any class"
+    },
+    {
+      "id": 377,
+      "start": 923.96,
+      "end": 924.66,
+      "text": "ایک بہتی"
+    },
+    {
+      "id": 378,
+      "start": 924.66,
+      "end": 925.46,
+      "text": "کلاسے کا لیرڈا رہتا ہے"
+    },
+    {
+      "id": 379,
+      "start": 925.46,
+      "end": 926.66,
+      "text": "پیتن میں جس میں کیا ہوتا ہے کہ"
+    },
+    {
+      "id": 380,
+      "start": 926.66,
+      "end": 928.16,
+      "text": "اب موڑڈول کے نام سے"
+    },
+    {
+      "id": 381,
+      "start": 928.16,
+      "end": 929.16,
+      "text": "اگر file بناتے ہو"
+    },
+    {
+      "id": 382,
+      "start": 929.16,
+      "end": 930.06,
+      "text": "تو وہ mordu"
+    },
+    {
+      "id": 383,
+      "start": 930.06,
+      "end": 930.66,
+      "text": "میں نہیں دیکھتا ہے"
+    },
+    {
+      "id": 384,
+      "start": 930.66,
+      "end": 931.36,
+      "text": "اپنی file میں"
+    },
+    {
+      "id": 385,
+      "start": 931.36,
+      "end": 932.26,
+      "text": "دیکھتا ہے تو"
+    },
+    {
+      "id": 386,
+      "start": 932.26,
+      "end": 932.72,
+      "text": "error une"
+    },
+    {
+      "id": 387,
+      "start": 932.72,
+      "end": 933.36,
+      "text": "لگ جاتا ہے"
+    },
+    {
+      "id": 388,
+      "start": 933.36,
+      "end": 934.06,
+      "text": "اس لیکھن بی بھی اپنی بھی"
+    },
+    {
+      "id": 389,
+      "start": 934.06,
+      "end": 934.26,
+      "text": "اپنی بھی اپنی بھی"
+    },
+    {
+      "id": 390,
+      "start": 934.26,
+      "end": 934.56,
+      "text": "بیسی mordu"
+    },
+    {
+      "id": 391,
+      "start": 934.56,
+      "end": 935.26,
+      "text": "کے ساتھ کام کروی"
+    },
+    {
+      "id": 392,
+      "start": 935.26,
+      "end": 936.26,
+      "text": "جنگو"
+    },
+    {
+      "id": 393,
+      "start": 936.26,
+      "end": 936.62,
+      "text": "flas"
+    },
+    {
+      "id": 394,
+      "start": 936.62,
+      "end": 936.96,
+      "text": "dot"
+    },
+    {
+      "id": 395,
+      "start": 936.96,
+      "end": 937.06,
+      "text": "p"
+    },
+    {
+      "id": 396,
+      "start": 937.06,
+      "end": 937.16,
+      "text": "y"
+    },
+    {
+      "id": 397,
+      "start": 937.16,
+      "end": 937.46,
+      "text": "num"
+    },
+    {
+      "id": 398,
+      "start": 937.46,
+      "end": 937.86,
+      "text": "dhan"
+    },
+    {
+      "id": 399,
+      "start": 937.86,
+      "end": 938.16,
+      "text": "program"
+    },
+    {
+      "id": 400,
+      "start": 938.16,
+      "end": 938.8,
+      "text": "jango"
+    },
+    {
+      "id": 401,
+      "start": 938.8,
+      "end": 939.06,
+      "text": "dot p"
+    },
+    {
+      "id": 402,
+      "start": 939.06,
+      "end": 939.16,
+      "text": "y"
+    },
+    {
+      "id": 403,
+      "start": 939.16,
+      "end": 939.46,
+      "text": "num"
+    },
+    {
+      "id": 404,
+      "start": 939.46,
+      "end": 939.86,
+      "text": "dhan"
+    },
+    {
+      "id": 405,
+      "start": 939.86,
+      "end": 940.16,
+      "text": "program"
+    },
+    {
+      "id": 406,
+      "start": 940.16,
+      "end": 940.56,
+      "text": "t"
+    },
+    {
+      "id": 407,
+      "start": 940.56,
+      "end": 940.66,
+      "text": "g"
+    },
+    {
+      "id": 408,
+      "start": 940.66,
+      "end": 940.76,
+      "text": "i"
+    },
+    {
+      "id": 409,
+      "start": 940.76,
+      "end": 940.96,
+      "text": "h"
+    },
+    {
+      "id": 410,
+      "start": 940.96,
+      "end": 941.06,
+      "text": "p"
+    },
+    {
+      "id": 411,
+      "start": 941.06,
+      "end": 941.36,
+      "text": "dhan"
+    },
+    {
+      "id": 412,
+      "start": 941.36,
+      "end": 941.46,
+      "text": "t"
+    },
+    {
+      "id": 413,
+      "start": 941.46,
+      "end": 941.66,
+      "text": "g"
+    },
+    {
+      "id": 414,
+      "start": 941.66,
+      "end": 941.86,
+      "text": "dhan"
+    },
+    {
+      "id": 415,
+      "start": 941.86,
+      "end": 942.06,
+      "text": "t"
+    },
+    {
+      "id": 416,
+      "start": 942.06,
+      "end": 942.16,
+      "text": "g"
+    },
+    {
+      "id": 417,
+      "start": 942.16,
+      "end": 942.36,
+      "text": "dhan"
+    },
+    {
+      "id": 418,
+      "start": 942.36,
+      "end": 942.56,
+      "text": "t"
+    },
+    {
+      "id": 419,
+      "start": 942.56,
+      "end": 942.66,
+      "text": "g"
+    },
+    {
+      "id": 420,
+      "start": 942.66,
+      "end": 942.96,
+      "text": "dhan"
+    },
+    {
+      "id": 421,
+      "start": 942.96,
+      "end": 943.56,
+      "text": "t"
+    },
+    {
+      "id": 422,
+      "start": 943.56,
+      "end": 943.66,
+      "text": "g"
+    },
+    {
+      "id": 423,
+      "start": 943.66,
+      "end": 943.86,
+      "text": "dhan"
+    },
+    {
+      "id": 424,
+      "start": 943.86,
+      "end": 944.56,
+      "text": "t"
+    },
+    {
+      "id": 425,
+      "start": 944.56,
+      "end": 944.66,
+      "text": "g"
+    },
+    {
+      "id": 426,
+      "start": 944.66,
+      "end": 944.86,
+      "text": "dhan"
+    },
+    {
+      "id": 427,
+      "start": 944.86,
+      "end": 945.06,
+      "text": "t"
+    },
+    {
+      "id": 428,
+      "start": 945.06,
+      "end": 945.16,
+      "text": "g"
+    },
+    {
+      "id": 429,
+      "start": 945.16,
+      "end": 945.86,
+      "text": "dhan"
+    },
+    {
+      "id": 430,
+      "start": 945.86,
+      "end": 946.56,
+      "text": "t"
+    },
+    {
+      "id": 431,
+      "start": 946.56,
+      "end": 946.66,
+      "text": "g"
+    },
+    {
+      "id": 432,
+      "start": 946.66,
+      "end": 946.86,
+      "text": "dhan"
+    },
+    {
+      "id": 433,
+      "start": 946.86,
+      "end": 947.56,
+      "text": "t"
+    },
+    {
+      "id": 434,
+      "start": 947.56,
+      "end": 947.66,
+      "text": "g"
+    },
+    {
+      "id": 435,
+      "start": 947.66,
+      "end": 947.86,
+      "text": "dhan"
+    },
+    {
+      "id": 436,
+      "start": 947.86,
+      "end": 948.06,
+      "text": "t"
+    },
+    {
+      "id": 437,
+      "start": 948.06,
+      "end": 948.66,
+      "text": "g"
+    },
+    {
+      "id": 438,
+      "start": 948.66,
+      "end": 948.86,
+      "text": "dhan"
+    },
+    {
+      "id": 439,
+      "start": 948.86,
+      "end": 949.66,
+      "text": "t"
+    },
+    {
+      "id": 440,
+      "start": 949.66,
+      "end": 949.96,
+      "text": "g"
+    },
+    {
+      "id": 441,
+      "start": 949.96,
+      "end": 950.16,
+      "text": "dhan"
+    },
+    {
+      "id": 442,
+      "start": 1160.16,
+      "end": 1160.66,
+      "text": "t"
+    },
+    {
+      "id": 443,
+      "start": 1160.66,
+      "end": 1161.16,
+      "text": "dhan"
+    },
+    {
+      "id": 444,
+      "start": 1161.16,
+      "end": 1161.66,
+      "text": "t"
+    },
+    {
+      "id": 445,
+      "start": 1161.66,
+      "end": 1162.16,
+      "text": "dhan"
+    },
+    {
+      "id": 446,
+      "start": 1162.16,
+      "end": 1162.66,
+      "text": "t"
+    },
+    {
+      "id": 447,
+      "start": 1162.66,
+      "end": 1163.16,
+      "text": "dhan"
+    },
+    {
+      "id": 448,
+      "start": 1163.16,
+      "end": 1163.66,
+      "text": "t"
+    },
+    {
+      "id": 449,
+      "start": 1163.66,
+      "end": 1164.16,
+      "text": "dhan"
+    },
+    {
+      "id": 450,
+      "start": 1164.16,
+      "end": 1164.66,
+      "text": "t"
+    },
+    {
+      "id": 451,
+      "start": 1164.66,
+      "end": 1165.16,
+      "text": "dhan"
+    },
+    {
+      "id": 452,
+      "start": 1165.16,
+      "end": 1165.66,
+      "text": "t"
+    },
+    {
+      "id": 453,
+      "start": 1165.66,
+      "end": 1166.16,
+      "text": "dhan"
+    },
+    {
+      "id": 454,
+      "start": 1166.16,
+      "end": 1166.26,
+      "text": "t"
+    }
+  ]
+}

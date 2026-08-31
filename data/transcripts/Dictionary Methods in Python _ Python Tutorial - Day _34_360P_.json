@@ -1,0 +1,888 @@
+{
+  "video_stem": "Dictionary Methods in Python _ Python Tutorial - Day _34(360P)",
+  "video_title": "Dictionary Methods in Python   Python Tutorial - Day",
+  "audio_path": "D:\\RAG Base Ai\\audios\\Dictionary Methods in Python _ Python Tutorial - Day _34_360P_.mp3",
+  "engine": "local_whisper",
+  "model": "base",
+  "language": "hi",
+  "duration": 504.98,
+  "total_segments": 146,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 5.58,
+      "text": "پیسلے video میں ہم لوگ نے دیشنری کے بارے میں سپ گھو جب نے دیشنری کی کیا"
+    },
+    {
+      "id": 1,
+      "start": 5.58,
+      "end": 8.1,
+      "text": "امپٹن سے پیسن پرگرامنگ لگگوچ میں"
+    },
+    {
+      "id": 2,
+      "start": 8.1,
+      "end": 11.4,
+      "text": "اج کس video میں دیشنری کے میترٹ کے بارے میں آپ لوگوں سے بات کرنا چاہوں"
+    },
+    {
+      "id": 3,
+      "start": 11.4,
+      "end": 13.14,
+      "text": "چلتے گا بیڈو سپین میں"
+    },
+    {
+      "id": 4,
+      "start": 13.14,
+      "end": 14.3,
+      "text": "and let's get started"
+    },
+    {
+      "id": 5,
+      "start": 23.54,
+      "end": 25.98,
+      "text": "دیشنری کے کچھ میترٹس بہت زیوز پھولو تھی"
+    },
+    {
+      "id": 6,
+      "start": 26.18,
+      "end": 28.5,
+      "text": "اور ان میں سے ایک میترٹ ہے"
+    },
+    {
+      "id": 7,
+      "start": 28.5,
+      "end": 32.16,
+      "text": "ابدیٹ جو کی آپ کو دیشنری کو ابدیٹ کرنے میں"
+    },
+    {
+      "id": 8,
+      "start": 32.16,
+      "end": 33.12,
+      "text": "یوز ہوتا ہے"
+    },
+    {
+      "id": 9,
+      "start": 33.12,
+      "end": 36.84,
+      "text": "ملو میری پاس کچھ امپٹن سے سن"
+    },
+    {
+      "id": 10,
+      "start": 36.84,
+      "end": 41.0,
+      "text": "تو میں امپٹن یا ایپی لکتاں بوزی سمپلسی"
+    },
+    {
+      "id": 11,
+      "start": 41.0,
+      "end": 42.36,
+      "text": "نام کی دیشنری بناغا"
+    },
+    {
+      "id": 12,
+      "start": 42.36,
+      "end": 45.6,
+      "text": "اور ملو میری پاس کچھ امپٹن سے نگروں"
+    },
+    {
+      "id": 13,
+      "start": 45.6,
+      "end": 46.58,
+      "text": "میں امپٹن سے کروں"
+    },
+    {
+      "id": 14,
+      "start": 46.58,
+      "end": 47.52,
+      "text": "ملو 1 to 2"
+    },
+    {
+      "id": 15,
+      "start": 47.52,
+      "end": 50.62,
+      "text": "او امپٹن سے 45 out of 100"
+    },
+    {
+      "id": 16,
+      "start": 50.62,
+      "end": 52.08,
+      "text": "اور 1 to 3"
+    },
+    {
+      "id": 17,
+      "start": 52.08,
+      "end": 55.48,
+      "text": "او امپٹن سے 89 out of 100"
+    },
+    {
+      "id": 18,
+      "start": 55.48,
+      "end": 57.48,
+      "text": "اور 1 more employee ID"
+    },
+    {
+      "id": 19,
+      "start": 57.48,
+      "end": 60.14,
+      "text": "او امپٹن سے 69 out of 100"
+    },
+    {
+      "id": 20,
+      "start": 60.14,
+      "end": 62.38,
+      "text": "اور 67 0"
+    },
+    {
+      "id": 21,
+      "start": 62.38,
+      "end": 66.38,
+      "text": "امپٹن سے 69 out of 100"
+    },
+    {
+      "id": 22,
+      "start": 66.38,
+      "end": 67.38,
+      "text": "تو کیا ہو رہا ہے"
+    },
+    {
+      "id": 23,
+      "start": 67.38,
+      "end": 69.38,
+      "text": "ہم نے بہت زرے لوگوں کی"
+    },
+    {
+      "id": 24,
+      "start": 69.38,
+      "end": 71.88,
+      "text": "پر فرمانس کو او ایک ورائبل کے اندر"
+    },
+    {
+      "id": 25,
+      "start": 71.88,
+      "end": 74.38,
+      "text": "اب مان لوگ کی ایک اور انسان آتا ہے"
+    },
+    {
+      "id": 26,
+      "start": 74.38,
+      "end": 75.38,
+      "text": "وہ بھی مانجر ہے"
+    },
+    {
+      "id": 27,
+      "start": 75.38,
+      "end": 76.58,
+      "text": "وہ کہتا ہے"
+    },
+    {
+      "id": 28,
+      "start": 76.58,
+      "end": 78.08,
+      "text": "میری دیتا بس کے اکارڈن"
+    },
+    {
+      "id": 29,
+      "start": 78.08,
+      "end": 80.08,
+      "text": "میری پاس کچھ او امپٹن سے"
+    },
+    {
+      "id": 30,
+      "start": 80.08,
+      "end": 81.58,
+      "text": "امپٹن سے 67"
+    },
+    {
+      "id": 31,
+      "start": 81.58,
+      "end": 83.78,
+      "text": "امپٹن سے 67"
+    },
+    {
+      "id": 32,
+      "start": 83.84,
+      "end": 85.32,
+      "text": "58 6"
+    },
+    {
+      "id": 33,
+      "start": 85.32,
+      "end": 87.8,
+      "text": "امپٹن سے Passover 90"
+    },
+    {
+      "id": 34,
+      "start": 87.8,
+      "end": 98.1,
+      "text": "تو ابNeverop"
+    },
+    {
+      "id": 35,
+      "start": 98.1,
+      "end": 101.14,
+      "text": "و رہا ہے"
+    },
+    {
+      "id": 36,
+      "start": 101.14,
+      "end": 102.9,
+      "text": "ایک وрасٹا"
+    },
+    {
+      "id": 37,
+      "start": 102.9,
+      "end": 107.1,
+      "text": "تو ایک وو او اما"
+    },
+    {
+      "id": 38,
+      "start": 107.1,
+      "end": 111.08,
+      "text": "ایک وبرڈع"
+    },
+    {
+      "id": 39,
+      "start": 111.08,
+      "end": 112.22,
+      "text": "اwelی جو"
+    },
+    {
+      "id": 40,
+      "start": 112.22,
+      "end": 138.22,
+      "text": "1964"
+    },
+    {
+      "id": 41,
+      "start": 198.22,
+      "end": 200.22,
+      "text": "567-670"
+    },
+    {
+      "id": 42,
+      "start": 200.22,
+      "end": 202.22,
+      "text": "btw btw btw update"
+    },
+    {
+      "id": 43,
+      "start": 202.22,
+      "end": 204.22,
+      "text": "i will update the method"
+    },
+    {
+      "id": 44,
+      "start": 204.22,
+      "end": 206.22,
+      "text": "i will comment on the method"
+    },
+    {
+      "id": 45,
+      "start": 206.22,
+      "end": 208.22,
+      "text": "btw pop"
+    },
+    {
+      "id": 46,
+      "start": 208.22,
+      "end": 212.22,
+      "text": "pop item"
+    },
+    {
+      "id": 47,
+      "start": 212.22,
+      "end": 214.22,
+      "text": "last"
+    },
+    {
+      "id": 48,
+      "start": 214.22,
+      "end": 216.22,
+      "text": "phomaditioner"
+    },
+    {
+      "id": 49,
+      "start": 216.22,
+      "end": 218.22,
+      "text": "simply"
+    },
+    {
+      "id": 50,
+      "start": 218.22,
+      "end": 220.22,
+      "text": "if you want"
+    },
+    {
+      "id": 51,
+      "start": 220.22,
+      "end": 222.22,
+      "text": "ep1"
+    },
+    {
+      "id": 52,
+      "start": 222.22,
+      "end": 224.22,
+      "text": "670-69"
+    },
+    {
+      "id": 53,
+      "start": 224.22,
+      "end": 226.22,
+      "text": "pop item"
+    },
+    {
+      "id": 54,
+      "start": 226.22,
+      "end": 228.22,
+      "text": "pop item"
+    },
+    {
+      "id": 55,
+      "start": 228.22,
+      "end": 230.22,
+      "text": "670-67"
+    },
+    {
+      "id": 56,
+      "start": 230.22,
+      "end": 232.22,
+      "text": "pop item"
+    },
+    {
+      "id": 57,
+      "start": 232.22,
+      "end": 234.22,
+      "text": "pop item"
+    },
+    {
+      "id": 58,
+      "start": 234.22,
+      "end": 236.22,
+      "text": "pop item"
+    },
+    {
+      "id": 59,
+      "start": 236.22,
+      "end": 238.22,
+      "text": "pop item"
+    },
+    {
+      "id": 60,
+      "start": 238.22,
+      "end": 240.22,
+      "text": "hdg"
+    },
+    {
+      "id": 61,
+      "start": 240.22,
+      "end": 242.22,
+      "text": "ep1"
+    },
+    {
+      "id": 62,
+      "start": 242.22,
+      "end": 244.22,
+      "text": "hdg"
+    },
+    {
+      "id": 63,
+      "start": 244.22,
+      "end": 246.22,
+      "text": "ep1"
+    },
+    {
+      "id": 64,
+      "start": 246.22,
+      "end": 248.22,
+      "text": "pop item"
+    },
+    {
+      "id": 65,
+      "start": 248.22,
+      "end": 250.22,
+      "text": "hdg"
+    },
+    {
+      "id": 66,
+      "start": 250.22,
+      "end": 252.22,
+      "text": "hdg"
+    },
+    {
+      "id": 67,
+      "start": 252.22,
+      "end": 255.26,
+      "text": "bio"
+    },
+    {
+      "id": 68,
+      "start": 255.26,
+      "end": 256.22,
+      "text": "bio"
+    },
+    {
+      "id": 69,
+      "start": 256.22,
+      "end": 257.96,
+      "text": "bio"
+    },
+    {
+      "id": 70,
+      "start": 257.96,
+      "end": 258.96,
+      "text": "bio"
+    },
+    {
+      "id": 71,
+      "start": 258.96,
+      "end": 260.22,
+      "text": "bio"
+    },
+    {
+      "id": 72,
+      "start": 260.22,
+      "end": 262.72,
+      "text": "bio"
+    },
+    {
+      "id": 73,
+      "start": 262.72,
+      "end": 264.72,
+      "text": "bio"
+    },
+    {
+      "id": 74,
+      "start": 264.72,
+      "end": 267.2,
+      "text": "bio"
+    },
+    {
+      "id": 75,
+      "start": 267.2,
+      "end": 270.72,
+      "text": "bio"
+    },
+    {
+      "id": 76,
+      "start": 270.72,
+      "end": 271.4,
+      "text": "bio"
+    },
+    {
+      "id": 77,
+      "start": 271.4,
+      "end": 274.4,
+      "text": "bio"
+    },
+    {
+      "id": 78,
+      "start": 274.4,
+      "end": 276.46,
+      "text": "bio"
+    },
+    {
+      "id": 79,
+      "start": 276.46,
+      "end": 277.98,
+      "text": "bio"
+    },
+    {
+      "id": 80,
+      "start": 277.98,
+      "end": 279.9,
+      "text": "bio"
+    },
+    {
+      "id": 81,
+      "start": 279.9,
+      "end": 281.72,
+      "text": "bio"
+    },
+    {
+      "id": 82,
+      "start": 281.72,
+      "end": 284.76,
+      "text": "کی دیکھر تو پڑیڈیشٹرڈیڈ ہو گیا"
+    },
+    {
+      "id": 83,
+      "start": 284.76,
+      "end": 287.84,
+      "text": "لیکن اگر آپ لوگے کی دیڈیڈ ہو گیا"
+    },
+    {
+      "id": 84,
+      "start": 287.84,
+      "end": 289.72,
+      "text": "آپ کہتا کہ بہی میں اچھوں گے"
+    },
+    {
+      "id": 85,
+      "start": 289.72,
+      "end": 293.78,
+      "text": "واانتوٹوں کو دیڈ کرنے"
+    },
+    {
+      "id": 86,
+      "start": 293.78,
+      "end": 294.84,
+      "text": "تو sorry"
+    },
+    {
+      "id": 87,
+      "start": 294.84,
+      "end": 295.8,
+      "text": "واانتوٹوں ایزا اچھوں گے"
+    },
+    {
+      "id": 88,
+      "start": 295.8,
+      "end": 297.18,
+      "text": "کی واانتوٹوں ایزا اینٹیجر ہے"
+    },
+    {
+      "id": 89,
+      "start": 297.18,
+      "end": 299.08,
+      "text": "تو اسے لیے واانتوٹوں میں ایسے لکھوں گے"
+    },
+    {
+      "id": 90,
+      "start": 299.08,
+      "end": 301.34,
+      "text": "تو واانتوٹوں"
+    },
+    {
+      "id": 91,
+      "start": 301.34,
+      "end": 303.62,
+      "text": "کولم 45 والیچھوں انترے ہیں"
+    },
+    {
+      "id": 92,
+      "start": 303.62,
+      "end": 305.6,
+      "text": "وہ ہڑ جائے گے میں اچھوں گے"
+    },
+    {
+      "id": 93,
+      "start": 305.6,
+      "end": 307.62,
+      "text": "what if میں اس کو ایسے اسے لکھوں"
+    },
+    {
+      "id": 94,
+      "start": 307.62,
+      "end": 307.98,
+      "text": "ایسے اچھوں گے"
+    },
+    {
+      "id": 95,
+      "start": 307.98,
+      "end": 312.98,
+      "text": "کی ارر میں لگا کی ارر میں لگا بہت سالے لوگ کنفیز ہوتا ہے"
+    },
+    {
+      "id": 96,
+      "start": 312.98,
+      "end": 317.98,
+      "text": "کی ارر 1-2 تو تھا میری دشتری میں یہ کی ارر کی مل رہ میں رکھو تو"
+    },
+    {
+      "id": 97,
+      "start": 317.98,
+      "end": 322.98,
+      "text": "کی ارر آپ کو اسلے مل رہ ہے جو کی 1-2 as a string آپ لگ دیکھ رہے"
+    },
+    {
+      "id": 98,
+      "start": 322.98,
+      "end": 327.98,
+      "text": "اور as an integer ہے آپ کا جو کی ہے ایپی 1 کے اندر وہ as an integer"
+    },
+    {
+      "id": 99,
+      "start": 327.98,
+      "end": 330.98,
+      "text": "ہے تو یہ چیز آپ کو بتا ہونی چیگ آپ کو یہاں یہاں پر بھی اس کو"
+    },
+    {
+      "id": 100,
+      "start": 330.98,
+      "end": 332.98,
+      "text": "وقت سے ہی سے کر دیتا ہوں کہ کی ارر نہ آئے"
+    },
+    {
+      "id": 101,
+      "start": 332.98,
+      "end": 334.98,
+      "text": "I hope ki a cheese you all hope ko jayas understood"
+    },
+    {
+      "id": 102,
+      "start": 334.98,
+      "end": 335.72,
+      "text": "understood"
+    },
+    {
+      "id": 103,
+      "start": 335.72,
+      "end": 338.98,
+      "text": "تو برکو لھی اگنی یا چیز ہے جو کی ارر لست کے لے کرتے"
+    },
+    {
+      "id": 104,
+      "start": 338.98,
+      "end": 341.56,
+      "text": "کی تبل کے لے کی سات کے لے دشتری کے لے بھی"
+    },
+    {
+      "id": 105,
+      "start": 341.56,
+      "end": 345.4,
+      "text": "وی چیز ہے کچھ میتٹ سا ہے ایک دیتا ٹائپ ہے ایک"
+    },
+    {
+      "id": 106,
+      "start": 345.4,
+      "end": 347.08,
+      "text": "اس کے کچھ ایوزز ہے"
+    },
+    {
+      "id": 107,
+      "start": 347.08,
+      "end": 349.8,
+      "text": "mapping جب بھی قریعت کرنے کی ایوالیو پیرس کی اف کرو"
+    },
+    {
+      "id": 108,
+      "start": 349.8,
+      "end": 352.0,
+      "text": "کئی بار جب آپ دیتا بھی اس کے ساتھ کام کروگیں"
+    },
+    {
+      "id": 109,
+      "start": 352.0,
+      "end": 356.04,
+      "text": "منگو DB کے ساتھ پائم مونگو کے ساتھ دشتری بہت کام آئے"
+    },
+    {
+      "id": 110,
+      "start": 356.04,
+      "end": 357.98,
+      "text": "کی کی اس میں almost 70%"
+    },
+    {
+      "id": 111,
+      "start": 387.98,
+      "end": 395.9,
+      "text": "Licandises"
+    },
+    {
+      "id": 112,
+      "start": 417.98,
+      "end": 422.98,
+      "text": "ھاہ بھی آپ کو کچھ بھی دیکھتے ہیں وہ یہاں سے آتا ہے تو how about reading this"
+    },
+    {
+      "id": 113,
+      "start": 422.98,
+      "end": 425.98,
+      "text": "or at least trying to read this or try to do so"
+    },
+    {
+      "id": 114,
+      "start": 425.98,
+      "end": 427.98,
+      "text": "so here you can try it"
+    },
+    {
+      "id": 115,
+      "start": 427.98,
+      "end": 430.98,
+      "text": "and this is the first book you can read from the inside"
+    },
+    {
+      "id": 116,
+      "start": 430.98,
+      "end": 432.98,
+      "text": "you can call through it or you can scale it"
+    },
+    {
+      "id": 117,
+      "start": 432.98,
+      "end": 435.98,
+      "text": "so you can see that any method I don't know"
+    },
+    {
+      "id": 118,
+      "start": 435.98,
+      "end": 437.98,
+      "text": "any method I don't know"
+    },
+    {
+      "id": 119,
+      "start": 437.98,
+      "end": 439.98,
+      "text": "so try it"
+    },
+    {
+      "id": 120,
+      "start": 439.98,
+      "end": 440.98,
+      "text": "see what is it"
+    },
+    {
+      "id": 121,
+      "start": 440.98,
+      "end": 442.98,
+      "text": "okay, do read about looming techniques"
+    },
+    {
+      "id": 122,
+      "start": 442.98,
+      "end": 444.98,
+      "text": "once you have come to the basic"
+    },
+    {
+      "id": 123,
+      "start": 444.98,
+      "end": 446.98,
+      "text": "read about your information"
+    },
+    {
+      "id": 124,
+      "start": 446.98,
+      "end": 447.98,
+      "text": "it will increase"
+    },
+    {
+      "id": 125,
+      "start": 447.98,
+      "end": 450.98,
+      "text": "you will get all the information about the additional information"
+    },
+    {
+      "id": 126,
+      "start": 450.98,
+      "end": 452.98,
+      "text": "it will increase your knowledge"
+    },
+    {
+      "id": 127,
+      "start": 452.98,
+      "end": 454.98,
+      "text": "okay, that's all"
+    },
+    {
+      "id": 128,
+      "start": 454.98,
+      "end": 456.98,
+      "text": "if you haven't done the play list access yet"
+    },
+    {
+      "id": 129,
+      "start": 456.98,
+      "end": 458.98,
+      "text": "then do not access it yet"
+    },
+    {
+      "id": 130,
+      "start": 458.98,
+      "end": 461.98,
+      "text": "and if you have seen the course of the day"
+    },
+    {
+      "id": 131,
+      "start": 461.98,
+      "end": 462.98,
+      "text": "for the fourth day"
+    },
+    {
+      "id": 132,
+      "start": 462.98,
+      "end": 464.98,
+      "text": "then I want to request you"
+    },
+    {
+      "id": 133,
+      "start": 464.98,
+      "end": 466.98,
+      "text": "that you can go to the first video"
+    },
+    {
+      "id": 134,
+      "start": 466.98,
+      "end": 468.98,
+      "text": "and leave a review comment"
+    },
+    {
+      "id": 135,
+      "start": 468.98,
+      "end": 470.98,
+      "text": "I will tell you how many courses I will start"
+    },
+    {
+      "id": 136,
+      "start": 470.98,
+      "end": 472.98,
+      "text": "and honestly you will see"
+    },
+    {
+      "id": 137,
+      "start": 472.98,
+      "end": 474.98,
+      "text": "that the course of the day will start"
+    },
+    {
+      "id": 138,
+      "start": 474.98,
+      "end": 476.98,
+      "text": "if you do this, I will feel very good"
+    },
+    {
+      "id": 139,
+      "start": 476.98,
+      "end": 478.98,
+      "text": "if you have many people left a comment"
+    },
+    {
+      "id": 140,
+      "start": 478.98,
+      "end": 480.98,
+      "text": "then I thank them"
+    },
+    {
+      "id": 141,
+      "start": 480.98,
+      "end": 482.98,
+      "text": "I will see you in this video"
+    },
+    {
+      "id": 142,
+      "start": 482.98,
+      "end": 484.98,
+      "text": "thank you so much guys for watching this video"
+    },
+    {
+      "id": 143,
+      "start": 484.98,
+      "end": 486.98,
+      "text": "and I will see you"
+    },
+    {
+      "id": 144,
+      "start": 486.98,
+      "end": 488.98,
+      "text": "next time"
+    },
+    {
+      "id": 145,
+      "start": 502.98,
+      "end": 504.98,
+      "text": "bye"
+    }
+  ]
+}

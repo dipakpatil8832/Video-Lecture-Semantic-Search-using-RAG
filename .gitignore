@@ -1,0 +1,28 @@
+# Environment variables & secrets (CRITICAL: Do not expose API keys)
+.env
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Large media files and archives
+ffmpeg*.zip
+Videos/*.mp4
+Videos/*.mkv
+Videos/*.avi
+Videos/*.mov
+audios/*.mp3
+audios/*.wav
+
+# Local Vector Database & Caches
+data/chroma_db/
+.streamlit/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/

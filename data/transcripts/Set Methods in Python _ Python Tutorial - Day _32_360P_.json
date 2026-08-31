@@ -1,0 +1,1770 @@
+{
+  "video_stem": "Set Methods in Python _ Python Tutorial - Day _32(360P)",
+  "video_title": "Set Methods in Python   Python Tutorial - Day",
+  "audio_path": "D:\\RAG Base Ai\\audios\\Set Methods in Python _ Python Tutorial - Day _32_360P_.mp3",
+  "engine": "local_whisper",
+  "model": "base",
+  "language": "hi",
+  "duration": 939.1,
+  "total_segments": 293,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 8.96,
+      "text": "hem ne set ke baare meinühren qual 달라 qseqce ke baiei nmimei"
+    },
+    {
+      "id": 1,
+      "start": 8.96,
+      "end": 9.72,
+      "text": "down"
+    },
+    {
+      "id": 2,
+      "start": 9.72,
+      "end": 12.56,
+      "text": "qseqcebag am"
+    },
+    {
+      "id": 3,
+      "start": 12.56,
+      "end": 14.74,
+      "text": "le"
+    },
+    {
+      "id": 4,
+      "start": 15.1,
+      "end": 16.6,
+      "text": "him"
+    },
+    {
+      "id": 5,
+      "start": 16.6,
+      "end": 18.6,
+      "text": "& let's get started"
+    },
+    {
+      "id": 6,
+      "start": 27.1,
+      "end": 30.1,
+      "text": "so now we will see how to operate the sets"
+    },
+    {
+      "id": 7,
+      "start": 30.1,
+      "end": 34.6,
+      "text": "set is a lot of methods that help us to manipulate the sets"
+    },
+    {
+      "id": 8,
+      "start": 34.6,
+      "end": 37.6,
+      "text": "if you have set the mathematics, then you will know what is set"
+    },
+    {
+      "id": 9,
+      "start": 37.6,
+      "end": 39.6,
+      "text": "here too set is exactly the same"
+    },
+    {
+      "id": 10,
+      "start": 39.6,
+      "end": 42.6,
+      "text": "collection of well defined objects are not repeated"
+    },
+    {
+      "id": 11,
+      "start": 42.6,
+      "end": 45.6,
+      "text": "then as an example"
+    },
+    {
+      "id": 12,
+      "start": 45.6,
+      "end": 50.6,
+      "text": "subscribe me if i like that the set looks like one on this"
+    },
+    {
+      "id": 13,
+      "start": 50.6,
+      "end": 53.6,
+      "text": "and me be sure these sets are not going to repeat"
+    },
+    {
+      "id": 14,
+      "start": 53.6,
+      "end": 55.6,
+      "text": "so what i am going to do now is"
+    },
+    {
+      "id": 15,
+      "start": 55.6,
+      "end": 56.6,
+      "text": "get a reset set"
+    },
+    {
+      "id": 16,
+      "start": 56.6,
+      "end": 58.76,
+      "text": "which I am eating"
+    },
+    {
+      "id": 17,
+      "start": 58.76,
+      "end": 59.6,
+      "text": "both of these set are not copied"
+    },
+    {
+      "id": 18,
+      "start": 59.6,
+      "end": 69.6,
+      "text": "we changed one set"
+    },
+    {
+      "id": 19,
+      "start": 99.6,
+      "end": 104.6,
+      "text": "1 2 3 4 5 6"
+    },
+    {
+      "id": 20,
+      "start": 104.6,
+      "end": 109.6,
+      "text": "1 2 3 4 4 5 6"
+    },
+    {
+      "id": 21,
+      "start": 109.6,
+      "end": 114.6,
+      "text": "1 2 3 4 4 4 6"
+    },
+    {
+      "id": 22,
+      "start": 114.6,
+      "end": 118.6,
+      "text": "1 2 3 4 5 6"
+    },
+    {
+      "id": 23,
+      "start": 148.6,
+      "end": 151.6,
+      "text": "S1 & S2 are untouched"
+    },
+    {
+      "id": 24,
+      "start": 151.6,
+      "end": 155.6,
+      "text": "S1 & S2 aren't changed"
+    },
+    {
+      "id": 25,
+      "start": 155.6,
+      "end": 158.6,
+      "text": "S2 & S2 are different"
+    },
+    {
+      "id": 26,
+      "start": 158.6,
+      "end": 163.6,
+      "text": "S1 & S2 are updated"
+    },
+    {
+      "id": 27,
+      "start": 163.6,
+      "end": 169.6,
+      "text": "S1 & S2 are updated"
+    },
+    {
+      "id": 28,
+      "start": 169.6,
+      "end": 172.6,
+      "text": "S1 & S2 are different"
+    },
+    {
+      "id": 29,
+      "start": 172.6,
+      "end": 175.6,
+      "text": "S1 & S2 are different"
+    },
+    {
+      "id": 30,
+      "start": 175.6,
+      "end": 179.6,
+      "text": "2,3 & 7 add nd we will update s1"
+    },
+    {
+      "id": 31,
+      "start": 179.6,
+      "end": 181.6,
+      "text": "now s1 value change"
+    },
+    {
+      "id": 32,
+      "start": 181.6,
+      "end": 184.6,
+      "text": "1,2,5,6"
+    },
+    {
+      "id": 33,
+      "start": 184.6,
+      "end": 185.6,
+      "text": "1,2,5,6"
+    },
+    {
+      "id": 34,
+      "start": 185.6,
+      "end": 187.6,
+      "text": "1 value more"
+    },
+    {
+      "id": 35,
+      "start": 187.6,
+      "end": 189.6,
+      "text": "2 values will be in fact"
+    },
+    {
+      "id": 36,
+      "start": 189.6,
+      "end": 192.6,
+      "text": "now s1.unior update"
+    },
+    {
+      "id": 37,
+      "start": 192.6,
+      "end": 195.6,
+      "text": "we have intersection and intersection update"
+    },
+    {
+      "id": 38,
+      "start": 195.6,
+      "end": 197.6,
+      "text": "what intersection we give"
+    },
+    {
+      "id": 39,
+      "start": 197.6,
+      "end": 199.6,
+      "text": "and intersection update"
+    },
+    {
+      "id": 40,
+      "start": 199.6,
+      "end": 201.6,
+      "text": "with intersection"
+    },
+    {
+      "id": 41,
+      "start": 201.6,
+      "end": 203.6,
+      "text": "so i will show you"
+    },
+    {
+      "id": 42,
+      "start": 203.6,
+      "end": 205.6,
+      "text": "set and by then more or less work"
+    },
+    {
+      "id": 43,
+      "start": 205.6,
+      "end": 207.6,
+      "text": "the same way we work in mathematics"
+    },
+    {
+      "id": 44,
+      "start": 207.6,
+      "end": 209.6,
+      "text": "union and intersection"
+    },
+    {
+      "id": 45,
+      "start": 209.6,
+      "end": 211.6,
+      "text": "we get basic operations"
+    },
+    {
+      "id": 46,
+      "start": 211.6,
+      "end": 213.6,
+      "text": "set and form"
+    },
+    {
+      "id": 47,
+      "start": 213.6,
+      "end": 215.6,
+      "text": "union and update"
+    },
+    {
+      "id": 48,
+      "start": 215.6,
+      "end": 217.6,
+      "text": "union"
+    },
+    {
+      "id": 49,
+      "start": 217.6,
+      "end": 219.6,
+      "text": "i will take example"
+    },
+    {
+      "id": 50,
+      "start": 219.6,
+      "end": 221.6,
+      "text": "cities"
+    },
+    {
+      "id": 51,
+      "start": 221.6,
+      "end": 223.6,
+      "text": "Tokyo,Matter,Burlin,Delie"
+    },
+    {
+      "id": 52,
+      "start": 223.6,
+      "end": 225.6,
+      "text": "and cities to met Tokyo,Colk,Colk,Colk,Matter,Dread"
+    },
+    {
+      "id": 53,
+      "start": 225.6,
+      "end": 227.6,
+      "text": "if we have to print"
+    },
+    {
+      "id": 54,
+      "start": 227.6,
+      "end": 229.6,
+      "text": "we will get this thing"
+    },
+    {
+      "id": 55,
+      "start": 229.6,
+      "end": 231.6,
+      "text": "update method will be used"
+    },
+    {
+      "id": 56,
+      "start": 231.6,
+      "end": 233.6,
+      "text": "cities update"
+    },
+    {
+      "id": 57,
+      "start": 233.6,
+      "end": 235.6,
+      "text": "if i update cities 2.0"
+    },
+    {
+      "id": 58,
+      "start": 235.6,
+      "end": 237.6,
+      "text": "city is 2 update"
+    },
+    {
+      "id": 59,
+      "start": 237.6,
+      "end": 239.6,
+      "text": "value will be update"
+    },
+    {
+      "id": 60,
+      "start": 239.6,
+      "end": 241.6,
+      "text": "set will be update"
+    },
+    {
+      "id": 61,
+      "start": 241.6,
+      "end": 243.6,
+      "text": "with values of this set"
+    },
+    {
+      "id": 62,
+      "start": 243.6,
+      "end": 245.6,
+      "text": "same thing you should know"
+    },
+    {
+      "id": 63,
+      "start": 245.6,
+      "end": 247.6,
+      "text": "same thing is intersection and intersection update"
+    },
+    {
+      "id": 64,
+      "start": 247.6,
+      "end": 249.6,
+      "text": "i will not have time to talk about it"
+    },
+    {
+      "id": 65,
+      "start": 249.6,
+      "end": 251.6,
+      "text": "if i take cities"
+    },
+    {
+      "id": 66,
+      "start": 251.6,
+      "end": 253.6,
+      "text": "3 is equal to cities.intersection"
+    },
+    {
+      "id": 67,
+      "start": 253.6,
+      "end": 255.6,
+      "text": "intersection means"
+    },
+    {
+      "id": 68,
+      "start": 255.6,
+      "end": 257.6,
+      "text": "values in both sets"
+    },
+    {
+      "id": 69,
+      "start": 257.6,
+      "end": 259.6,
+      "text": "Tokyo"
+    },
+    {
+      "id": 70,
+      "start": 259.6,
+      "end": 261.6,
+      "text": "and Matter"
+    },
+    {
+      "id": 71,
+      "start": 261.6,
+      "end": 263.6,
+      "text": "intersection is"
+    },
+    {
+      "id": 72,
+      "start": 263.6,
+      "end": 265.6,
+      "text": "intersection"
+    },
+    {
+      "id": 73,
+      "start": 265.6,
+      "end": 267.6,
+      "text": "if we update"
+    },
+    {
+      "id": 74,
+      "start": 267.6,
+      "end": 269.6,
+      "text": "the function of cities"
+    },
+    {
+      "id": 75,
+      "start": 269.6,
+      "end": 271.6,
+      "text": "i will write"
+    },
+    {
+      "id": 76,
+      "start": 271.6,
+      "end": 273.6,
+      "text": "cities.intersection"
+    },
+    {
+      "id": 77,
+      "start": 273.6,
+      "end": 275.6,
+      "text": "update"
+    },
+    {
+      "id": 78,
+      "start": 275.6,
+      "end": 277.6,
+      "text": "and the original cities"
+    },
+    {
+      "id": 79,
+      "start": 277.6,
+      "end": 279.6,
+      "text": "will be update"
+    },
+    {
+      "id": 80,
+      "start": 279.6,
+      "end": 281.6,
+      "text": "which is the same"
+    },
+    {
+      "id": 81,
+      "start": 281.6,
+      "end": 283.6,
+      "text": "extra value"
+    },
+    {
+      "id": 82,
+      "start": 283.6,
+      "end": 285.6,
+      "text": "city is update"
+    },
+    {
+      "id": 83,
+      "start": 285.6,
+      "end": 287.6,
+      "text": "with intersection"
+    },
+    {
+      "id": 84,
+      "start": 287.6,
+      "end": 289.6,
+      "text": "cities and cities"
+    },
+    {
+      "id": 85,
+      "start": 289.6,
+      "end": 291.6,
+      "text": "symmetric difference"
+    },
+    {
+      "id": 86,
+      "start": 291.6,
+      "end": 293.6,
+      "text": "i will explain it through"
+    },
+    {
+      "id": 87,
+      "start": 293.6,
+      "end": 295.6,
+      "text": "symmetric difference"
+    },
+    {
+      "id": 88,
+      "start": 295.6,
+      "end": 297.6,
+      "text": "i will explain it"
+    },
+    {
+      "id": 89,
+      "start": 297.6,
+      "end": 299.6,
+      "text": "if you have set"
+    },
+    {
+      "id": 90,
+      "start": 299.6,
+      "end": 301.6,
+      "text": "you should know"
+    },
+    {
+      "id": 91,
+      "start": 301.6,
+      "end": 303.6,
+      "text": "symmetric difference"
+    },
+    {
+      "id": 92,
+      "start": 303.6,
+      "end": 305.6,
+      "text": "i will tell you"
+    },
+    {
+      "id": 93,
+      "start": 305.6,
+      "end": 307.6,
+      "text": "this is the same"
+    },
+    {
+      "id": 94,
+      "start": 307.6,
+      "end": 309.6,
+      "text": "same thing"
+    },
+    {
+      "id": 95,
+      "start": 309.6,
+      "end": 311.6,
+      "text": "same thing"
+    },
+    {
+      "id": 96,
+      "start": 311.6,
+      "end": 313.6,
+      "text": "same thing"
+    },
+    {
+      "id": 97,
+      "start": 313.6,
+      "end": 315.6,
+      "text": "same thing"
+    },
+    {
+      "id": 98,
+      "start": 315.6,
+      "end": 317.6,
+      "text": "symmetric difference"
+    },
+    {
+      "id": 99,
+      "start": 317.6,
+      "end": 319.6,
+      "text": "a union b"
+    },
+    {
+      "id": 100,
+      "start": 319.6,
+      "end": 321.6,
+      "text": "minus a intersection"
+    },
+    {
+      "id": 101,
+      "start": 321.6,
+      "end": 323.6,
+      "text": "a union b"
+    },
+    {
+      "id": 102,
+      "start": 323.6,
+      "end": 325.6,
+      "text": "and b union"
+    },
+    {
+      "id": 103,
+      "start": 325.6,
+      "end": 327.6,
+      "text": "this is the same thing"
+    },
+    {
+      "id": 104,
+      "start": 327.6,
+      "end": 329.6,
+      "text": "same thing"
+    },
+    {
+      "id": 105,
+      "start": 329.6,
+      "end": 331.6,
+      "text": "same thing"
+    },
+    {
+      "id": 106,
+      "start": 331.6,
+      "end": 333.6,
+      "text": "symmetric difference"
+    },
+    {
+      "id": 107,
+      "start": 333.6,
+      "end": 335.6,
+      "text": "this is the same thing"
+    },
+    {
+      "id": 108,
+      "start": 335.6,
+      "end": 337.6,
+      "text": "it is not common"
+    },
+    {
+      "id": 109,
+      "start": 337.6,
+      "end": 339.6,
+      "text": "ok?"
+    },
+    {
+      "id": 110,
+      "start": 339.6,
+      "end": 341.6,
+      "text": "it is not common in these sets"
+    },
+    {
+      "id": 111,
+      "start": 341.6,
+      "end": 343.6,
+      "text": "i will explain it"
+    },
+    {
+      "id": 112,
+      "start": 343.6,
+      "end": 345.6,
+      "text": "you should see"
+    },
+    {
+      "id": 113,
+      "start": 345.6,
+      "end": 347.6,
+      "text": "the print is not common"
+    },
+    {
+      "id": 114,
+      "start": 347.6,
+      "end": 349.6,
+      "text": "it is not a metric"
+    },
+    {
+      "id": 115,
+      "start": 349.6,
+      "end": 351.6,
+      "text": "it is not a metric"
+    },
+    {
+      "id": 116,
+      "start": 351.6,
+      "end": 353.6,
+      "text": "it is not a metric"
+    },
+    {
+      "id": 117,
+      "start": 353.6,
+      "end": 357.6,
+      "text": "it is not a Delhi"
+    },
+    {
+      "id": 118,
+      "start": 357.6,
+      "end": 359.6,
+      "text": "it is not a Delhi"
+    },
+    {
+      "id": 119,
+      "start": 359.6,
+      "end": 363.6,
+      "text": "it has a valid and valid"
+    },
+    {
+      "id": 120,
+      "start": 393.6,
+      "end": 418.3,
+      "text": "Extra"
+    },
+    {
+      "id": 121,
+      "start": 448.3,
+      "end": 450.3,
+      "text": "ھاں دیکھا کہں سنگھے نہیں آیا ہے گاہی اس بات کی گرنٹی ہے"
+    },
+    {
+      "id": 122,
+      "start": 450.3,
+      "end": 451.62,
+      "text": "ھاں دیکھا ہوں"
+    },
+    {
+      "id": 123,
+      "start": 451.62,
+      "end": 454.2,
+      "text": "ھاں اب یہاں پر میں آپ لوگ کو دیکھاں تھا ہوں"
+    },
+    {
+      "id": 124,
+      "start": 454.2,
+      "end": 457.3,
+      "text": "ھاں میں رکھs ھاں تھے وہ جیگے Time پر مش سے کہتے"
+    },
+    {
+      "id": 125,
+      "start": 457.3,
+      "end": 458.1,
+      "text": "کہں تھا کہں تھاں"
+    },
+    {
+      "id": 126,
+      "start": 458.1,
+      "end": 459.4,
+      "text": "ھاں پڑھل گے"
+    },
+    {
+      "id": 127,
+      "start": 459.4,
+      "end": 460.1,
+      "text": "mix"
+    },
+    {
+      "id": 128,
+      "start": 460.1,
+      "end": 462.4,
+      "text": "ھاں چلکٹی نہیں ہوگے"
+    },
+    {
+      "id": 129,
+      "start": 462.4,
+      "end": 463.6,
+      "text": "اس بات کی"
+    },
+    {
+      "id": 130,
+      "start": 463.6,
+      "end": 464.9,
+      "text": "کوئی گرنٹی نہیں ہے"
+    },
+    {
+      "id": 131,
+      "start": 464.9,
+      "end": 465.8,
+      "text": "لیکن"
+    },
+    {
+      "id": 132,
+      "start": 465.8,
+      "end": 467.1,
+      "text": "تم نہیں پڑھل گے"
+    },
+    {
+      "id": 133,
+      "start": 467.1,
+      "end": 468.7,
+      "text": "اور مشتی کر ہوگے"
+    },
+    {
+      "id": 134,
+      "start": 468.7,
+      "end": 470.5,
+      "text": "اور تمہاں سلیکچھا نہیں ہوگا"
+    },
+    {
+      "id": 135,
+      "start": 470.5,
+      "end": 472.6,
+      "text": "اس بات کی پوری گرنٹی ہے"
+    },
+    {
+      "id": 136,
+      "start": 472.6,
+      "end": 474.9,
+      "text": "و انہوں نے μου جو بولا تھا, میں میں اوستعمان کو دے گھرا تھا,"
+    },
+    {
+      "id": 137,
+      "start": 474.9,
+      "end": 476.8,
+      "text": "انہوں نے μου جو بولا تھا, میںے سے تین لڑ کے ہوتے ہیں"
+    },
+    {
+      "id": 138,
+      "start": 476.8,
+      "end": 480.06,
+      "text": "امیں بولا, کی اس بات کونا سوچنہ گھر جاتے وقت"
+    },
+    {
+      "id": 139,
+      "start": 480.06,
+      "end": 482.4,
+      "text": "اگه تو میں جہا جہا تھا تو میں نے سوچا تھا"
+    },
+    {
+      "id": 140,
+      "start": 482.4,
+      "end": 483.72,
+      "text": "کیا کہاں کہاں صرنے"
+    },
+    {
+      "id": 141,
+      "start": 483.72,
+      "end": 485.22,
+      "text": "تو فیسا مان میں آئے گیاں"
+    },
+    {
+      "id": 142,
+      "start": 485.22,
+      "end": 486.84,
+      "text": "کیا کہاں صرنے"
+    },
+    {
+      "id": 143,
+      "start": 486.84,
+      "end": 488.08,
+      "text": "تو بہی بات یہاں پر ہے"
+    },
+    {
+      "id": 144,
+      "start": 488.08,
+      "end": 491.1,
+      "text": "تو اب ہم اگلے سد کے کچھ میترٹز دیکھیں"
+    },
+    {
+      "id": 145,
+      "start": 491.1,
+      "end": 493.06,
+      "text": "جو کی یہاں پر میں آپ لوگ کے لیکھیں"
+    },
+    {
+      "id": 146,
+      "start": 493.06,
+      "end": 496.06,
+      "text": "dharyas several inbuilt methods use for the manipulation of sets"
+    },
+    {
+      "id": 147,
+      "start": 496.06,
+      "end": 497.06,
+      "text": "tsk"
+    },
+    {
+      "id": 148,
+      "start": 497.06,
+      "end": 499.06,
+      "text": "jokhi nichex plane gay"
+    },
+    {
+      "id": 149,
+      "start": 499.06,
+      "end": 501.06,
+      "text": "is disjoint or is superset"
+    },
+    {
+      "id": 150,
+      "start": 501.06,
+      "end": 503.06,
+      "text": "ab is disjoint ke kya matlab hai"
+    },
+    {
+      "id": 151,
+      "start": 503.06,
+      "end": 506.06,
+      "text": "he check karta if items of given set are presented in another set"
+    },
+    {
+      "id": 152,
+      "start": 506.06,
+      "end": 507.06,
+      "text": "tsk"
+    },
+    {
+      "id": 153,
+      "start": 507.06,
+      "end": 509.06,
+      "text": "agh disjoint sets kya ho de"
+    },
+    {
+      "id": 154,
+      "start": 509.06,
+      "end": 510.06,
+      "text": "disjoint sets vo de"
+    },
+    {
+      "id": 155,
+      "start": 510.06,
+      "end": 512.06,
+      "text": "hai, jnk ek dosite kui matlab niyo"
+    },
+    {
+      "id": 156,
+      "start": 512.06,
+      "end": 514.06,
+      "text": "tha kui intersection onu mein nyein hodha hai"
+    },
+    {
+      "id": 157,
+      "start": 514.06,
+      "end": 516.06,
+      "text": "tsk, so abh yaha par dhikho"
+    },
+    {
+      "id": 158,
+      "start": 516.06,
+      "end": 519.06,
+      "text": "meh, kye set thewdi se aaray sabkuhch maapko ii bha daadhum"
+    },
+    {
+      "id": 159,
+      "start": 519.06,
+      "end": 520.06,
+      "text": "agh abh loko"
+    },
+    {
+      "id": 160,
+      "start": 520.06,
+      "end": 522.06,
+      "text": "ah, trot a sa abh"
+    },
+    {
+      "id": 161,
+      "start": 522.06,
+      "end": 525.06,
+      "text": "problemurie, to abh disjoint sets ke baarein prada aapko"
+    },
+    {
+      "id": 162,
+      "start": 525.06,
+      "end": 527.06,
+      "text": "pa da chalei ka yaha matlab niyatamatikks to zet saar"
+    },
+    {
+      "id": 163,
+      "start": 527.06,
+      "end": 530.06,
+      "text": "set to be disjointer if they have no element in common"
+    },
+    {
+      "id": 164,
+      "start": 530.06,
+      "end": 534.06,
+      "text": "tsk, baadhum cipaat, ko intersection nao ho intersection bhe un ka zero ho"
+    },
+    {
+      "id": 165,
+      "start": 534.06,
+      "end": 537.06,
+      "text": "tsk, in this case, habh de kui disjoint niyo, ki nk intersection hai"
+    },
+    {
+      "id": 166,
+      "start": 537.06,
+      "end": 539.06,
+      "text": "to kio value hai joki do no mein"
+    },
+    {
+      "id": 167,
+      "start": 539.06,
+      "end": 541.06,
+      "text": "matlab value hai joki do no mein"
+    },
+    {
+      "id": 168,
+      "start": 541.06,
+      "end": 544.06,
+      "text": "agh abh isko to kio to kado hi aapar isko matlab to kado hi"
+    },
+    {
+      "id": 169,
+      "start": 544.06,
+      "end": 546.06,
+      "text": "tabh yaha tru aaayaha, yaha disjoint ho aaayin kya set"
+    },
+    {
+      "id": 170,
+      "start": 546.06,
+      "end": 548.06,
+      "text": "tsk, habh de kui haapap tru bren to kado hi aap"
+    },
+    {
+      "id": 171,
+      "start": 608.06,
+      "end": 610.06,
+      "text": "sritis 3, kyuki, kia hai"
+    },
+    {
+      "id": 172,
+      "start": 610.06,
+      "end": 612.06,
+      "text": "super set, subset a sritis ka"
+    },
+    {
+      "id": 173,
+      "start": 612.06,
+      "end": 615.06,
+      "text": "aur sritis, sritis 3 ka super set hai"
+    },
+    {
+      "id": 174,
+      "start": 615.06,
+      "end": 617.06,
+      "text": "kyuki sritis ka inter aur saar ii value"
+    },
+    {
+      "id": 175,
+      "start": 617.06,
+      "end": 619.06,
+      "text": "saan ii kyuki sritis 3 mein"
+    },
+    {
+      "id": 176,
+      "start": 619.06,
+      "end": 620.06,
+      "text": "tsk, at this layer tru aaayaha"
+    },
+    {
+      "id": 177,
+      "start": 620.06,
+      "end": 622.06,
+      "text": "to ye ii ek maida hai"
+    },
+    {
+      "id": 178,
+      "start": 622.06,
+      "end": 624.06,
+      "text": "fhe sub set ke baatkane to sub set super set ka"
+    },
+    {
+      "id": 179,
+      "start": 624.06,
+      "end": 626.06,
+      "text": "ulta hai ni ki sritis 3 joa aur sub set hai"
+    },
+    {
+      "id": 180,
+      "start": 626.06,
+      "end": 627.06,
+      "text": "sritis ka"
+    },
+    {
+      "id": 181,
+      "start": 627.06,
+      "end": 631.06,
+      "text": "to aghame isko, repair kar loom program ko kuchis ta naa se aap"
+    },
+    {
+      "id": 182,
+      "start": 631.06,
+      "end": 635.06,
+      "text": "de kuo, aghame ligu, is sub set"
+    },
+    {
+      "id": 183,
+      "start": 635.06,
+      "end": 637.06,
+      "text": "kia hai chalao isko, to kia"
+    },
+    {
+      "id": 184,
+      "start": 637.06,
+      "end": 641.06,
+      "text": "sritis 3, subset a sritis ka"
+    },
+    {
+      "id": 185,
+      "start": 641.06,
+      "end": 643.06,
+      "text": "that's true hai, kyuki"
+    },
+    {
+      "id": 186,
+      "start": 643.06,
+      "end": 645.06,
+      "text": "ye values sritis mein"
+    },
+    {
+      "id": 187,
+      "start": 645.06,
+      "end": 647.06,
+      "text": "already mojood hai, to kyu"
+    },
+    {
+      "id": 188,
+      "start": 647.06,
+      "end": 649.06,
+      "text": "madredo deli mojood hai, tsk, hai"
+    },
+    {
+      "id": 189,
+      "start": 649.06,
+      "end": 651.06,
+      "text": "to kia hai to misli hai, ye wala jo set hai"
+    },
+    {
+      "id": 190,
+      "start": 651.06,
+      "end": 653.06,
+      "text": "sritis, ye super set hai"
+    },
+    {
+      "id": 191,
+      "start": 653.06,
+      "end": 656.06,
+      "text": "sritis 2 ka aur sritis 3 joa aur sub set"
+    },
+    {
+      "id": 192,
+      "start": 656.06,
+      "end": 658.06,
+      "text": "sritis ka, tsk, hai definiasi ko dubara"
+    },
+    {
+      "id": 193,
+      "start": 658.06,
+      "end": 660.06,
+      "text": "se dikle na karaap loko to to sabi"
+    },
+    {
+      "id": 194,
+      "start": 660.06,
+      "end": 662.06,
+      "text": "hyointing lagra aayin to, iske baatke important"
+    },
+    {
+      "id": 195,
+      "start": 662.06,
+      "end": 664.06,
+      "text": "method add if you want to add a single item"
+    },
+    {
+      "id": 196,
+      "start": 664.06,
+      "end": 666.06,
+      "text": "to the set use add, aghame ligu"
+    },
+    {
+      "id": 197,
+      "start": 666.06,
+      "end": 668.06,
+      "text": "kuchis ta naa se kaur hao kye, isko run kaur hao kye"
+    },
+    {
+      "id": 198,
+      "start": 668.06,
+      "end": 672.06,
+      "text": "to is set ke ender has sinki vi add hao"
+    },
+    {
+      "id": 199,
+      "start": 672.06,
+      "end": 674.06,
+      "text": "jai ka abh dekko ye aapar"
+    },
+    {
+      "id": 200,
+      "start": 674.06,
+      "end": 676.06,
+      "text": "ye aapar add hao kye, aapar"
+    },
+    {
+      "id": 201,
+      "start": 676.06,
+      "end": 678.06,
+      "text": "update method kia karta hai, if you want to add more"
+    },
+    {
+      "id": 202,
+      "start": 678.06,
+      "end": 681.06,
+      "text": "than one item, to aap update use karta"
+    },
+    {
+      "id": 203,
+      "start": 681.06,
+      "end": 682.06,
+      "text": "hai, update to amne habi throi daer"
+    },
+    {
+      "id": 204,
+      "start": 682.06,
+      "end": 684.06,
+      "text": "pehle dikha bi tha, aapag"
+    },
+    {
+      "id": 205,
+      "start": 684.06,
+      "end": 685.06,
+      "text": "aghame ligu, aapad update kkar naa chaatheo"
+    },
+    {
+      "id": 206,
+      "start": 685.06,
+      "end": 687.06,
+      "text": "kye, see aap set ko with values of another set"
+    },
+    {
+      "id": 207,
+      "start": 687.06,
+      "end": 689.06,
+      "text": "to aap date aap loo use karta hai, aapag"
+    },
+    {
+      "id": 208,
+      "start": 689.06,
+      "end": 691.06,
+      "text": "remover discard 2 methods"
+    },
+    {
+      "id": 209,
+      "start": 691.06,
+      "end": 693.06,
+      "text": "kye, abh dekko to remove the items"
+    },
+    {
+      "id": 210,
+      "start": 693.06,
+      "end": 696.06,
+      "text": "from the list, tige, in fact from the set"
+    },
+    {
+      "id": 211,
+      "start": 696.06,
+      "end": 700.06,
+      "text": "tige to maa sko run kaur hao kye, aapag"
+    },
+    {
+      "id": 212,
+      "start": 700.06,
+      "end": 702.06,
+      "text": "aapag dekko ki tokyo madred"
+    },
+    {
+      "id": 213,
+      "start": 702.06,
+      "end": 704.06,
+      "text": "burlin deli, aapag amne tokyo"
+    },
+    {
+      "id": 214,
+      "start": 704.06,
+      "end": 705.06,
+      "text": "remove kye, aapag dekko"
+    },
+    {
+      "id": 215,
+      "start": 705.06,
+      "end": 707.06,
+      "text": "madred deli aur burlin joa hai, wo rai gaay"
+    },
+    {
+      "id": 216,
+      "start": 707.06,
+      "end": 709.06,
+      "text": "tige, the main difference between"
+    },
+    {
+      "id": 217,
+      "start": 709.06,
+      "end": 711.06,
+      "text": "remove and discard is that if we try to"
+    },
+    {
+      "id": 218,
+      "start": 711.06,
+      "end": 712.06,
+      "text": "delete item which is not present in the set"
+    },
+    {
+      "id": 219,
+      "start": 712.06,
+      "end": 715.06,
+      "text": "remove a error race karega lekin discard"
+    },
+    {
+      "id": 220,
+      "start": 715.06,
+      "end": 717.06,
+      "text": "error race, nahin karega, kye kye kye kye"
+    },
+    {
+      "id": 221,
+      "start": 717.06,
+      "end": 719.06,
+      "text": "kao kye, tokyo to karemov kkar dohaa"
+    },
+    {
+      "id": 222,
+      "start": 720.06,
+      "end": 722.06,
+      "text": "tokyo landhu hai ni to furious"
+    },
+    {
+      "id": 223,
+      "start": 722.06,
+      "end": 723.66,
+      "text": "a�n n make disturb"
+    },
+    {
+      "id": 224,
+      "start": 723.66,
+      "end": 725.76,
+      "text": "naraa nana rahen ichai ki lá resolver"
+    },
+    {
+      "id": 225,
+      "start": 725.76,
+      "end": 728.06,
+      "text": "naga hor mayn acerca kайт��"
+    },
+    {
+      "id": 226,
+      "start": 729.56,
+      "end": 731.06,
+      "text": "nakaun hospitals"
+    },
+    {
+      "id": 227,
+      "start": 731.06,
+      "end": 732.06,
+      "text": "nama across"
+    },
+    {
+      "id": 228,
+      "start": 732.06,
+      "end": 739.54,
+      "text": "conducted"
+    },
+    {
+      "id": 229,
+      "start": 740.54,
+      "end": 743.34,
+      "text": "pourquoi"
+    },
+    {
+      "id": 230,
+      "start": 743.86,
+      "end": 747.66,
+      "text": "introduction"
+    },
+    {
+      "id": 231,
+      "start": 747.66,
+      "end": 748.66,
+      "text": "تو error bika bhi kabhi akchao tha"
+    },
+    {
+      "id": 232,
+      "start": 748.66,
+      "end": 750.66,
+      "text": "asa niye ki error ka moitla buri bati hootie"
+    },
+    {
+      "id": 233,
+      "start": 750.66,
+      "end": 752.66,
+      "text": "error raise ki aya na taintestiali"
+    },
+    {
+      "id": 234,
+      "start": 752.66,
+      "end": 753.66,
+      "text": "hain mok dekhaingay ki"
+    },
+    {
+      "id": 235,
+      "start": 753.66,
+      "end": 755.66,
+      "text": "kasta merer kya sa raise kaartayam paithan"
+    },
+    {
+      "id": 236,
+      "start": 755.66,
+      "end": 756.66,
+      "text": "me aane wale videos mein"
+    },
+    {
+      "id": 237,
+      "start": 756.66,
+      "end": 758.66,
+      "text": "but errors ko raise aap loka na chahoge"
+    },
+    {
+      "id": 238,
+      "start": 758.66,
+      "end": 761.66,
+      "text": "jab aap chahoge ki ki cheeze intestiali kaam naayin"
+    },
+    {
+      "id": 239,
+      "start": 761.66,
+      "end": 762.66,
+      "text": "aap naan ko"
+    },
+    {
+      "id": 240,
+      "start": 762.66,
+      "end": 764.66,
+      "text": "jo hai vahin par brokkar"
+    },
+    {
+      "id": 241,
+      "start": 764.66,
+      "end": 766.66,
+      "text": "saam na wale programmer se kya na chatao ki"
+    },
+    {
+      "id": 242,
+      "start": 766.66,
+      "end": 768.66,
+      "text": "bhai aap naan ko fix kao"
+    },
+    {
+      "id": 243,
+      "start": 768.66,
+      "end": 769.66,
+      "text": "hain kode ko fix kao"
+    },
+    {
+      "id": 244,
+      "start": 769.66,
+      "end": 770.66,
+      "text": "this is not correct"
+    },
+    {
+      "id": 245,
+      "start": 770.66,
+      "end": 771.66,
+      "text": "tige"
+    },
+    {
+      "id": 246,
+      "start": 771.66,
+      "end": 772.66,
+      "text": "aap pop method kya hai"
+    },
+    {
+      "id": 247,
+      "start": 772.66,
+      "end": 773.66,
+      "text": "ye kya karega"
+    },
+    {
+      "id": 248,
+      "start": 773.66,
+      "end": 775.66,
+      "text": "kisi bhi ek value ko nikkaal le ka baap"
+    },
+    {
+      "id": 249,
+      "start": 775.66,
+      "end": 776.66,
+      "text": "khain par"
+    },
+    {
+      "id": 250,
+      "start": 776.66,
+      "end": 778.66,
+      "text": "this method removes the last element of the set"
+    },
+    {
+      "id": 251,
+      "start": 778.66,
+      "end": 781.66,
+      "text": "but the kya chees that we don't know which element gets pop"
+    },
+    {
+      "id": 252,
+      "start": 781.66,
+      "end": 782.66,
+      "text": "as sets are unordered"
+    },
+    {
+      "id": 253,
+      "start": 782.66,
+      "end": 783.66,
+      "text": "tige"
+    },
+    {
+      "id": 254,
+      "start": 783.66,
+      "end": 784.66,
+      "text": "to yeh aapar kyao tha ki"
+    },
+    {
+      "id": 255,
+      "start": 784.66,
+      "end": 786.66,
+      "text": "koi bhi ek random value pop oja"
+    },
+    {
+      "id": 256,
+      "start": 786.66,
+      "end": 788.66,
+      "text": "tige leh ka naaap access kaar saaktao sa value ko"
+    },
+    {
+      "id": 257,
+      "start": 788.66,
+      "end": 790.66,
+      "text": "maaap ko dhighaa kao naaapar ki"
+    },
+    {
+      "id": 258,
+      "start": 790.66,
+      "end": 791.66,
+      "text": "kis ta naaase ye jo hai kaam kaar tiin"
+    },
+    {
+      "id": 259,
+      "start": 791.66,
+      "end": 792.66,
+      "text": "tige leh"
+    },
+    {
+      "id": 260,
+      "start": 792.66,
+      "end": 794.66,
+      "text": "to aapar is ko paste kao"
+    },
+    {
+      "id": 261,
+      "start": 794.66,
+      "end": 795.66,
+      "text": "aap dekho maa naaap"
+    },
+    {
+      "id": 262,
+      "start": 795.66,
+      "end": 796.66,
+      "text": "ita maaase ko to sitis dot pop"
+    },
+    {
+      "id": 263,
+      "start": 796.66,
+      "end": 797.66,
+      "text": "kyaa"
+    },
+    {
+      "id": 264,
+      "start": 797.66,
+      "end": 798.66,
+      "text": "ek random value is misse pop ojaayi"
+    },
+    {
+      "id": 265,
+      "start": 798.66,
+      "end": 799.66,
+      "text": "aapo value ko naaap"
+    },
+    {
+      "id": 266,
+      "start": 829.66,
+      "end": 831.66,
+      "text": "kyaa"
+    },
+    {
+      "id": 267,
+      "start": 831.66,
+      "end": 833.66,
+      "text": "iyaapar del sitis li ka"
+    },
+    {
+      "id": 268,
+      "start": 833.66,
+      "end": 834.66,
+      "text": "kyaa"
+    },
+    {
+      "id": 269,
+      "start": 834.66,
+      "end": 835.66,
+      "text": "sitis"
+    },
+    {
+      "id": 270,
+      "start": 835.66,
+      "end": 838.66,
+      "text": "sitis is not defined"
+    },
+    {
+      "id": 271,
+      "start": 838.66,
+      "end": 839.66,
+      "text": "yeh aapar karega"
+    },
+    {
+      "id": 272,
+      "start": 839.66,
+      "end": 840.66,
+      "text": "kihot ita kis kaar"
+    },
+    {
+      "id": 273,
+      "start": 840.66,
+      "end": 841.66,
+      "text": "ko iyaapar karega"
+    },
+    {
+      "id": 274,
+      "start": 841.66,
+      "end": 842.66,
+      "text": "kyaa"
+    },
+    {
+      "id": 275,
+      "start": 842.66,
+      "end": 843.66,
+      "text": "ita ita kis kaar"
+    },
+    {
+      "id": 276,
+      "start": 843.66,
+      "end": 844.66,
+      "text": "kyaa"
+    },
+    {
+      "id": 277,
+      "start": 844.66,
+      "end": 845.66,
+      "text": "kiaa"
+    },
+    {
+      "id": 278,
+      "start": 845.66,
+      "end": 846.66,
+      "text": "ita kis kaar"
+    },
+    {
+      "id": 279,
+      "start": 846.66,
+      "end": 847.66,
+      "text": "kiaa"
+    },
+    {
+      "id": 280,
+      "start": 847.66,
+      "end": 848.66,
+      "text": "kiaa"
+    },
+    {
+      "id": 281,
+      "start": 848.66,
+      "end": 849.66,
+      "text": "kiaa"
+    },
+    {
+      "id": 282,
+      "start": 849.66,
+      "end": 850.66,
+      "text": "kiaa"
+    },
+    {
+      "id": 283,
+      "start": 850.66,
+      "end": 852.66,
+      "text": "ita kis kaar"
+    },
+    {
+      "id": 284,
+      "start": 852.66,
+      "end": 853.66,
+      "text": "kiaa"
+    },
+    {
+      "id": 285,
+      "start": 853.66,
+      "end": 854.66,
+      "text": "ita"
+    },
+    {
+      "id": 286,
+      "start": 854.66,
+      "end": 855.66,
+      "text": "ita"
+    },
+    {
+      "id": 287,
+      "start": 855.66,
+      "end": 856.66,
+      "text": "ita"
+    },
+    {
+      "id": 288,
+      "start": 856.66,
+      "end": 857.66,
+      "text": "ita"
+    },
+    {
+      "id": 289,
+      "start": 917.66,
+      "end": 922.66,
+      "text": "تو ایسا نہیں ایک یہاں آپ سیٹھیوری نہیں جنتے ہو آپ مدیشان نہیں ہو تو آپ چھوڑ دوگہ سیٹھ دیٹھے دیٹھے دیپ کو نہیں"
+    },
+    {
+      "id": 290,
+      "start": 922.66,
+      "end": 927.66,
+      "text": "سیٹھ دیٹھے ٹھیک کو سمجھو اور اس کے جو سبزے آدم بہتے ہیں ان پے فوکہ سکر ہو"
+    },
+    {
+      "id": 291,
+      "start": 927.66,
+      "end": 933.1,
+      "text": "اگر آپ نے ابھی تک access نہیں کری ہے پیلے سپائتن کی تو اس کو ضرور access کر لے آکلیک کر کے بکمک کریں"
+    },
+    {
+      "id": 292,
+      "start": 933.1,
+      "end": 939.1,
+      "text": "بگلے سوڑیوں میں اتنے گایس Thank you so much guys for watching this video and I will see you next time"
+    }
+  ]
+}

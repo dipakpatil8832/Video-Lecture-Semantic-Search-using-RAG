@@ -1,0 +1,834 @@
+{
+  "video_stem": "For Loops in Python _ Python Tutorial - Day _17(360P)",
+  "video_title": "For Loops in Python   Python Tutorial - Day",
+  "audio_path": "D:\\RAG Base Ai\\audios\\For Loops in Python _ Python Tutorial - Day _17_360P_.mp3",
+  "engine": "local_whisper",
+  "model": "base",
+  "language": "hi",
+  "duration": 788.3,
+  "total_segments": 137,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 2.7,
+      "text": "اپنی life میں کبھی کچھ ہمیں کچھ چیزا ریپیٹ کرنی ہوتی"
+    },
+    {
+      "id": 1,
+      "start": 2.7,
+      "end": 5.1,
+      "text": "اگر اگر daily ہم لو کنا بناتے ہیں"
+    },
+    {
+      "id": 2,
+      "start": 5.1,
+      "end": 6.9,
+      "text": "ہم daily ایکی کام کو کرتے ہیں"
+    },
+    {
+      "id": 3,
+      "start": 6.9,
+      "end": 8.7,
+      "text": "کبھی کچھ ہمیں کچھ کام ایسے کرنے پڑھے"
+    },
+    {
+      "id": 4,
+      "start": 8.7,
+      "end": 10.7,
+      "text": "لیکن ہمیں give and client کے لیکر کرتے ہیں"
+    },
+    {
+      "id": 5,
+      "start": 10.7,
+      "end": 13.18,
+      "text": "اگر اگر اگر آپ کی ممینا آپ کو کام دے دیا"
+    },
+    {
+      "id": 6,
+      "start": 13.18,
+      "end": 16.3,
+      "text": "کساری بٹل سپانی کی بھرور فریج مراکہ"
+    },
+    {
+      "id": 7,
+      "start": 16.3,
+      "end": 18.1,
+      "text": "تو آپ کام ہر بٹل کے لیکر ہوگے"
+    },
+    {
+      "id": 8,
+      "start": 48.1,
+      "end": 51.1,
+      "text": "و بناتے ہیں اور پر اگرامر کے ٹیم کو بہت زیادہ بچھا تھا ہے"
+    },
+    {
+      "id": 9,
+      "start": 51.1,
+      "end": 53.1,
+      "text": "كیسے چلتے ہیں کامبیٹھ اس پرین میں اور میں آپ لوگ کو بداتا ہیں"
+    },
+    {
+      "id": 10,
+      "start": 63.1,
+      "end": 65.1,
+      "text": "حساب یہ ایک ہم لوبs کے بارے میں بات کر رے"
+    },
+    {
+      "id": 11,
+      "start": 65.1,
+      "end": 68.1,
+      "text": "و پر لوبs کے بارے میں سپسے بہلے میں آپ لوگ کو باتا ہوں گا"
+    },
+    {
+      "id": 12,
+      "start": 68.1,
+      "end": 69.3,
+      "text": "کی کیا ہوتا ہے لوبs"
+    },
+    {
+      "id": 13,
+      "start": 69.3,
+      "end": 71.6,
+      "text": "اگر اس کے بعد ہم بات کریں گے باکی چیز ہو کی"
+    },
+    {
+      "id": 14,
+      "start": 71.6,
+      "end": 74.7,
+      "text": "اگر some time s of program or wants to execute a group of statements"
+    },
+    {
+      "id": 15,
+      "start": 74.7,
+      "end": 75.9,
+      "text": "a certain number of time"
+    },
+    {
+      "id": 16,
+      "start": 165.9,
+      "end": 167.66,
+      "text": "وستندfruit"
+    },
+    {
+      "id": 17,
+      "start": 167.66,
+      "end": 169.7,
+      "text": "token"
+    },
+    {
+      "id": 18,
+      "start": 170.04,
+      "end": 176.08,
+      "text": "lawsuits"
+    },
+    {
+      "id": 19,
+      "start": 181.08,
+      "end": 189.88,
+      "text": "dry"
+    },
+    {
+      "id": 20,
+      "start": 190.8,
+      "end": 192.5,
+      "text": "pithen"
+    },
+    {
+      "id": 21,
+      "start": 192.6,
+      "end": 192.96,
+      "text": "kann"
+    },
+    {
+      "id": 22,
+      "start": 222.96,
+      "end": 224.96,
+      "text": "4 i in name"
+    },
+    {
+      "id": 23,
+      "start": 224.96,
+      "end": 225.96,
+      "text": "print"
+    },
+    {
+      "id": 24,
+      "start": 225.96,
+      "end": 226.96,
+      "text": "n is equal to"
+    },
+    {
+      "id": 25,
+      "start": 226.96,
+      "end": 227.96,
+      "text": "taki comma"
+    },
+    {
+      "id": 26,
+      "start": 227.96,
+      "end": 228.96,
+      "text": "comma"
+    },
+    {
+      "id": 27,
+      "start": 228.96,
+      "end": 230.96,
+      "text": "btw if you are confused"
+    },
+    {
+      "id": 28,
+      "start": 230.96,
+      "end": 231.96,
+      "text": "if you don't"
+    },
+    {
+      "id": 29,
+      "start": 231.96,
+      "end": 233.96,
+      "text": "get the output"
+    },
+    {
+      "id": 30,
+      "start": 233.96,
+      "end": 235.96,
+      "text": "a, b, h, i, s, h, e, k, a"
+    },
+    {
+      "id": 31,
+      "start": 235.96,
+      "end": 237.96,
+      "text": "k, m will get this"
+    },
+    {
+      "id": 32,
+      "start": 237.96,
+      "end": 239.96,
+      "text": "now you can see"
+    },
+    {
+      "id": 33,
+      "start": 239.96,
+      "end": 241.96,
+      "text": "n name"
+    },
+    {
+      "id": 34,
+      "start": 241.96,
+      "end": 242.96,
+      "text": "name"
+    },
+    {
+      "id": 35,
+      "start": 242.96,
+      "end": 243.96,
+      "text": "name"
+    },
+    {
+      "id": 36,
+      "start": 243.96,
+      "end": 244.96,
+      "text": "name"
+    },
+    {
+      "id": 37,
+      "start": 244.96,
+      "end": 245.96,
+      "text": "string"
+    },
+    {
+      "id": 38,
+      "start": 245.96,
+      "end": 246.96,
+      "text": "string"
+    },
+    {
+      "id": 39,
+      "start": 246.96,
+      "end": 248.96,
+      "text": "list"
+    },
+    {
+      "id": 40,
+      "start": 248.96,
+      "end": 250.96,
+      "text": "list"
+    },
+    {
+      "id": 41,
+      "start": 251.96,
+      "end": 252.96,
+      "text": "ah"
+    },
+    {
+      "id": 42,
+      "start": 255.96,
+      "end": 258.96,
+      "text": "captive"
+    },
+    {
+      "id": 43,
+      "start": 260.96,
+      "end": 261.96,
+      "text": "c"
+    },
+    {
+      "id": 44,
+      "start": 264.96,
+      "end": 267.96,
+      "text": "j"
+    },
+    {
+      "id": 45,
+      "start": 272.96,
+      "end": 273.96,
+      "text": "j"
+    },
+    {
+      "id": 46,
+      "start": 273.96,
+      "end": 274.96,
+      "text": "b"
+    },
+    {
+      "id": 47,
+      "start": 278.96,
+      "end": 279.96,
+      "text": "b"
+    },
+    {
+      "id": 48,
+      "start": 310.96,
+      "end": 326.06,
+      "text": "wom to uk"
+    },
+    {
+      "id": 49,
+      "start": 326.06,
+      "end": 342.96,
+      "text": "κα luôn  Compassion Directed"
+    },
+    {
+      "id": 50,
+      "start": 345.52,
+      "end": 347.28,
+      "text": "zoom"
+    },
+    {
+      "id": 51,
+      "start": 347.28,
+      "end": 353.3,
+      "text": "ligh第一"
+    },
+    {
+      "id": 52,
+      "start": 383.3,
+      "end": 385.3,
+      "text": "لیکن for i in color"
+    },
+    {
+      "id": 53,
+      "start": 385.3,
+      "end": 387.3,
+      "text": "and i will link to print i"
+    },
+    {
+      "id": 54,
+      "start": 387.3,
+      "end": 389.3,
+      "text": "so what will happen"
+    },
+    {
+      "id": 55,
+      "start": 389.3,
+      "end": 391.3,
+      "text": "and i will get all the values"
+    },
+    {
+      "id": 56,
+      "start": 391.3,
+      "end": 393.3,
+      "text": "just take one thing"
+    },
+    {
+      "id": 57,
+      "start": 393.3,
+      "end": 395.3,
+      "text": "take this value"
+    },
+    {
+      "id": 58,
+      "start": 395.3,
+      "end": 397.3,
+      "text": "take this color"
+    },
+    {
+      "id": 59,
+      "start": 397.3,
+      "end": 399.3,
+      "text": "take this i"
+    },
+    {
+      "id": 60,
+      "start": 399.3,
+      "end": 401.3,
+      "text": "and carry it"
+    },
+    {
+      "id": 61,
+      "start": 401.3,
+      "end": 403.3,
+      "text": "if i do this, then first i will get red print"
+    },
+    {
+      "id": 62,
+      "start": 403.3,
+      "end": 405.3,
+      "text": "figure in green"
+    },
+    {
+      "id": 63,
+      "start": 405.3,
+      "end": 407.3,
+      "text": "blue"
+    },
+    {
+      "id": 64,
+      "start": 407.3,
+      "end": 409.3,
+      "text": "and yellow"
+    },
+    {
+      "id": 65,
+      "start": 409.3,
+      "end": 411.3,
+      "text": "you can trade this list"
+    },
+    {
+      "id": 66,
+      "start": 411.3,
+      "end": 413.3,
+      "text": "this is a digital model"
+    },
+    {
+      "id": 67,
+      "start": 413.3,
+      "end": 415.3,
+      "text": "i have many items"
+    },
+    {
+      "id": 68,
+      "start": 415.3,
+      "end": 417.3,
+      "text": "i will talk about it"
+    },
+    {
+      "id": 69,
+      "start": 417.3,
+      "end": 419.3,
+      "text": "i will use for loop"
+    },
+    {
+      "id": 70,
+      "start": 419.3,
+      "end": 421.3,
+      "text": "i will use for loop"
+    },
+    {
+      "id": 71,
+      "start": 421.3,
+      "end": 423.3,
+      "text": "for loop"
+    },
+    {
+      "id": 72,
+      "start": 423.3,
+      "end": 425.3,
+      "text": "and for loop"
+    },
+    {
+      "id": 73,
+      "start": 425.3,
+      "end": 427.3,
+      "text": "for loop"
+    },
+    {
+      "id": 74,
+      "start": 427.3,
+      "end": 429.3,
+      "text": "i want to show you"
+    },
+    {
+      "id": 75,
+      "start": 429.3,
+      "end": 431.3,
+      "text": "experience"
+    },
+    {
+      "id": 76,
+      "start": 431.3,
+      "end": 433.3,
+      "text": "let's talk about range"
+    },
+    {
+      "id": 77,
+      "start": 433.3,
+      "end": 435.3,
+      "text": "i had told you"
+    },
+    {
+      "id": 78,
+      "start": 435.3,
+      "end": 437.3,
+      "text": "20k"
+    },
+    {
+      "id": 79,
+      "start": 437.3,
+      "end": 439.3,
+      "text": "i want to ask you"
+    },
+    {
+      "id": 80,
+      "start": 439.3,
+      "end": 441.3,
+      "text": "now you have print"
+    },
+    {
+      "id": 81,
+      "start": 441.3,
+      "end": 443.3,
+      "text": "you have print in the list"
+    },
+    {
+      "id": 82,
+      "start": 443.3,
+      "end": 445.3,
+      "text": "how will you print 20k"
+    },
+    {
+      "id": 83,
+      "start": 445.3,
+      "end": 447.3,
+      "text": "i had to print 20k"
+    },
+    {
+      "id": 84,
+      "start": 447.3,
+      "end": 449.3,
+      "text": "i had to print the numbers"
+    },
+    {
+      "id": 85,
+      "start": 449.3,
+      "end": 451.3,
+      "text": "sorry"
+    },
+    {
+      "id": 86,
+      "start": 451.3,
+      "end": 453.3,
+      "text": "let's talk about"
+    },
+    {
+      "id": 87,
+      "start": 453.3,
+      "end": 455.3,
+      "text": "range"
+    },
+    {
+      "id": 88,
+      "start": 455.3,
+      "end": 457.3,
+      "text": "i want to print 20k"
+    },
+    {
+      "id": 89,
+      "start": 457.3,
+      "end": 459.3,
+      "text": "5k"
+    },
+    {
+      "id": 90,
+      "start": 459.3,
+      "end": 461.3,
+      "text": "i will write it in some way"
+    },
+    {
+      "id": 91,
+      "start": 461.3,
+      "end": 463.3,
+      "text": "for k in range"
+    },
+    {
+      "id": 92,
+      "start": 463.3,
+      "end": 465.3,
+      "text": "i will get 4k in range"
+    },
+    {
+      "id": 93,
+      "start": 465.3,
+      "end": 467.3,
+      "text": "5 is 0"
+    },
+    {
+      "id": 94,
+      "start": 467.3,
+      "end": 469.3,
+      "text": "if you consider range"
+    },
+    {
+      "id": 95,
+      "start": 469.3,
+      "end": 471.3,
+      "text": "5 is 0"
+    },
+    {
+      "id": 96,
+      "start": 471.3,
+      "end": 473.3,
+      "text": "if you consider range"
+    },
+    {
+      "id": 97,
+      "start": 473.3,
+      "end": 475.3,
+      "text": "6 is 0"
+    },
+    {
+      "id": 98,
+      "start": 475.3,
+      "end": 477.3,
+      "text": "if you consider it"
+    },
+    {
+      "id": 99,
+      "start": 477.3,
+      "end": 479.3,
+      "text": "k is 0"
+    },
+    {
+      "id": 100,
+      "start": 479.3,
+      "end": 481.3,
+      "text": "if i want to print"
+    },
+    {
+      "id": 101,
+      "start": 481.3,
+      "end": 483.3,
+      "text": "k plus 1"
+    },
+    {
+      "id": 102,
+      "start": 483.3,
+      "end": 485.3,
+      "text": "if you want to print"
+    },
+    {
+      "id": 103,
+      "start": 485.3,
+      "end": 487.3,
+      "text": "k plus 1"
+    },
+    {
+      "id": 104,
+      "start": 487.3,
+      "end": 489.3,
+      "text": "if you want"
+    },
+    {
+      "id": 105,
+      "start": 489.3,
+      "end": 491.3,
+      "text": "if you want to print"
+    },
+    {
+      "id": 106,
+      "start": 491.3,
+      "end": 493.3,
+      "text": "this is a kind of rocket"
+    },
+    {
+      "id": 107,
+      "start": 523.3,
+      "end": 533.3,
+      "text": ","
+    },
+    {
+      "id": 108,
+      "start": 533.3,
+      "end": 542.3,
+      "text": ","
+    },
+    {
+      "id": 109,
+      "start": 542.3,
+      "end": 545.3,
+      "text": ","
+    },
+    {
+      "id": 110,
+      "start": 545.3,
+      "end": 552.3,
+      "text": ","
+    },
+    {
+      "id": 111,
+      "start": 552.3,
+      "end": 562.3,
+      "text": ","
+    },
+    {
+      "id": 112,
+      "start": 562.3,
+      "end": 570.3,
+      "text": ","
+    },
+    {
+      "id": 113,
+      "start": 570.3,
+      "end": 580.3,
+      "text": ","
+    },
+    {
+      "id": 114,
+      "start": 580.3,
+      "end": 590.3,
+      "text": ","
+    },
+    {
+      "id": 115,
+      "start": 590.3,
+      "end": 598.3,
+      "text": ","
+    },
+    {
+      "id": 116,
+      "start": 598.3,
+      "end": 608.3,
+      "text": ","
+    },
+    {
+      "id": 117,
+      "start": 608.3,
+      "end": 618.3,
+      "text": ","
+    },
+    {
+      "id": 118,
+      "start": 618.3,
+      "end": 628.3,
+      "text": ","
+    },
+    {
+      "id": 119,
+      "start": 628.3,
+      "end": 636.3,
+      "text": ","
+    },
+    {
+      "id": 120,
+      "start": 636.3,
+      "end": 654.3,
+      "text": ","
+    },
+    {
+      "id": 121,
+      "start": 654.3,
+      "end": 658.3,
+      "text": ","
+    },
+    {
+      "id": 122,
+      "start": 658.3,
+      "end": 664.3,
+      "text": ","
+    },
+    {
+      "id": 123,
+      "start": 664.3,
+      "end": 674.3,
+      "text": ","
+    },
+    {
+      "id": 124,
+      "start": 674.3,
+      "end": 684.3,
+      "text": ","
+    },
+    {
+      "id": 125,
+      "start": 684.3,
+      "end": 688.3,
+      "text": ","
+    },
+    {
+      "id": 126,
+      "start": 688.3,
+      "end": 692.3,
+      "text": ","
+    },
+    {
+      "id": 127,
+      "start": 692.3,
+      "end": 702.3,
+      "text": ","
+    },
+    {
+      "id": 128,
+      "start": 702.3,
+      "end": 710.3,
+      "text": ","
+    },
+    {
+      "id": 129,
+      "start": 710.3,
+      "end": 720.3,
+      "text": ","
+    },
+    {
+      "id": 130,
+      "start": 720.3,
+      "end": 730.3,
+      "text": ","
+    },
+    {
+      "id": 131,
+      "start": 730.3,
+      "end": 740.3,
+      "text": ","
+    },
+    {
+      "id": 132,
+      "start": 740.3,
+      "end": 744.3,
+      "text": ","
+    },
+    {
+      "id": 133,
+      "start": 744.3,
+      "end": 748.3,
+      "text": ","
+    },
+    {
+      "id": 134,
+      "start": 748.3,
+      "end": 758.3,
+      "text": ","
+    },
+    {
+      "id": 135,
+      "start": 758.3,
+      "end": 762.3,
+      "text": ","
+    },
+    {
+      "id": 136,
+      "start": 778.3,
+      "end": 788.3,
+      "text": ","
+    }
+  ]
+}

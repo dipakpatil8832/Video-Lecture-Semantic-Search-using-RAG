@@ -1,0 +1,1116 @@
+{
+  "video_stem": "vidssave.com break and continue in Python _ Python Tutorial - Day #19 720P",
+  "video_title": "vidssave.com break and continue in Python   Python Tutorial - Day #19 720P",
+  "audio_path": "D:\\RAG Base Ai\\audios\\vidssave.com break and continue in Python _ Python Tutorial - Day _19 720P.mp3",
+  "engine": "groq",
+  "model": "whisper-large-v3-turbo",
+  "language": "Hindi",
+  "duration": 733.575739648,
+  "total_segments": 184,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 30.0,
+      "text": "मज़ा आ रहा है यार इस 100 days of code python series में आज के इस वीडियो में आप लोगों को बताऊंगा कि break और continue statements को कब और क्यों इस्तेमाल करते है python के अंदर जब भी हम किसी भी loop को इस्तेमाल करते हैं हम कभी-कभी चाहते हैं यह loop यहीं पर खतम होकर exit कर जाए ऐसे में हम लोग break को इस्त"
+    },
+    {
+      "id": 1,
+      "start": 30.0,
+      "end": 60.0,
+      "text": "जैसे कि मैंने आप लोगो पिछले वीडियो में बताया था कि मैं आपको break and continue के बारे में बताऊँगा देखो जो loops होते हैं loops iteration by iteration काम करते हैं आपको एक iteration execute होती हुई पहले दिखेगी फिर उसके बाद अगली iteration आईगी उसकी फिर उसके बाद उसकी अगली iteration आईगी आप कभी"
+    },
+    {
+      "id": 2,
+      "start": 60.0,
+      "end": 90.0,
+      "text": "अब भी आप चाहते हैं कि एक particular iteration पर आप loop को क्या करें आप loop को skip कर दें just for that iteration जो code है loop body का उसको skip कर दें and next iteration से दुबारा continue करें तो इस तरह के काम किये जाते हैं हमारे break and continue statements के दुबारा let's see कैसे काम करते हैं यह तो सबसे पहले यार मैं यहाँ और क्या करूँगा ना उन्ट म"
+    },
+    {
+      "id": 3,
+      "start": 90.0,
+      "end": 97.52,
+      "text": "इतना smooth navigation है, इसको close कर दूँगा, और ये side by side तीनों चीज़े खुली होई है, ठीक है, बहुत ही बड़ी है, अब आप लोग यहां पर देखो,"
+    },
+    {
+      "id": 4,
+      "start": 98.52,
+      "end": 105.36,
+      "text": "break statement enables a program to skip over a part of the code, the break statement terminates the very loop, it lies within,"
+    },
+    {
+      "id": 5,
+      "start": 105.66,
+      "end": 110.04,
+      "text": "मतलब जिस भी loop के अंदर है, उसको break कर देता है, अब देखो, मालनो मैंने लिखा,"
+    },
+    {
+      "id": 6,
+      "start": 110.04,
+      "end": 140.02,
+      "text": "इसके बाद मैं लिख घुषिए अग।"
+    },
+    {
+      "id": 7,
+      "start": 140.04,
+      "end": 144.82,
+      "text": "मैं आपर लिखने हो 5 multiply by i plus 1, in fact i plus 1 कर देते हैं, वाणना 0 से start होगी,"
+    },
+    {
+      "id": 8,
+      "start": 145.36,
+      "end": 148.12,
+      "text": "या फिर 0 से भी अगर आप multiplication table को लेना चाहते हो,"
+    },
+    {
+      "id": 9,
+      "start": 148.5,
+      "end": 151.38,
+      "text": "तो ले सकते हो, कोई बड़ी चीज नहीं, अब देखो, यापर multiplication table जो है,"
+    },
+    {
+      "id": 10,
+      "start": 151.38,
+      "end": 154.26,
+      "text": "मैंने आपर print कर दी, in fact मुझे space अटा देना चाहिए था,"
+    },
+    {
+      "id": 11,
+      "start": 154.26,
+      "end": 156.42,
+      "text": "और इसको i plus one आप करी लो यार"
+    },
+    {
+      "id": 12,
+      "start": 156.42,
+      "end": 158.6,
+      "text": "ना क्या रहता है दिल में रह जाती है बात ना"
+    },
+    {
+      "id": 13,
+      "start": 158.6,
+      "end": 159.84,
+      "text": "तो अच्छा नहीं लगता है"
+    },
+    {
+      "id": 14,
+      "start": 159.84,
+      "end": 161.26,
+      "text": "अब मालो मैं चाहता हूँ"
+    },
+    {
+      "id": 15,
+      "start": 161.26,
+      "end": 163.94,
+      "text": "for some reason i is equal to"
+    },
+    {
+      "id": 16,
+      "start": 163.94,
+      "end": 165.22,
+      "text": "1 के लिए"
+    },
+    {
+      "id": 17,
+      "start": 165.22,
+      "end": 168.08,
+      "text": "ये चले 2 के लिए चले बद 10 के बाद"
+    },
+    {
+      "id": 18,
+      "start": 168.08,
+      "end": 170.04,
+      "text": "ये break कर जाए वाना मैं सिर्फ यहां तक"
+    },
+    {
+      "id": 19,
+      "start": 170.04,
+      "end": 173.04,
+      "text": "इसको देखना चाहता हूं तो मैं आपरे condition डाल सकता हूं"
+    },
+    {
+      "id": 20,
+      "start": 173.04,
+      "end": 198.99,
+      "text": "if i equal to equal to 10 break break statement break statement basic language break statement loop"
+    },
+    {
+      "id": 21,
+      "start": 198.99,
+      "end": 200.85,
+      "text": "मैं print करता हूँ यहाँ पर लिखूंगा"
+    },
+    {
+      "id": 22,
+      "start": 200.85,
+      "end": 203.55,
+      "text": "loop को छोड़ कर"
+    },
+    {
+      "id": 23,
+      "start": 203.55,
+      "end": 205.55,
+      "text": "निकल गया"
+    },
+    {
+      "id": 24,
+      "start": 205.55,
+      "end": 206.77,
+      "text": "ठीक है? बहुत ही"
+    },
+    {
+      "id": 25,
+      "start": 206.77,
+      "end": 209.39,
+      "text": "basic वाली हिंदी लिख दी मैंने वाट समझ में आ रही होगी"
+    },
+    {
+      "id": 26,
+      "start": 209.39,
+      "end": 209.91,
+      "text": "आपको ठीक है?"
+    },
+    {
+      "id": 27,
+      "start": 210.69,
+      "end": 212.91,
+      "text": "loop को छोड़ कर निकल गया ठीक है?"
+    },
+    {
+      "id": 28,
+      "start": 213.47,
+      "end": 214.79,
+      "text": "और यहाँ पर"
+    },
+    {
+      "id": 29,
+      "start": 214.79,
+      "end": 217.03,
+      "text": "i is equal to 10 पर break हुआ"
+    },
+    {
+      "id": 30,
+      "start": 217.03,
+      "end": 219.05,
+      "text": "ठीक है? but i is equal to 10 को"
+    },
+    {
+      "id": 31,
+      "start": 219.05,
+      "end": 225.25,
+      "text": "है, यहाँ पर थो, तो क्या होगा, कि"
+    },
+    {
+      "id": 32,
+      "start": 225.25,
+      "end": 227.21,
+      "text": "i is equal to zero के लिए चीज"
+    },
+    {
+      "id": 33,
+      "start": 227.21,
+      "end": 227.85,
+      "text": "execute होगी"
+    },
+    {
+      "id": 34,
+      "start": 228.49,
+      "end": 229.53,
+      "text": "1 के लिए execute होगी"
+    },
+    {
+      "id": 35,
+      "start": 229.53,
+      "end": 231.33,
+      "text": "i is equal to two के लिए execute होगी"
+    },
+    {
+      "id": 36,
+      "start": 231.33,
+      "end": 234.15,
+      "text": "3 के लिए यहाँ पर क्या लिखकर आएगा"
+    },
+    {
+      "id": 37,
+      "start": 238.15,
+      "end": 239.49,
+      "text": "अब मैंने यहाँ पर देख़ो एग गलती कर दिए"
+    },
+    {
+      "id": 38,
+      "start": 239.49,
+      "end": 244.45,
+      "text": "table गलत आ रही है कोई कि मैने brackets का χीक से"
+    },
+    {
+      "id": 39,
+      "start": 244.45,
+      "end": 274.45,
+      "text": "multiply कर रहा है इसे और उसके बाद एक जोड़ दे रहा है जो की गलत है ठीक है अब देखो आप सही हो जाए गई 5 उपस मैंने गलती कर दी दुबारा से और मैंने brackets सी गलत लगा दिये क्या कर रहा हूं मैं क्या हो गया आज मुझे ठीक है अब सही है देखो आप सही टेबल आई"
+    },
+    {
+      "id": 40,
+      "start": 274.45,
+      "end": 279.41,
+      "text": "जब होगा तब यह चीज़ प्रिंट होगी यह बात आप मानते हो कि नहीं मानते हो क्योंकि IZEGOLO9 होगा तब ही आप 5 इंटो 10"
+    },
+    {
+      "id": 41,
+      "start": 279.41,
+      "end": 286.61,
+      "text": "डिस्पले होगा कि नहीं होगा अब जैसे ही I की वालियू यहाँ पर 10 हो जाती है इसको break statement"
+    },
+    {
+      "id": 42,
+      "start": 286.61,
+      "end": 288.67,
+      "text": "मिल जाएगा, break का मतलब loop को छोड़ कर"
+    },
+    {
+      "id": 43,
+      "start": 288.67,
+      "end": 289.53,
+      "text": "निकल जाओ"
+    },
+    {
+      "id": 44,
+      "start": 289.53,
+      "end": 291.81,
+      "text": "loop को छोड़ कर निकल जाओ"
+    },
+    {
+      "id": 45,
+      "start": 291.81,
+      "end": 293.63,
+      "text": "और यह loop को छोड़ कर निकल जाओ"
+    },
+    {
+      "id": 46,
+      "start": 293.63,
+      "end": 296.45,
+      "text": "तो यही हुआ, यह तो था break statement"
+    },
+    {
+      "id": 47,
+      "start": 296.45,
+      "end": 298.43,
+      "text": "क्या हिए मैं while loop के साथ यूज कर सकता हूँ"
+    },
+    {
+      "id": 48,
+      "start": 298.43,
+      "end": 300.81,
+      "text": "absolutely कर सकता हूँ, same चीज़ होगी"
+    },
+    {
+      "id": 49,
+      "start": 300.81,
+      "end": 302.23,
+      "text": "loop को छोड़ कर निकल जाओ"
+    },
+    {
+      "id": 50,
+      "start": 302.23,
+      "end": 304.87,
+      "text": "but continue में"
+    },
+    {
+      "id": 51,
+      "start": 304.87,
+      "end": 306.83,
+      "text": "क्या होगा? Itration"
+    },
+    {
+      "id": 52,
+      "start": 306.83,
+      "end": 308.85,
+      "text": "को छोड़ कर निकल जाओ. अब एक बात"
+    },
+    {
+      "id": 53,
+      "start": 308.85,
+      "end": 310.91,
+      "text": "आप लोग समझो. बहुत ही बात जो बात"
+    },
+    {
+      "id": 54,
+      "start": 310.91,
+      "end": 312.91,
+      "text": "बोलने वाला हो भी में वो आपको break and continue"
+    },
+    {
+      "id": 55,
+      "start": 312.91,
+      "end": 314.71,
+      "text": "statement बता देगी. Break का मतलब"
+    },
+    {
+      "id": 56,
+      "start": 314.71,
+      "end": 316.73,
+      "text": "loop को छोड़ कर निकल जाओ और"
+    },
+    {
+      "id": 57,
+      "start": 316.73,
+      "end": 318.87,
+      "text": "continue का मतलब iteration को"
+    },
+    {
+      "id": 58,
+      "start": 318.87,
+      "end": 320.63,
+      "text": "छोड़ कर निकल जाओ. अब"
+    },
+    {
+      "id": 59,
+      "start": 320.63,
+      "end": 324.73,
+      "text": "loop को छोड़ कर निकल जाओ और iteration को छोड़ कर निकल जाओ में difference है"
+    },
+    {
+      "id": 60,
+      "start": 324.73,
+      "end": 326.99,
+      "text": "क्या difference है let's see"
+    },
+    {
+      "id": 61,
+      "start": 326.99,
+      "end": 330.61,
+      "text": "अब अगर मैं यहाँ पर इसको हटा दूँ ठीक है और"
+    },
+    {
+      "id": 62,
+      "start": 330.61,
+      "end": 334.73,
+      "text": "यहाँ पर लिखो continue ठीक है और यहाँ पर"
+    },
+    {
+      "id": 63,
+      "start": 334.73,
+      "end": 338.67,
+      "text": "मैं लिखूं इन फाक्ट मैं यह जो चीज मैं लिखी है इसको"
+    },
+    {
+      "id": 64,
+      "start": 338.67,
+      "end": 342.13,
+      "text": "यह ठीक है यार"
+    },
+    {
+      "id": 65,
+      "start": 342.13,
+      "end": 344.81,
+      "text": "control y"
+    },
+    {
+      "id": 66,
+      "start": 344.81,
+      "end": 353.99,
+      "text": "एक रहे च्ट्रोल वाइट ही कैंड अब मैं काम करता हूं यहां पर लिखता हूं कंटीनिव और यहां पर मैं थोड़ा इंग्लिश में लिए थोड़ा सा प्रोफेश्चनल हो जाता हूं यहां पर"
+    },
+    {
+      "id": 67,
+      "start": 353.99,
+      "end": 374.7,
+      "text": "skip the iteration i value 10 iteration skip continue statement continue execute execute execute is equal to 10 value"
+    },
+    {
+      "id": 68,
+      "start": 374.7,
+      "end": 380.26,
+      "text": "जैसे ही i is equal to यहां पर 0 था मैं काम करता हूँ इसको नहीं दुबारा से"
+    },
+    {
+      "id": 69,
+      "start": 380.26,
+      "end": 383.66,
+      "text": "reward कर देता हूँ i plus 1 अटा देता हूँ मैं i ही run देता हूँ इससे यह होगा न"
+    },
+    {
+      "id": 70,
+      "start": 383.66,
+      "end": 385.7,
+      "text": "understanding में easy होगा आप लोगों के लिए"
+    },
+    {
+      "id": 71,
+      "start": 385.7,
+      "end": 386.88,
+      "text": "तो देखो यहाँ पर"
+    },
+    {
+      "id": 72,
+      "start": 386.88,
+      "end": 390.24,
+      "text": "for i in range 12 में i की value 0 होगी"
+    },
+    {
+      "id": 73,
+      "start": 390.24,
+      "end": 391.22,
+      "text": "मैं इसको run करता हूं दुबारा"
+    },
+    {
+      "id": 74,
+      "start": 391.22,
+      "end": 393.42,
+      "text": "i की value 0 होगी तो आपको 5 multiply"
+    },
+    {
+      "id": 75,
+      "start": 393.42,
+      "end": 395.52,
+      "text": "0 is equal to 0 दिखेगा फिर"
+    },
+    {
+      "id": 76,
+      "start": 395.52,
+      "end": 397.84,
+      "text": "i की value 1 होगी तो यह दिखेगा i की value 2 होगी"
+    },
+    {
+      "id": 77,
+      "start": 397.84,
+      "end": 399.64,
+      "text": "तो यह दिखेगा 3 के लिए 4 के लिए 5"
+    },
+    {
+      "id": 78,
+      "start": 399.64,
+      "end": 401.64,
+      "text": "6 7 8 9 लेकिन"
+    },
+    {
+      "id": 79,
+      "start": 413.66,
+      "end": 429.22,
+      "text": "continuous statement के उपर तक जो भी है वो execute होगा जैसे इसने continue देखा इसका मतलब अब इस value के लिए यानि इस particular iteration के लिए इसके नीचे का कुछ भी execute नहीं होगा अगली value ले लो सीधिया अगली value क्या थी? i is equal to 11 तो इसने अगली value ले ली ठीक है? I hope आप समझ गए"
+    },
+    {
+      "id": 80,
+      "start": 429.22,
+      "end": 431.58,
+      "text": "continuous skip or the iteration"
+    },
+    {
+      "id": 81,
+      "start": 431.58,
+      "end": 434.18,
+      "text": "और break से loop ही"
+    },
+    {
+      "id": 82,
+      "start": 434.18,
+      "end": 436.0,
+      "text": "पुरा break हो जाता है"
+    },
+    {
+      "id": 83,
+      "start": 436.0,
+      "end": 438.3,
+      "text": "हम लोग बोलते हैं programming में"
+    },
+    {
+      "id": 84,
+      "start": 438.3,
+      "end": 440.22,
+      "text": "breaking out of the loop"
+    },
+    {
+      "id": 85,
+      "start": 440.22,
+      "end": 442.54,
+      "text": "यानि कि हम loop से बाहर आ जाते हैं"
+    },
+    {
+      "id": 86,
+      "start": 442.54,
+      "end": 442.78,
+      "text": "ठीक है"
+    },
+    {
+      "id": 87,
+      "start": 442.78,
+      "end": 445.44,
+      "text": "I hope कि यह चीज clear होगी आप सभी लोगों को"
+    },
+    {
+      "id": 88,
+      "start": 445.44,
+      "end": 447.46,
+      "text": "अब यहाँ पर examples दिये हुए"
+    },
+    {
+      "id": 89,
+      "start": 447.46,
+      "end": 449.64,
+      "text": "मैंने और range का जो third argument है"
+    },
+    {
+      "id": 90,
+      "start": 449.64,
+      "end": 450.6,
+      "text": "वो भी यहाँ पर लिखा हुआ है"
+    },
+    {
+      "id": 91,
+      "start": 450.6,
+      "end": 450.9,
+      "text": "ठीक है"
+    },
+    {
+      "id": 92,
+      "start": 450.9,
+      "end": 453.64,
+      "text": "तो यहां पर आप लोग देख सकते हैं इस example को"
+    },
+    {
+      "id": 93,
+      "start": 453.64,
+      "end": 455.44,
+      "text": "आपको समझ में आ जाएगा बहुत अच्छी तरह से"
+    },
+    {
+      "id": 94,
+      "start": 455.44,
+      "end": 456.78,
+      "text": "तो यह था break statement"
+    },
+    {
+      "id": 95,
+      "start": 456.78,
+      "end": 459.84,
+      "text": "similarly continue statement के बारे में भी यही लिखा है"
+    },
+    {
+      "id": 96,
+      "start": 459.84,
+      "end": 462.04,
+      "text": "continue statement skips the rest of the loop statement"
+    },
+    {
+      "id": 97,
+      "start": 462.04,
+      "end": 464.62,
+      "text": "and causes the next iteration to occur"
+    },
+    {
+      "id": 98,
+      "start": 464.62,
+      "end": 466.5,
+      "text": "अगली iteration पर directly"
+    },
+    {
+      "id": 99,
+      "start": 466.5,
+      "end": 467.68,
+      "text": "जम कर जाता है ठीक है"
+    },
+    {
+      "id": 100,
+      "start": 467.68,
+      "end": 469.28,
+      "text": "simple सी चीज़ है यह यह भी"
+    },
+    {
+      "id": 101,
+      "start": 469.28,
+      "end": 471.46,
+      "text": "और आप जैसे ही इसको run करोगे आपको"
+    },
+    {
+      "id": 102,
+      "start": 471.46,
+      "end": 473.34,
+      "text": "यह output देखने को मिल जाएगा तो यह था"
+    },
+    {
+      "id": 103,
+      "start": 473.34,
+      "end": 475.48,
+      "text": "break end statement now I am coming"
+    },
+    {
+      "id": 104,
+      "start": 475.48,
+      "end": 477.28,
+      "text": "back to the same thing जो कि मैंने पिछले"
+    },
+    {
+      "id": 105,
+      "start": 477.28,
+      "end": 479.66,
+      "text": "day में यहनी कि day 18 में आप लोग को बताया था"
+    },
+    {
+      "id": 106,
+      "start": 479.66,
+      "end": 481.36,
+      "text": "do while loop को"
+    },
+    {
+      "id": 107,
+      "start": 481.36,
+      "end": 483.34,
+      "text": "emulate करो मैं आ रहा हूँ उसी रैपल में"
+    },
+    {
+      "id": 108,
+      "start": 483.34,
+      "end": 485.36,
+      "text": "मैं आ रहा हूँ"
+    },
+    {
+      "id": 109,
+      "start": 485.36,
+      "end": 485.9,
+      "text": "ठीक है"
+    },
+    {
+      "id": 110,
+      "start": 485.9,
+      "end": 489.78,
+      "text": "उस रैपल में मैंने आप लोगों से एक सवाल पूचा था"
+    },
+    {
+      "id": 111,
+      "start": 489.78,
+      "end": 491.56,
+      "text": "और वो ये था कि"
+    },
+    {
+      "id": 112,
+      "start": 491.56,
+      "end": 494.06,
+      "text": "do while loop को emulate करो वो था day 18 में"
+    },
+    {
+      "id": 113,
+      "start": 494.06,
+      "end": 495.26,
+      "text": "day 18 में था यार"
+    },
+    {
+      "id": 114,
+      "start": 495.26,
+      "end": 497.0,
+      "text": "अब day 18 में क्या था"
+    },
+    {
+      "id": 115,
+      "start": 497.0,
+      "end": 500.06,
+      "text": "do while loop को emulate करना अब देखो do while loop को कैसे emulate करेंगे"
+    },
+    {
+      "id": 116,
+      "start": 500.06,
+      "end": 501.38,
+      "text": "मैंने आपको do while loop तो बताया था"
+    },
+    {
+      "id": 117,
+      "start": 501.38,
+      "end": 503.26,
+      "text": "कि एक बार चलेगा loop ठीक है"
+    },
+    {
+      "id": 118,
+      "start": 503.26,
+      "end": 505.3,
+      "text": "do while loop में क्या होता है एक बार चलेगा loop"
+    },
+    {
+      "id": 119,
+      "start": 505.3,
+      "end": 507.92,
+      "text": "irrespective of whether condition is true or not"
+    },
+    {
+      "id": 120,
+      "start": 507.92,
+      "end": 509.38,
+      "text": "चाहें condition true हो"
+    },
+    {
+      "id": 121,
+      "start": 509.38,
+      "end": 510.64,
+      "text": "या false हो"
+    },
+    {
+      "id": 122,
+      "start": 510.64,
+      "end": 513.0,
+      "text": "loop आपका चलेगा ही चलेगा ठीक है"
+    },
+    {
+      "id": 123,
+      "start": 513.0,
+      "end": 515.84,
+      "text": "और उसके बाद क्या होगा"
+    },
+    {
+      "id": 124,
+      "start": 515.84,
+      "end": 517.38,
+      "text": "कि अगली जो"
+    },
+    {
+      "id": 125,
+      "start": 517.38,
+      "end": 519.14,
+      "text": "iteration है वो चलेगी अगर"
+    },
+    {
+      "id": 126,
+      "start": 519.14,
+      "end": 521.4,
+      "text": "condition true है वरना"
+    },
+    {
+      "id": 127,
+      "start": 521.4,
+      "end": 522.42,
+      "text": "नहीं चलेगी ठीक है"
+    },
+    {
+      "id": 128,
+      "start": 522.42,
+      "end": 525.98,
+      "text": "तो do while loop को कैसे हम लोग emulate कर सकते हैं"
+    },
+    {
+      "id": 129,
+      "start": 525.98,
+      "end": 530.48,
+      "text": "एक infinite while loop का इस्तिमाल करके ठीक है तो यही करते हैं भी यहापर तो मैं इसको comment"
+    },
+    {
+      "id": 130,
+      "start": 530.48,
+      "end": 533.96,
+      "text": "out करूंगा अभी के लिए delete नहीं करूंगा क्योंकि मुझे code भी दिना है आप"
+    },
+    {
+      "id": 131,
+      "start": 533.96,
+      "end": 537.96,
+      "text": "लोगों को मैं लिखूंगा while true तो while true लिखा तो यह infinite loop हो गया तो"
+    },
+    {
+      "id": 132,
+      "start": 537.96,
+      "end": 543.42,
+      "text": "पिछले दे में देखा ही था वाइल ट्रू लिखने के बाद मैं आपर लिखूंगा कि एफ"
+    },
+    {
+      "id": 133,
+      "start": 543.42,
+      "end": 558.0,
+      "text": "condition i percent hundred is equal to equal to zero check i divisible by hundred"
+    },
+    {
+      "id": 134,
+      "start": 558.0,
+      "end": 559.68,
+      "text": "तो आप क्या करोगे break कर दोगे"
+    },
+    {
+      "id": 135,
+      "start": 559.68,
+      "end": 560.84,
+      "text": "वरना आप क्या करोगे"
+    },
+    {
+      "id": 136,
+      "start": 560.84,
+      "end": 563.64,
+      "text": "वरना आप यहाँ पर print करोगे"
+    },
+    {
+      "id": 137,
+      "start": 563.64,
+      "end": 565.92,
+      "text": "latest से i को ठीक है बहुत ही simple जी चीज़"
+    },
+    {
+      "id": 138,
+      "start": 565.92,
+      "end": 583.0,
+      "text": "तो मैंने यावर क्या किया मैंने लिखा i percent और i को मुझे initialize भी करना पड़ेगा और i is equal to i plus one भी करना पड़ेगा और यावर मैं लिखूंगा i is equal to i plus one ठीक है तो मैंने यावर लिख दिया कि if i percent hundred is equal to equal to zero तो break अब देखा अब मैं इसको चलाओंगा अगर तो क्या होगा"
+    },
+    {
+      "id": 139,
+      "start": 583.0,
+      "end": 586.18,
+      "text": "iq value पहले 0 है 0 से लेके 99 तक इसने print कर दिया"
+    },
+    {
+      "id": 140,
+      "start": 586.18,
+      "end": 587.5,
+      "text": "क्योंकि यह क्योंकि"
+    },
+    {
+      "id": 141,
+      "start": 587.5,
+      "end": 589.76,
+      "text": "जैसे iq value 100 हुई"
+    },
+    {
+      "id": 142,
+      "start": 589.76,
+      "end": 591.62,
+      "text": "यह क्या हुआ यह break हो गया"
+    },
+    {
+      "id": 143,
+      "start": 591.62,
+      "end": 593.38,
+      "text": "ठीक है तो iq value"
+    },
+    {
+      "id": 144,
+      "start": 593.38,
+      "end": 594.66,
+      "text": "100 के लिए"
+    },
+    {
+      "id": 145,
+      "start": 594.66,
+      "end": 597.32,
+      "text": "यह loop से बाहर आ गया"
+    },
+    {
+      "id": 146,
+      "start": 597.32,
+      "end": 598.82,
+      "text": "यानि कि यह do i loop पे बिलेट हो गया"
+    },
+    {
+      "id": 147,
+      "start": 598.82,
+      "end": 601.22,
+      "text": "ठीक है तो सबसे पहले तो क्या होगा"
+    },
+    {
+      "id": 148,
+      "start": 601.22,
+      "end": 603.2,
+      "text": "कि जो condition कुछ भी हो"
+    },
+    {
+      "id": 149,
+      "start": 603.2,
+      "end": 611.86,
+      "text": "true हो या false हो हमें मतलब नहीं है ये condition है हमारी ये true हो या false हो ये loop चलेगा ही चलेगा फिर उसके बाद हर बाद condition चेक होगी"
+    },
+    {
+      "id": 150,
+      "start": 611.86,
+      "end": 621.08,
+      "text": "0 के लिए 1 के लिए 2 के लिए 3 के लिए 4 के लिए finally IQ value जब 99 होगी तो यहाँ पर 100 हो जाएगी IQ value और हम loop से बाहर आ जाएंगे ठीक है"
+    },
+    {
+      "id": 151,
+      "start": 621.08,
+      "end": 622.76,
+      "text": "यह सवाल पूछा जाता है"
+    },
+    {
+      "id": 152,
+      "start": 622.76,
+      "end": 623.98,
+      "text": "डूबाइ लूप का एमिलेट करो"
+    },
+    {
+      "id": 153,
+      "start": 623.98,
+      "end": 626.64,
+      "text": "अगर आपको confusion हो रहा है तो आप पिछले वीडियो में देखो"
+    },
+    {
+      "id": 154,
+      "start": 626.64,
+      "end": 628.6,
+      "text": "मैंने बहुत clearly बता है डूबाइ लूप क्या होता है"
+    },
+    {
+      "id": 155,
+      "start": 628.6,
+      "end": 631.2,
+      "text": "और यह पढ़ो यह वाला जो portion है वो पढ़ो"
+    },
+    {
+      "id": 156,
+      "start": 631.2,
+      "end": 632.84,
+      "text": "आप यहां से previous next कर सकते हो"
+    },
+    {
+      "id": 157,
+      "start": 632.84,
+      "end": 635.54,
+      "text": "और हमेशा की तरह मैं आपको बता दूँ कि अगर आपको code चाहिए"
+    },
+    {
+      "id": 158,
+      "start": 635.54,
+      "end": 638.44,
+      "text": "तो fork rappel वाला button होता है उस पर click करा करो"
+    },
+    {
+      "id": 159,
+      "start": 638.44,
+      "end": 641.88,
+      "text": "बहुत सारे लोगों को confusion होता है इस बारे में भी"
+    },
+    {
+      "id": 160,
+      "start": 641.88,
+      "end": 644.14,
+      "text": "कि जो code है किसी भी rappel को कैसे निकालना है"
+    },
+    {
+      "id": 161,
+      "start": 644.14,
+      "end": 647.28,
+      "text": "fork rappel करोगे तो आपकी अपनी हो जाएगी वो rappel"
+    },
+    {
+      "id": 162,
+      "start": 647.28,
+      "end": 651.22,
+      "text": "फिर आप आप आप से कर सकते हो काम उसमें ठीक है अपने आप आपको ऐसा दीखेगा page फिर ठीक है"
+    },
+    {
+      "id": 163,
+      "start": 651.22,
+      "end": 653.66,
+      "text": "तो I hope कि यह जीज ग्लिर है सब लोगों को"
+    },
+    {
+      "id": 164,
+      "start": 653.66,
+      "end": 658.02,
+      "text": "अब do while loop के बारे में यहाँ पर हम थोड़ा सा पढ़ते हैं और फिर video इस वीडियो कंट्लूट करेंगे"
+    },
+    {
+      "id": 165,
+      "start": 658.02,
+      "end": 659.96,
+      "text": "Do y loop is a loop in which a set of instructions"
+    },
+    {
+      "id": 166,
+      "start": 659.96,
+      "end": 661.18,
+      "text": "will execute at least one"
+    },
+    {
+      "id": 167,
+      "start": 661.18,
+      "end": 662.58,
+      "text": "irrespective of the condition"
+    },
+    {
+      "id": 168,
+      "start": 662.58,
+      "end": 664.46,
+      "text": "कि कम से कम यार एक बार दो चलेगा ही चलेगा"
+    },
+    {
+      "id": 169,
+      "start": 664.46,
+      "end": 666.34,
+      "text": "क्या होता है कि इसको इस तरह से लिखा जाता है"
+    },
+    {
+      "id": 170,
+      "start": 666.34,
+      "end": 670.02,
+      "text": "C++, Java और C जैसी languages में"
+    },
+    {
+      "id": 171,
+      "start": 670.02,
+      "end": 672.0,
+      "text": "but आप लोग यहां पर देखो"
+    },
+    {
+      "id": 172,
+      "start": 672.0,
+      "end": 674.02,
+      "text": "and then the repetition of loops body will depend"
+    },
+    {
+      "id": 173,
+      "start": 674.02,
+      "end": 676.56,
+      "text": "on the condition passed at the end of the while loop"
+    },
+    {
+      "id": 174,
+      "start": 676.56,
+      "end": 677.54,
+      "text": "जो कि यहां पर होती है"
+    },
+    {
+      "id": 175,
+      "start": 677.54,
+      "end": 680.5,
+      "text": "अगर यह condition true है तो यह दुबारा एक सेक्ट होगी loop body"
+    },
+    {
+      "id": 176,
+      "start": 680.5,
+      "end": 682.74,
+      "text": "true है दुबारा होगी true है ऐसी चलती रहेगी"
+    },
+    {
+      "id": 177,
+      "start": 682.74,
+      "end": 683.38,
+      "text": "यह loop ठीक है"
+    },
+    {
+      "id": 178,
+      "start": 683.38,
+      "end": 686.36,
+      "text": "python में इसको कैसे emulate करना है मैंने आपको बताया"
+    },
+    {
+      "id": 179,
+      "start": 686.36,
+      "end": 688.9,
+      "text": "कि आपको इस तरह से करो यह condition लगा दो"
+    },
+    {
+      "id": 180,
+      "start": 688.9,
+      "end": 692.1,
+      "text": "अगर condition आपकी satisfy नहीं हो रही है तो break out of the loop"
+    },
+    {
+      "id": 181,
+      "start": 692.1,
+      "end": 702.98,
+      "text": "ठीक है तो हम लोग break statement का use करेंगे तो यहां पर एक example दिया हुए इसको आप सब लोग रन करके देखना I want you to come back to day 18 वाली रैपल और देखो इसको ठीक है"
+    },
+    {
+      "id": 182,
+      "start": 702.98,
+      "end": 732.98,
+      "text": "अभी लेकिले इस वीडियो में इतना है गैस अगर आप लोग ने प्लेलिस को अक्सेस नहीं के तो इसको अभी क्या भी आक्सेस करें या खकरें में अक्लिकर के सेप करें अभी लेकिले इस वीडियो में इतने गैस thank you so much guys for watching this video अप इस वीडियो को 1x में देखना है और I will see you next time"
+    },
+    {
+      "id": 183,
+      "start": 732.98,
+      "end": 733.58,
+      "text": "झाल"
+    }
+  ]
+}
