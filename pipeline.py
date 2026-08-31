@@ -24,8 +24,7 @@ def run_indexing_pipeline(
     5. Vectorize & Index chunks in local ChromaDB with sentence-transformers
     """
     videos_dir = Path(videos_dir)
-    if not videos_dir.exists():
-        raise FileNotFoundError(f"Videos directory does not exist: {videos_dir}")
+    videos_dir.mkdir(parents=True, exist_ok=True)
 
     video_files = [
         f for f in videos_dir.iterdir()
@@ -33,8 +32,41 @@ def run_indexing_pipeline(
     ]
 
     total_videos = len(video_files)
+    
+    # Cloud Deployment Fallback: If no raw video files exist, check for pre-extracted transcript JSONs
+    cached_transcripts = list(config.TRANSCRIPTS_DIR.glob("*.json")) if config.TRANSCRIPTS_DIR.exists() else []
+
+    if total_videos == 0 and cached_transcripts:
+        print(f"\n[*] No raw video files in {videos_dir}, but found {len(cached_transcripts)} pre-extracted transcripts. Indexing transcripts...")
+        if progress_callback:
+            progress_callback(f"Indexing {len(cached_transcripts)} pre-extracted lecture transcripts...", 10.0)
+        
+        vector_store = VideoVectorStore()
+        total_chunks = 0
+        import json
+        for idx, tf in enumerate(cached_transcripts):
+            with open(tf, "r", encoding="utf-8") as f:
+                tdata = json.load(f)
+            chunks = create_timestamped_chunks(tdata)
+            vector_store.delete_video(tdata.get("video_stem", tf.stem))
+            added = vector_store.add_chunks(chunks)
+            total_chunks += added
+            pct = round(((idx + 1) / len(cached_transcripts)) * 100, 1)
+            if progress_callback:
+                progress_callback(f"Indexed transcript [{idx+1}/{len(cached_transcripts)}]: {tdata.get('video_title', tf.stem)}", pct)
+
+        return {
+            "status": "success",
+            "message": f"Successfully indexed {len(cached_transcripts)} lecture transcripts into vector store!",
+            "processed": len(cached_transcripts),
+            "skipped": 0,
+            "total_chunks_added": total_chunks,
+            "db_stats": vector_store.get_stats(),
+            "details": []
+        }
+
     if total_videos == 0:
-        return {"status": "empty", "message": f"No video files found in {videos_dir}", "processed": 0}
+        return {"status": "empty", "message": f"No video files found in {videos_dir} and no transcripts found.", "processed": 0}
 
     print(f"\n=======================================================")
     print(f"  Starting Automated Video RAG Ingestion Pipeline")

@@ -10,10 +10,8 @@ __pycache__/
 
 # Large media files and archives
 ffmpeg*.zip
-Videos/*.mp4
-Videos/*.mkv
-Videos/*.avi
-Videos/*.mov
+Videos/*
+!Videos/.gitkeep
 audios/*.mp3
 audios/*.wav
 

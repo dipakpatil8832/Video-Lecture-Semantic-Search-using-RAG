@@ -130,6 +130,18 @@ def get_recommender():
 # Initialize components
 try:
     vector_store = get_vector_store()
+    
+    # Auto-bootstrap from committed transcripts if ChromaDB is fresh (e.g. Streamlit Cloud)
+    if vector_store.collection.count() == 0 and config.TRANSCRIPTS_DIR.exists():
+        transcript_files = list(config.TRANSCRIPTS_DIR.glob("*.json"))
+        if transcript_files:
+            from chunker import create_timestamped_chunks
+            for tf in transcript_files:
+                with open(tf, "r", encoding="utf-8") as f:
+                    tdata = json.load(f)
+                chunks = create_timestamped_chunks(tdata)
+                vector_store.add_chunks(chunks)
+
     recommender = get_recommender()
     stats = vector_store.get_stats()
 except Exception as e:
