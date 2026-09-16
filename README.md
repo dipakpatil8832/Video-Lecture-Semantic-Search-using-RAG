@@ -4,6 +4,9 @@ An end-to-end automated video recommendation and timestamp pinpointing system bu
 
 ---
 
+![RAG Video Recommendation System](assets/rag-video-recommender.png)
+
+---
 ## 🌟 Key Features
 
 - **100% Automated Pipeline**: Zero manual transcription, tagging, or annotation.
